@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/app.css">
+<style>
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#1b2440}
+.nightanim{margin:0!important;width:1200px}
+.nightanim .na-stage{border:0!important;border-radius:0!important}
+.nightanim .na-phase,.nightanim .na-ctl{position:absolute;left:0;width:1200px;top:700px}
+.nightanim .na-read{top:26px!important;left:30px!important;padding:14px 22px 16px!important;max-width:none!important}
+.nightanim .na-when{font-size:26px!important}.nightanim .na-num{font-size:120px!important}.nightanim .na-unit{font-size:21px!important}
+.nightanim .na-lid{font-size:22px!important;padding:3px 14px!important;right:24px!important}
+.ttl{position:absolute;right:30px;top:26px;width:520px;text-align:right;color:#fff;font:700 54px/1.12 Kalam,cursive;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.site{position:absolute;right:30px;bottom:14px;color:#fff;font:600 24px Inter,sans-serif;opacity:.95}
+</style></head><body>
+<div class="nightanim" data-alt="x" data-hours="midnight|1 am|2 am|3 am|4 am|5 am|6 am|7 am|8 am|9 am|10 am|11 am|noon|1 pm|2 pm|3 pm|4 pm|5 pm|6 pm|7 pm|8 pm|9 pm|10 pm|11 pm" data-days="Friday 27 Nov|Saturday 28 Nov|Sunday 29 Nov" data-unit="µg/m³ of PM2.5, {x} times the WHO guideline for a day" data-lid="the lid: about {m} m up" data-lid-low="the lid: under 100 m" data-ph-sunset="" data-ph-evening="" data-ph-night="" data-ph-morning="" data-ph-late="" data-ph-afternoon="" data-play="Play" data-pause="Pause"></div>
+<div class="ttl">A winter night in Lahore, hour by hour</div><div class="site">hamarihawa.org</div>
+<script src="night.js"></script>
+<script>
+const go=()=>{const b=document.querySelector(".na-bars");if(!b)return setTimeout(go,100);const r=b.getBoundingClientRect();const o={clientX:r.left+r.width*33.5/49,clientY:r.top+5,pointerId:1,bubbles:true};b.setPointerCapture=()=>{};b.dispatchEvent(new PointerEvent("pointerdown",o));};
+setTimeout(go,600);
+</script></body></html>

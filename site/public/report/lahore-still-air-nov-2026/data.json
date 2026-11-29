@@ -1,0 +1,2948 @@
+{
+ "report": "A winter night in Lahore, hour by hour",
+ "published": "2026-11-30",
+ "version": "2026-11-30a",
+ "note": "One entry per claim. Values are computed by scripts/reports/lahore-still-air-nov-2026/analysis/build_evidence.py from the files in its data/ folder.",
+ "evidence": [
+  {
+   "id": "lahore_hours",
+   "claim": "IQAir's hourly city figure for Lahore, PM2.5 in micrograms per cubic metre, from the hour starting 5 pm on 27 Nov to the hour starting 5 pm on 29 Nov 2026 (Pakistan time), and what it did on the two nights",
+   "value": {
+    "at_1700_27": 105.5,
+    "at_1700_28": 219,
+    "at_1700_29": 146,
+    "at_1700_27_r": 106,
+    "at_1700_28_r": 219,
+    "at_1700_29_r": 146,
+    "night_hours": 14,
+    "night1_mean": 226,
+    "night2_mean": 299,
+    "night2_over_night1_pct": 32,
+    "night1_peak": 280,
+    "night1_peak_time": "2026-11-28 07:00",
+    "night2_peak": 322,
+    "night2_peak_time": "2026-11-29 02:00",
+    "night1_hours_300_plus": 0,
+    "night2_hours_300_plus": 8,
+    "night2_hours_above_night1_peak": 12,
+    "night2_above_from": "2026-11-28 21:00",
+    "night2_above_to": "2026-11-29 08:00",
+    "afternoon_low_28": 168,
+    "afternoon_low_28_time": "2026-11-28 14:00",
+    "afternoon_low_29": 132,
+    "afternoon_low_29_time": "2026-11-29 15:00",
+    "rise_27_1700_to_peak": 174,
+    "rise_27_hours": 14,
+    "rise_28_low_to_peak": 154,
+    "rise_28_hours": 12,
+    "rise_1700_27_to_peak_29": 217,
+    "rise_1700_27_to_peak_29_hours": 33,
+    "peak_29_times_1700_27": 3.1,
+    "mean_28_from_hours": 239,
+    "who_24h_guideline": 15,
+    "night2_peak_times_who": 21,
+    "overlap_hours_between_reads": 18,
+    "overlap_max_difference": 0.0,
+    "hours": {
+     "2026-11-27 17:00": 105.5,
+     "2026-11-27 18:00": 132.4,
+     "2026-11-27 19:00": 151,
+     "2026-11-27 20:00": 169,
+     "2026-11-27 21:00": 182.8,
+     "2026-11-27 22:00": 191.3,
+     "2026-11-27 23:00": 199.4,
+     "2026-11-28 00:00": 216.9,
+     "2026-11-28 01:00": 222.9,
+     "2026-11-28 02:00": 240,
+     "2026-11-28 03:00": 248.5,
+     "2026-11-28 04:00": 258,
+     "2026-11-28 05:00": 261.5,
+     "2026-11-28 06:00": 267,
+     "2026-11-28 07:00": 279.9,
+     "2026-11-28 08:00": 275.9,
+     "2026-11-28 09:00": 253,
+     "2026-11-28 10:00": 238,
+     "2026-11-28 11:00": 213.3,
+     "2026-11-28 12:00": 183,
+     "2026-11-28 13:00": 172.7,
+     "2026-11-28 14:00": 168,
+     "2026-11-28 15:00": 182,
+     "2026-11-28 16:00": 193.8,
+     "2026-11-28 17:00": 219,
+     "2026-11-28 18:00": 236,
+     "2026-11-28 19:00": 260,
+     "2026-11-28 20:00": 277,
+     "2026-11-28 21:00": 289,
+     "2026-11-28 22:00": 285,
+     "2026-11-28 23:00": 302,
+     "2026-11-29 00:00": 319,
+     "2026-11-29 01:00": 316,
+     "2026-11-29 02:00": 322,
+     "2026-11-29 03:00": 311,
+     "2026-11-29 04:00": 303,
+     "2026-11-29 05:00": 297,
+     "2026-11-29 06:00": 303.5,
+     "2026-11-29 07:00": 307,
+     "2026-11-29 08:00": 298,
+     "2026-11-29 09:00": 274.5,
+     "2026-11-29 10:00": 246,
+     "2026-11-29 11:00": 213.5,
+     "2026-11-29 12:00": 180,
+     "2026-11-29 13:00": 149.5,
+     "2026-11-29 14:00": 143,
+     "2026-11-29 15:00": 132,
+     "2026-11-29 16:00": 134.5,
+     "2026-11-29 17:00": 146
+    }
+   },
+   "source": "IQAir Lahore city page, History, hourly, read 29 Nov 2026 at 18:37 PKT (data/iqair-2026-11-29T1837PKT.json); the hours from 5 pm and 6 pm on 27 Nov from an earlier read at about 16:55 PKT (data/iqair-first-read-2026-11-29T1655PKT.json)",
+   "method": "Hours are named by their start. A night is the 14 hours from 7 pm to 8 am inclusive. Afternoon low = lowest hour from 10 am to 5 pm. The hour from 6 pm on 29 Nov was still running at the capture and is left out. IQAir's city figure is the median of the stations reporting in the hour and is revised after first display. WHO 24-hour guideline for PM2.5 (2021): 15 micrograms per cubic metre."
+  },
+  {
+   "id": "lahore_days",
+   "claim": "IQAir's daily PM2.5 figure for Lahore, 31 Oct to 28 Nov 2026, micrograms per cubic metre",
+   "value": {
+    "days": {
+     "2026-10-31": 188.4,
+     "2026-11-01": 220.6,
+     "2026-11-02": 283.2,
+     "2026-11-03": 194,
+     "2026-11-04": 186.4,
+     "2026-11-05": 201,
+     "2026-11-06": 147.2,
+     "2026-11-07": 133.1,
+     "2026-11-08": 182.5,
+     "2026-11-09": 211.1,
+     "2026-11-10": 206.2,
+     "2026-11-11": 227.9,
+     "2026-11-12": 201.7,
+     "2026-11-13": 89,
+     "2026-11-14": 143.4,
+     "2026-11-15": 142.8,
+     "2026-11-16": 139.1,
+     "2026-11-17": 127.4,
+     "2026-11-18": 161.7,
+     "2026-11-19": 171.6,
+     "2026-11-20": 199.3,
+     "2026-11-21": 226.4,
+     "2026-11-22": 199.3,
+     "2026-11-23": 166,
+     "2026-11-24": 146.1,
+     "2026-11-25": 184.5,
+     "2026-11-26": 202.7,
+     "2026-11-27": 175.1,
+     "2026-11-28": 255.3
+    },
+    "n_days": 29,
+    "longest_run_of_rises_days": 4,
+    "longest_run_of_rises": [
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-21"
+    ],
+    "runs_of_rises": [
+     2,
+     1,
+     2,
+     1,
+     1,
+     4,
+     2,
+     1
+    ],
+    "d27": 175,
+    "d28": 255,
+    "d02": 283,
+    "d26": 203,
+    "d25": 185,
+    "d24": 146,
+    "d13": 89,
+    "rank_28": 2,
+    "days_between_02_and_28_all_lower": 25,
+    "d28_times_who_24h": 17,
+    "lowest_day": "2026-11-13",
+    "lowest": 89,
+    "mean_of_24_hours_from_midnight_28": 239,
+    "mean_of_24_hours_from_5am_28": 255.3,
+    "iqair_28": 255.3
+   },
+   "source": "IQAir Lahore city page, History, daily, read 29 Nov 2026 at 18:37 PKT; data/iqair-2026-11-29T1837PKT.json",
+   "method": "As displayed by IQAir. 29 Nov is left out because the day was not over. IQAir's figure for 28 Nov equals the mean of our 24 hourly city figures from 5 am on 28 Nov to 4 am on 29 Nov, Pakistan time (the day by UTC), not the mean from midnight to midnight, so each IQAir day here runs from 5 am to 5 am in Pakistan. Checked on that one day only, the only full day in our hourly capture."
+  },
+  {
+   "id": "stations",
+   "claim": "Lahore's IQAir stations on the two nights: mean PM2.5 over the hours from 7 pm to 8 am, micrograms per cubic metre",
+   "value": {
+    "stations_in_capture": 57,
+    "stations_with_both_nights": 56,
+    "higher_on_second_night": 54,
+    "lower_on_second_night": 2,
+    "lower_names": [
+     "askari-10",
+     "wagha-border"
+    ],
+    "median_change_pct": 31,
+    "operators": 31,
+    "epa_stations_with_both_nights": 9,
+    "epa_higher": 8,
+    "stations_reaching_300_night1": 25,
+    "stations_reaching_300_night2": 41,
+    "reaching_300_counted_over": 57,
+    "highest_hour_night2": 633,
+    "highest_hour_night2_station": "gt-road",
+    "lowest_station_night2": "wagha-border",
+    "lowest_station_night2_mean": 104,
+    "highest_station_night2": "cerp-office",
+    "highest_station_night2_mean": 469,
+    "rows": [
+     {
+      "station": "shahdara",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 232,
+      "night2": 405,
+      "change_pct": 75
+     },
+     {
+      "station": "egerton-road",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 214,
+      "night2": 381,
+      "change_pct": 78
+     },
+     {
+      "station": "allama-iqbal-town-b-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 302,
+      "night2": 456,
+      "change_pct": 51
+     },
+     {
+      "station": "ieee-punjab-university-lhr",
+      "from": "The Urban Unit",
+      "night1": 234,
+      "night2": 381,
+      "change_pct": 63
+     },
+     {
+      "station": "cerp-office",
+      "from": "CERP Lahore",
+      "night1": 347,
+      "night2": 469,
+      "change_pct": 35
+     },
+     {
+      "station": "arc-lahore",
+      "from": "The Urban Unit",
+      "night1": 246,
+      "night2": 367,
+      "change_pct": 49
+     },
+     {
+      "station": "arm",
+      "from": "Abdul Rehman Monnoo",
+      "night1": 254,
+      "night2": 362,
+      "change_pct": 42
+     },
+     {
+      "station": "shadman-market-b-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 232,
+      "night2": 335,
+      "change_pct": 44
+     },
+     {
+      "station": "barki-lahore",
+      "from": "Homer Simpson",
+      "night1": 229,
+      "night2": 331,
+      "change_pct": 45
+     },
+     {
+      "station": "punjab-university",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 171,
+      "night2": 269,
+      "change_pct": 58
+     },
+     {
+      "station": "foot-mouth-disease-research-centre",
+      "from": "The Urban Unit",
+      "night1": 344,
+      "night2": 442,
+      "change_pct": 29
+     },
+     {
+      "station": "model-town-link-rd-b-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 274,
+      "night2": 372,
+      "change_pct": 36
+     },
+     {
+      "station": "dha-phase-6",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 210,
+      "night2": 304,
+      "change_pct": 45
+     },
+     {
+      "station": "bedian-thethar-rd-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 220,
+      "night2": 313,
+      "change_pct": 42
+     },
+     {
+      "station": "safari-park",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 349,
+      "night2": 439,
+      "change_pct": 26
+     },
+     {
+      "station": "syed-maratib-ali-road",
+      "from": "SA",
+      "night1": 273,
+      "night2": 362,
+      "change_pct": 33
+     },
+     {
+      "station": "gulberg-iii-lahore",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 112,
+      "night2": 199,
+      "change_pct": 77
+     },
+     {
+      "station": "vts",
+      "from": "VTS",
+      "night1": 226,
+      "night2": 310,
+      "change_pct": 37
+     },
+     {
+      "station": "a-block-model-town",
+      "from": "JDWGroup",
+      "night1": 213,
+      "night2": 296,
+      "change_pct": 39
+     },
+     {
+      "station": "upper-mall-road-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 242,
+      "night2": 324,
+      "change_pct": 34
+     },
+     {
+      "station": "model-town-a-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 200,
+      "night2": 280,
+      "change_pct": 40
+     },
+     {
+      "station": "gt-road",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 298,
+      "night2": 378,
+      "change_pct": 27
+     },
+     {
+      "station": "johar-town-b-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 220,
+      "night2": 297,
+      "change_pct": 35
+     },
+     {
+      "station": "johar-town-a-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 227,
+      "night2": 303,
+      "change_pct": 34
+     },
+     {
+      "station": "model-town-cd-ground",
+      "from": "The Urban Unit",
+      "night1": 133,
+      "night2": 209,
+      "change_pct": 57
+     },
+     {
+      "station": "las-lahore",
+      "from": "Lahore American School",
+      "night1": 226,
+      "night2": 300,
+      "change_pct": 33
+     },
+     {
+      "station": "diamond-paint-industries-pvt-ltd",
+      "from": "Diamond Paints",
+      "night1": 254,
+      "night2": 327,
+      "change_pct": 29
+     },
+     {
+      "station": "wwf-pakistan",
+      "from": "WWF-PAKISTAN",
+      "night1": 227,
+      "night2": 298,
+      "change_pct": 31
+     },
+     {
+      "station": "kickstart-mm-alam",
+      "from": "Kickstart Coworking Spaces",
+      "night1": 245,
+      "night2": 315,
+      "change_pct": 29
+     },
+     {
+      "station": "ghazi-road-interchange",
+      "from": "Pakistan",
+      "night1": 213,
+      "night2": 283,
+      "change_pct": 33
+     },
+     {
+      "station": "arkstation1",
+      "from": "arkStation2",
+      "night1": 312,
+      "night2": 379,
+      "change_pct": 22
+     },
+     {
+      "station": "university-of-central-punjab",
+      "from": "University of Central Punjab",
+      "night1": 225,
+      "night2": 289,
+      "change_pct": 28
+     },
+     {
+      "station": "ferozepur-rd-a-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 199,
+      "night2": 262,
+      "change_pct": 32
+     },
+     {
+      "station": "civil-secretariat",
+      "from": "The Urban Unit",
+      "night1": 154,
+      "night2": 215,
+      "change_pct": 39
+     },
+     {
+      "station": "burki-rd-paragon-b-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 275,
+      "night2": 335,
+      "change_pct": 22
+     },
+     {
+      "station": "icchra-maqbool-rd-lhe",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 268,
+      "night2": 326,
+      "change_pct": 22
+     },
+     {
+      "station": "the-university-of-lahore",
+      "from": "The University of Lahore",
+      "night1": 281,
+      "night2": 339,
+      "change_pct": 20
+     },
+     {
+      "station": "near-ada-plot-raiwind-road",
+      "from": "Pakistan Air Quality Initiative",
+      "night1": 190,
+      "night2": 247,
+      "change_pct": 30
+     },
+     {
+      "station": "honda-gateway",
+      "from": "Honda Gateway",
+      "night1": 241,
+      "night2": 297,
+      "change_pct": 23
+     },
+     {
+      "station": "tufail-road-near-rahat-bakery",
+      "from": "TA",
+      "night1": 216,
+      "night2": 270,
+      "change_pct": 25
+     },
+     {
+      "station": "trinity-school-lahore",
+      "from": "Trinity School Lahore",
+      "night1": 169,
+      "night2": 218,
+      "change_pct": 30
+     },
+     {
+      "station": "learning-alliance-intl-dha",
+      "from": "The Urban Unit",
+      "night1": 163,
+      "night2": 213,
+      "change_pct": 30
+     },
+     {
+      "station": "revenue-employees-coop-housing-society",
+      "from": "SNH",
+      "night1": 152,
+      "night2": 199,
+      "change_pct": 31
+     },
+     {
+      "station": "university-of-management-and-technology",
+      "from": "Center for Disaster Management - UMT",
+      "night1": 180,
+      "night2": 226,
+      "change_pct": 26
+     },
+     {
+      "station": "pakistan-engineering-services-pvt-ltd",
+      "from": "PES",
+      "night1": 264,
+      "night2": 310,
+      "change_pct": 17
+     },
+     {
+      "station": "b-block-phase-5-dha",
+      "from": "Responsible Resident",
+      "night1": 177,
+      "night2": 222,
+      "change_pct": 25
+     },
+     {
+      "station": "generation-pvt-ltd",
+      "from": "GENERATION",
+      "night1": 98,
+      "night2": 139,
+      "change_pct": 43
+     },
+     {
+      "station": "hiking-mountaineering-club-gcu-lahore",
+      "from": "HMC GCU Lahore",
+      "night1": 268,
+      "night2": 308,
+      "change_pct": 15
+     },
+     {
+      "station": "hbfc-society-dha-phase-5-hussainy-house",
+      "from": "The Urban Unit",
+      "night1": 148,
+      "night2": 181,
+      "change_pct": 22
+     },
+     {
+      "station": "valancia-town-lahore",
+      "from": "Valancia Town Lahore",
+      "night1": 253,
+      "night2": 277,
+      "change_pct": 9
+     },
+     {
+      "station": "barki-road",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 251,
+      "night2": 275,
+      "change_pct": 9
+     },
+     {
+      "station": "w-r",
+      "from": "WR",
+      "night1": 215,
+      "night2": 234,
+      "change_pct": 9
+     },
+     {
+      "station": "hc-askari-10",
+      "from": "Haris Chaudhry",
+      "night1": 295,
+      "night2": 313,
+      "change_pct": 6
+     },
+     {
+      "station": "scarsdale-international-school",
+      "from": "Scarsdale International School",
+      "night1": 246,
+      "night2": 261,
+      "change_pct": 6
+     },
+     {
+      "station": "askari-10",
+      "from": "Anonymous",
+      "night1": 160,
+      "night2": 154,
+      "change_pct": -4
+     },
+     {
+      "station": "wagha-border",
+      "from": "Punjab Environmental Protection Agency",
+      "night1": 117,
+      "night2": 104,
+      "change_pct": -11
+     }
+    ]
+   },
+   "source": "IQAir station pages linked from the Lahore city page, read 29 Nov 2026, 18:37 to 18:39 PKT; data/iqair-2026-11-29T1837PKT.json",
+   "method": "A station counts if it has at least 11 of the 14 hourly readings on each night. Readings are as displayed; the stations belong to many operators and are not independently quality-checked. Some government stations repeat the same value in separate hours."
+  },
+  {
+   "id": "gases",
+   "claim": "IQAir's Lahore city figures for nitrogen dioxide, carbon monoxide and PM10 on the two evenings (7 pm to 11 pm) and the afternoons (noon to 4 pm), micrograms per cubic metre as displayed",
+   "value": {
+    "no2_evening1_mean": 86,
+    "no2_evening2_mean": 79,
+    "no2_afternoon28_mean": 24,
+    "no2_afternoon29_mean": 16,
+    "co_evening1_mean": 1440,
+    "co_evening2_mean": 3339,
+    "co_evening1_peak": 2200,
+    "co_evening2_peak": 4950,
+    "co_evening2_peak_time": "2026-11-28 23:00",
+    "co_afternoon28_mean": 1180,
+    "co_evening2_over_evening1": 2.3,
+    "pm25_evening1_mean": 179,
+    "pm25_evening2_mean": 283,
+    "pm10_night2_peak": 681,
+    "pm10_night2_peak_time": "2026-11-29 00:00",
+    "hours": {
+     "2026-11-27 17:00": {
+      "no2": 35.7,
+      "co": 1700.0,
+      "pm10": 212.1,
+      "so2": 23.9,
+      "o3": 102.2
+     },
+     "2026-11-27 18:00": {
+      "no2": 103.3,
+      "co": 2050.0,
+      "pm10": 249.9,
+      "so2": 19.8,
+      "o3": 45.1
+     },
+     "2026-11-27 19:00": {
+      "no2": 93,
+      "co": 1500,
+      "pm10": 338.7,
+      "so2": 24,
+      "o3": 7.3
+     },
+     "2026-11-27 20:00": {
+      "no2": 95.8,
+      "co": 1400,
+      "pm10": 329.3,
+      "so2": 25.5,
+      "o3": 8.1
+     },
+     "2026-11-27 21:00": {
+      "no2": 77,
+      "co": 1100,
+      "pm10": 370.5,
+      "so2": 26.3,
+      "o3": 5.7
+     },
+     "2026-11-27 22:00": {
+      "no2": 80.8,
+      "co": 1000,
+      "pm10": 366.6,
+      "so2": 24.8,
+      "o3": 3.1
+     },
+     "2026-11-27 23:00": {
+      "no2": 84.8,
+      "co": 2200,
+      "pm10": 385.6,
+      "so2": 20.8,
+      "o3": 4.9
+     },
+     "2026-11-28 00:00": {
+      "no2": 69.2,
+      "co": 1725,
+      "pm10": 406.4,
+      "so2": 19.6,
+      "o3": 2.2
+     },
+     "2026-11-28 01:00": {
+      "no2": 63.3,
+      "co": 1850,
+      "pm10": 427,
+      "so2": 21.8,
+      "o3": 3.5
+     },
+     "2026-11-28 02:00": {
+      "no2": 57.2,
+      "co": 1900,
+      "pm10": 464.3,
+      "so2": 19.8,
+      "o3": 3.9
+     },
+     "2026-11-28 03:00": {
+      "no2": 55.9,
+      "co": 1500,
+      "pm10": 447,
+      "so2": 19.1,
+      "o3": 5.3
+     },
+     "2026-11-28 04:00": {
+      "no2": 48.5,
+      "co": 1300,
+      "pm10": 415.9,
+      "so2": 17.3,
+      "o3": 4.4
+     },
+     "2026-11-28 05:00": {
+      "no2": 49.7,
+      "co": 1300,
+      "pm10": 438.2,
+      "so2": 16.3,
+      "o3": 2.8
+     },
+     "2026-11-28 06:00": {
+      "no2": 42.6,
+      "co": 1300,
+      "pm10": 420.7,
+      "so2": 14.8,
+      "o3": 6.1
+     },
+     "2026-11-28 07:00": {
+      "no2": 45.4,
+      "co": 1695,
+      "pm10": 415.1,
+      "so2": 17.7,
+      "o3": 7.3
+     },
+     "2026-11-28 08:00": {
+      "no2": 54.3,
+      "co": 1950,
+      "pm10": 409.6,
+      "so2": 18.7,
+      "o3": 6.7
+     },
+     "2026-11-28 09:00": {
+      "no2": 58.9,
+      "co": 2500,
+      "pm10": 508.6,
+      "so2": 24.1,
+      "o3": 11
+     },
+     "2026-11-28 10:00": {
+      "no2": 51.1,
+      "co": 2500,
+      "pm10": 466.3,
+      "so2": 30.7,
+      "o3": 26.7
+     },
+     "2026-11-28 11:00": {
+      "no2": 29,
+      "co": 1900,
+      "pm10": 457.7,
+      "so2": 33.7,
+      "o3": 75.6
+     },
+     "2026-11-28 12:00": {
+      "no2": 24.4,
+      "co": 1400,
+      "pm10": 404.8,
+      "so2": 31.3,
+      "o3": 106
+     },
+     "2026-11-28 13:00": {
+      "no2": 23.6,
+      "co": 1200,
+      "pm10": 368.9,
+      "so2": 29.9,
+      "o3": 138.3
+     },
+     "2026-11-28 14:00": {
+      "no2": 28.2,
+      "co": 1050,
+      "pm10": 354,
+      "so2": 20.6,
+      "o3": 154.2
+     },
+     "2026-11-28 15:00": {
+      "no2": 21.2,
+      "co": 1150,
+      "pm10": 332.5,
+      "so2": 14.9,
+      "o3": 157.2
+     },
+     "2026-11-28 16:00": {
+      "no2": 23.2,
+      "co": 1100,
+      "pm10": 363.5,
+      "so2": 29.4,
+      "o3": 144.1
+     },
+     "2026-11-28 17:00": {
+      "no2": 22.9,
+      "co": 1300,
+      "pm10": 381.7,
+      "so2": 36.8,
+      "o3": 118.9
+     },
+     "2026-11-28 18:00": {
+      "no2": 63.4,
+      "co": 2620,
+      "pm10": 415.7,
+      "so2": 37.5,
+      "o3": 59.3
+     },
+     "2026-11-28 19:00": {
+      "no2": 77.2,
+      "co": 3600,
+      "pm10": 507.9,
+      "so2": 32.7,
+      "o3": 4.3
+     },
+     "2026-11-28 20:00": {
+      "no2": 77.1,
+      "co": 1600,
+      "pm10": 564.4,
+      "so2": 39.2,
+      "o3": 5.2
+     },
+     "2026-11-28 21:00": {
+      "no2": 71.8,
+      "co": 2795,
+      "pm10": 622.1,
+      "so2": 44.2,
+      "o3": 5.6
+     },
+     "2026-11-28 22:00": {
+      "no2": 81.6,
+      "co": 3750,
+      "pm10": 590,
+      "so2": 30,
+      "o3": 5.6
+     },
+     "2026-11-28 23:00": {
+      "no2": 84.8,
+      "co": 4950,
+      "pm10": 606.5,
+      "so2": 39.9,
+      "o3": 6
+     },
+     "2026-11-29 00:00": {
+      "no2": 66.9,
+      "co": 4100,
+      "pm10": 681.2,
+      "so2": 31.4,
+      "o3": 6.1
+     },
+     "2026-11-29 01:00": {
+      "no2": 51.6,
+      "co": 2850,
+      "pm10": 643.4,
+      "so2": 39.5,
+      "o3": 7
+     },
+     "2026-11-29 02:00": {
+      "no2": 64,
+      "co": 2300,
+      "pm10": 602.2,
+      "so2": 39.5,
+      "o3": 4.2
+     },
+     "2026-11-29 03:00": {
+      "no2": 62.2,
+      "co": 2000,
+      "pm10": 523.7,
+      "so2": 55,
+      "o3": 4.4
+     },
+     "2026-11-29 04:00": {
+      "no2": 35.1,
+      "co": 2050,
+      "pm10": 485,
+      "so2": 32.6,
+      "o3": 5.6
+     },
+     "2026-11-29 05:00": {
+      "no2": 50.6,
+      "co": 2300,
+      "pm10": 511,
+      "so2": 23.3,
+      "o3": 6.7
+     },
+     "2026-11-29 06:00": {
+      "no2": 45.6,
+      "co": 2800,
+      "pm10": 454.5,
+      "so2": 20,
+      "o3": 12.2
+     },
+     "2026-11-29 07:00": {
+      "no2": 41.4,
+      "co": 2450,
+      "pm10": 477.4,
+      "so2": 21.2,
+      "o3": 6.9
+     },
+     "2026-11-29 08:00": {
+      "no2": 36.1,
+      "co": 2000,
+      "pm10": 487.1,
+      "so2": 23.2,
+      "o3": 10
+     },
+     "2026-11-29 09:00": {
+      "no2": 38.2,
+      "co": 2850,
+      "pm10": 522.2,
+      "so2": 29.6,
+      "o3": 11.4
+     },
+     "2026-11-29 10:00": {
+      "no2": 39.8,
+      "co": 1700,
+      "pm10": 483.1,
+      "so2": 30,
+      "o3": 36
+     },
+     "2026-11-29 11:00": {
+      "no2": 40.4,
+      "co": 1600,
+      "pm10": 397,
+      "so2": 29.9,
+      "o3": 66.8
+     },
+     "2026-11-29 12:00": {
+      "no2": 26.5,
+      "co": 1235,
+      "pm10": 356.3,
+      "so2": 15.6,
+      "o3": 104.6
+     },
+     "2026-11-29 13:00": {
+      "no2": 13.6,
+      "co": 1050,
+      "pm10": 319.2,
+      "so2": 21.2,
+      "o3": 134.2
+     },
+     "2026-11-29 14:00": {
+      "no2": 10.3,
+      "co": 1060,
+      "pm10": 280.1,
+      "so2": 31.3,
+      "o3": 145.1
+     },
+     "2026-11-29 15:00": {
+      "no2": 11.5,
+      "co": 1000,
+      "pm10": 260.7,
+      "so2": 25.1,
+      "o3": 144.3
+     },
+     "2026-11-29 16:00": {
+      "no2": 19,
+      "co": 865,
+      "pm10": 251.9,
+      "so2": 18.6,
+      "o3": 136.8
+     },
+     "2026-11-29 17:00": {
+      "no2": 26.7,
+      "co": 1100,
+      "pm10": 256.2,
+      "so2": 22.2,
+      "o3": 107
+     }
+    }
+   },
+   "source": "IQAir Lahore city page, History, hourly, read 29 Nov 2026 at 18:37 PKT; data/iqair-2026-11-29T1837PKT.json",
+   "method": "As displayed. IQAir does not say on the page how many stations report each gas, so these city figures may rest on few instruments; the carbon monoxide figure jumps from hour to hour. Used only to compare one evening with the next."
+  },
+  {
+   "id": "cities",
+   "claim": "IQAir city figures on the two nights: mean PM2.5 over the hours from 7 pm to 8 am Pakistan time, micrograms per cubic metre",
+   "value": {
+    "cities": {
+     "Lahore": {
+      "night1": 226,
+      "night2": 299,
+      "change_pct": 32,
+      "station_links": 57,
+      "change": "+32%"
+     },
+     "Faisalabad": {
+      "night1": 176,
+      "night2": 252,
+      "change_pct": 43,
+      "station_links": 10,
+      "change": "+43%"
+     },
+     "Gujranwala": {
+      "night1": 299,
+      "night2": 255,
+      "change_pct": -15,
+      "station_links": 9,
+      "change": "−15%"
+     },
+     "Multan": {
+      "night1": 185,
+      "night2": 191,
+      "change_pct": 3,
+      "station_links": 10,
+      "change": "+3%"
+     },
+     "Sialkot": {
+      "night1": 254,
+      "night2": 179,
+      "change_pct": -29,
+      "station_links": 6,
+      "change": "−29%"
+     },
+     "Rawalpindi": {
+      "night1": 135,
+      "night2": 148,
+      "change_pct": 9,
+      "station_links": 17,
+      "change": "+9%"
+     },
+     "Islamabad": {
+      "night1": 137,
+      "night2": 132,
+      "change_pct": -3,
+      "station_links": 24,
+      "change": "−3%"
+     },
+     "Amritsar": {
+      "night1": 206,
+      "night2": 199,
+      "change_pct": -3,
+      "station_links": 1,
+      "change": "−3%"
+     },
+     "Delhi": {
+      "night1": 208,
+      "night2": 190,
+      "change_pct": -8,
+      "station_links": 31,
+      "change": "−8%"
+     }
+    },
+    "rose": [
+     "Lahore",
+     "Faisalabad"
+    ],
+    "fell": [
+     "Gujranwala",
+     "Sialkot"
+    ],
+    "about_same": [
+     "Multan",
+     "Rawalpindi",
+     "Islamabad",
+     "Amritsar",
+     "Delhi"
+    ]
+   },
+   "source": "IQAir city pages, History, hourly, read 29 Nov 2026 at 18:38 PKT; data/iqair-2026-11-29T1837PKT.json",
+   "method": "Same 14 hours as for Lahore. Rose / fell = a change of 10% or more. Amritsar is a single feed; Indian government feeds on IQAir stayed flat while other sensors spiked in our Diwali report, so Amritsar and Delhi are shown for reference only."
+  },
+  {
+   "id": "airport",
+   "claim": "Lahore airport weather reports: wind, visibility and fog on the 14 nights from 15-16 to 28-29 Nov 2026 (7 pm to 9 am Pakistan time), and afternoons (noon to 5 pm)",
+   "value": {
+    "nights": {
+     "15-16": {
+      "reports": 28,
+      "mean_kmh": 2.0,
+      "calm_pct": 54,
+      "max_kmh": 7,
+      "min_vis_m": 1500,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 0,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 4.9
+     },
+     "16-17": {
+      "reports": 28,
+      "mean_kmh": 4.2,
+      "calm_pct": 18,
+      "max_kmh": 11,
+      "min_vis_m": 3500,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 0,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 5.1
+     },
+     "17-18": {
+      "reports": 28,
+      "mean_kmh": 3.2,
+      "calm_pct": 36,
+      "max_kmh": 7,
+      "min_vis_m": 1000,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 1,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 5.2
+     },
+     "18-19": {
+      "reports": 28,
+      "mean_kmh": 0.9,
+      "calm_pct": 75,
+      "max_kmh": 4,
+      "min_vis_m": 1500,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 0,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 4.1
+     },
+     "19-20": {
+      "reports": 28,
+      "mean_kmh": 0.5,
+      "calm_pct": 86,
+      "max_kmh": 4,
+      "min_vis_m": 1000,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 2,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 4.5
+     },
+     "20-21": {
+      "reports": 28,
+      "mean_kmh": 1.1,
+      "calm_pct": 71,
+      "max_kmh": 4,
+      "min_vis_m": 1000,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 1,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 4.2
+     },
+     "21-22": {
+      "reports": 28,
+      "mean_kmh": 0.3,
+      "calm_pct": 93,
+      "max_kmh": 6,
+      "min_vis_m": 800,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 4,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 4.5
+     },
+     "22-23": {
+      "reports": 28,
+      "mean_kmh": 2.8,
+      "calm_pct": 39,
+      "max_kmh": 7,
+      "min_vis_m": 1500,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 0,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 3.3
+     },
+     "23-24": {
+      "reports": 28,
+      "mean_kmh": 1.5,
+      "calm_pct": 71,
+      "max_kmh": 9,
+      "min_vis_m": 1500,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 0,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 3.6
+     },
+     "24-25": {
+      "reports": 28,
+      "mean_kmh": 1.9,
+      "calm_pct": 64,
+      "max_kmh": 7,
+      "min_vis_m": 1000,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 2,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 4.1
+     },
+     "25-26": {
+      "reports": 28,
+      "mean_kmh": 0.3,
+      "calm_pct": 96,
+      "max_kmh": 7,
+      "min_vis_m": 1000,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 4,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 3.8
+     },
+     "26-27": {
+      "reports": 28,
+      "mean_kmh": 0.7,
+      "calm_pct": 82,
+      "max_kmh": 6,
+      "min_vis_m": 1000,
+      "fog_reports": 0,
+      "reports_vis_1000_or_less": 3,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 4.5
+     },
+     "27-28": {
+      "reports": 28,
+      "mean_kmh": 1.9,
+      "calm_pct": 61,
+      "max_kmh": 7,
+      "min_vis_m": 600,
+      "fog_reports": 2,
+      "reports_vis_1000_or_less": 5,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 3.5
+     },
+     "28-29": {
+      "reports": 28,
+      "mean_kmh": 1.1,
+      "calm_pct": 75,
+      "max_kmh": 7,
+      "min_vis_m": 600,
+      "fog_reports": 2,
+      "reports_vis_1000_or_less": 5,
+      "rain_reports": 0,
+      "mean_temp_minus_dew_point_c": 3.4
+     }
+    },
+    "night_27_28": {
+     "reports": 28,
+     "mean_kmh": 1.9,
+     "calm_pct": 61,
+     "max_kmh": 7,
+     "min_vis_m": 600,
+     "fog_reports": 2,
+     "reports_vis_1000_or_less": 5,
+     "rain_reports": 0,
+     "mean_temp_minus_dew_point_c": 3.5
+    },
+    "night_28_29": {
+     "reports": 28,
+     "mean_kmh": 1.1,
+     "calm_pct": 75,
+     "max_kmh": 7,
+     "min_vis_m": 600,
+     "fog_reports": 2,
+     "reports_vis_1000_or_less": 5,
+     "rain_reports": 0,
+     "mean_temp_minus_dew_point_c": 3.4
+    },
+    "nights_mean_kmh_min": 0.3,
+    "nights_mean_kmh_max": 4.2,
+    "nights_under_5_kmh": 14,
+    "n_nights": 14,
+    "rank_27_28_calmest": 10,
+    "rank_28_29_calmest": 7,
+    "mean_kmh_nights_15_to_25": 1.8,
+    "mean_kmh_last_four_nights": 1.0,
+    "fog_nights": [
+     "27-28",
+     "28-29"
+    ],
+    "fog_reports_before_27_28": 0,
+    "rain_reports_all_nights": 0,
+    "strongest_wind_any_night_report_kmh": 11,
+    "fog_report_times": [
+     "2026-11-28 07:00",
+     "2026-11-28 07:30",
+     "2026-11-29 07:00",
+     "2026-11-29 07:30"
+    ],
+    "first_report_pkt": "2026-11-15 05:00",
+    "lowest_vis_before_27_28": 800,
+    "days": {
+     "16": {
+      "afternoon_mean_kmh": 9.4,
+      "afternoon_dew_point_c": 11.6,
+      "afternoon_max_vis_m": 6000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 4.6
+     },
+     "17": {
+      "afternoon_mean_kmh": 10.8,
+      "afternoon_dew_point_c": 6.5,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 6.1
+     },
+     "18": {
+      "afternoon_mean_kmh": 7.4,
+      "afternoon_dew_point_c": 9.3,
+      "afternoon_max_vis_m": 3500,
+      "reports_all_day": 48,
+      "day_mean_kmh": 3.4
+     },
+     "19": {
+      "afternoon_mean_kmh": 5.4,
+      "afternoon_dew_point_c": 9.8,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 2.3
+     },
+     "20": {
+      "afternoon_mean_kmh": 5.7,
+      "afternoon_dew_point_c": 12.1,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 1.9
+     },
+     "21": {
+      "afternoon_mean_kmh": 2.7,
+      "afternoon_dew_point_c": 11.9,
+      "afternoon_max_vis_m": 2500,
+      "reports_all_day": 48,
+      "day_mean_kmh": 2.0
+     },
+     "22": {
+      "afternoon_mean_kmh": 7.6,
+      "afternoon_dew_point_c": 12.0,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 3.9
+     },
+     "23": {
+      "afternoon_mean_kmh": 8.2,
+      "afternoon_dew_point_c": 9.9,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 3.3
+     },
+     "24": {
+      "afternoon_mean_kmh": 6.1,
+      "afternoon_dew_point_c": 8.8,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 47,
+      "day_mean_kmh": 4.1
+     },
+     "25": {
+      "afternoon_mean_kmh": 5.9,
+      "afternoon_dew_point_c": 11.3,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 2.3
+     },
+     "26": {
+      "afternoon_mean_kmh": 6.4,
+      "afternoon_dew_point_c": 8.5,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 2.4
+     },
+     "27": {
+      "afternoon_mean_kmh": 4.4,
+      "afternoon_dew_point_c": 11.4,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 48,
+      "day_mean_kmh": 2.5
+     },
+     "28": {
+      "afternoon_mean_kmh": 4.1,
+      "afternoon_dew_point_c": 8.7,
+      "afternoon_max_vis_m": 3000,
+      "reports_all_day": 46,
+      "day_mean_kmh": 2.2
+     },
+     "29": {
+      "afternoon_mean_kmh": 5.1,
+      "afternoon_dew_point_c": 13.2,
+      "afternoon_max_vis_m": 4000,
+      "reports_all_day": 37,
+      "day_mean_kmh": 2.6
+     }
+    },
+    "dew_28": 8.7,
+    "dew_29": 13.2,
+    "dew_16_to_28_min": 6.5,
+    "dew_16_to_28_max": 12.1,
+    "afternoon_kmh_28": 4.1,
+    "afternoon_kmh_29": 5.1,
+    "other_airports": {
+     "Faisalabad": {
+      "27-28": {
+       "reports": 28,
+       "mean_kmh": 0.0,
+       "calm_pct": 100,
+       "max_kmh": 0,
+       "min_vis_m": 1000,
+       "fog_reports": 0,
+       "reports_vis_1000_or_less": 4,
+       "rain_reports": 0,
+       "mean_temp_minus_dew_point_c": 3.8
+      },
+      "28-29": {
+       "reports": 28,
+       "mean_kmh": 0.3,
+       "calm_pct": 93,
+       "max_kmh": 4,
+       "min_vis_m": 500,
+       "fog_reports": 0,
+       "reports_vis_1000_or_less": 8,
+       "rain_reports": 0,
+       "mean_temp_minus_dew_point_c": 3.6
+      }
+     },
+     "Multan": {
+      "27-28": {
+       "reports": 28,
+       "mean_kmh": 0.0,
+       "calm_pct": 100,
+       "max_kmh": 0,
+       "min_vis_m": 1000,
+       "fog_reports": 0,
+       "reports_vis_1000_or_less": 4,
+       "rain_reports": 0,
+       "mean_temp_minus_dew_point_c": 3.6
+      },
+      "28-29": {
+       "reports": 28,
+       "mean_kmh": 0.0,
+       "calm_pct": 100,
+       "max_kmh": 0,
+       "min_vis_m": 800,
+       "fog_reports": 0,
+       "reports_vis_1000_or_less": 3,
+       "rain_reports": 0,
+       "mean_temp_minus_dew_point_c": 3.6
+      }
+     },
+     "Sialkot": {
+      "27-28": {
+       "reports": 28,
+       "mean_kmh": 0.0,
+       "calm_pct": 100,
+       "max_kmh": 0,
+       "min_vis_m": 150,
+       "fog_reports": 11,
+       "reports_vis_1000_or_less": 28,
+       "rain_reports": 0,
+       "mean_temp_minus_dew_point_c": 2.8
+      },
+      "28-29": {
+       "reports": 28,
+       "mean_kmh": 0.0,
+       "calm_pct": 100,
+       "max_kmh": 0,
+       "min_vis_m": 150,
+       "fog_reports": 14,
+       "reports_vis_1000_or_less": 16,
+       "rain_reports": 0,
+       "mean_temp_minus_dew_point_c": 2.3
+      }
+     },
+     "Amritsar": {
+      "27-28": {
+       "reports": 28,
+       "mean_kmh": 3.8,
+       "calm_pct": 25,
+       "max_kmh": 7,
+       "min_vis_m": 50,
+       "fog_reports": 16,
+       "reports_vis_1000_or_less": 17,
+       "rain_reports": 0,
+       "mean_temp_minus_dew_point_c": 1.9
+      },
+      "28-29": {
+       "reports": 28,
+       "mean_kmh": 1.3,
+       "calm_pct": 61,
+       "max_kmh": 6,
+       "min_vis_m": 0,
+       "fog_reports": 20,
+       "reports_vis_1000_or_less": 23,
+       "rain_reports": 0,
+       "mean_temp_minus_dew_point_c": 1.3
+      }
+     }
+    }
+   },
+   "source": "Airport METAR reports via Iowa Environmental Mesonet (mesonet.agron.iastate.edu), fetched 29 Nov 2026 about 18:45 PKT; data/metar/",
+   "method": "Half-hourly reports. Wind in knots converted to km/h (x 1.852), calm counted as zero. Visibility is the prevailing visibility group; fog = a report whose present-weather group is FG. Only the part of each report before the trend forecast (BECMG, TEMPO, NOSIG) is read. An airport report describes one place."
+  },
+  {
+   "id": "fires",
+   "claim": "Satellite fire spots within 250 km of Lahore (31.5497 N, 74.3436 E) per Pakistan-time day, 1 to 29 Nov 2026, all satellites",
+   "value": {
+    "days": {
+     "2026-11-01": {
+      "within_250km": 2016,
+      "within_100km": 824,
+      "crop_within_250km": 1942,
+      "pk_punjab": 1719,
+      "in_punjab": 573,
+      "two_punjabs": 2292
+     },
+     "2026-11-02": {
+      "within_250km": 1432,
+      "within_100km": 571,
+      "crop_within_250km": 1375,
+      "pk_punjab": 1150,
+      "in_punjab": 462,
+      "two_punjabs": 1612
+     },
+     "2026-11-03": {
+      "within_250km": 1693,
+      "within_100km": 577,
+      "crop_within_250km": 1634,
+      "pk_punjab": 875,
+      "in_punjab": 963,
+      "two_punjabs": 1838
+     },
+     "2026-11-04": {
+      "within_250km": 1117,
+      "within_100km": 363,
+      "crop_within_250km": 1074,
+      "pk_punjab": 903,
+      "in_punjab": 333,
+      "two_punjabs": 1236
+     },
+     "2026-11-05": {
+      "within_250km": 1066,
+      "within_100km": 307,
+      "crop_within_250km": 1038,
+      "pk_punjab": 470,
+      "in_punjab": 634,
+      "two_punjabs": 1104
+     },
+     "2026-11-06": {
+      "within_250km": 1565,
+      "within_100km": 538,
+      "crop_within_250km": 1490,
+      "pk_punjab": 1050,
+      "in_punjab": 635,
+      "two_punjabs": 1685
+     },
+     "2026-11-07": {
+      "within_250km": 1417,
+      "within_100km": 544,
+      "crop_within_250km": 1342,
+      "pk_punjab": 1029,
+      "in_punjab": 501,
+      "two_punjabs": 1530
+     },
+     "2026-11-08": {
+      "within_250km": 2745,
+      "within_100km": 658,
+      "crop_within_250km": 2657,
+      "pk_punjab": 1143,
+      "in_punjab": 1716,
+      "two_punjabs": 2859
+     },
+     "2026-11-09": {
+      "within_250km": 824,
+      "within_100km": 245,
+      "crop_within_250km": 786,
+      "pk_punjab": 461,
+      "in_punjab": 433,
+      "two_punjabs": 894
+     },
+     "2026-11-10": {
+      "within_250km": 1124,
+      "within_100km": 329,
+      "crop_within_250km": 1061,
+      "pk_punjab": 488,
+      "in_punjab": 660,
+      "two_punjabs": 1148
+     },
+     "2026-11-11": {
+      "within_250km": 1378,
+      "within_100km": 347,
+      "crop_within_250km": 1326,
+      "pk_punjab": 531,
+      "in_punjab": 897,
+      "two_punjabs": 1428
+     },
+     "2026-11-12": {
+      "within_250km": 371,
+      "within_100km": 66,
+      "crop_within_250km": 352,
+      "pk_punjab": 131,
+      "in_punjab": 258,
+      "two_punjabs": 389
+     },
+     "2026-11-13": {
+      "within_250km": 566,
+      "within_100km": 218,
+      "crop_within_250km": 543,
+      "pk_punjab": 194,
+      "in_punjab": 375,
+      "two_punjabs": 569
+     },
+     "2026-11-14": {
+      "within_250km": 418,
+      "within_100km": 135,
+      "crop_within_250km": 387,
+      "pk_punjab": 416,
+      "in_punjab": 85,
+      "two_punjabs": 501
+     },
+     "2026-11-15": {
+      "within_250km": 1068,
+      "within_100km": 239,
+      "crop_within_250km": 1016,
+      "pk_punjab": 736,
+      "in_punjab": 375,
+      "two_punjabs": 1111
+     },
+     "2026-11-16": {
+      "within_250km": 1324,
+      "within_100km": 241,
+      "crop_within_250km": 1271,
+      "pk_punjab": 530,
+      "in_punjab": 813,
+      "two_punjabs": 1343
+     },
+     "2026-11-17": {
+      "within_250km": 686,
+      "within_100km": 179,
+      "crop_within_250km": 636,
+      "pk_punjab": 450,
+      "in_punjab": 268,
+      "two_punjabs": 718
+     },
+     "2026-11-18": {
+      "within_250km": 924,
+      "within_100km": 226,
+      "crop_within_250km": 846,
+      "pk_punjab": 468,
+      "in_punjab": 419,
+      "two_punjabs": 887
+     },
+     "2026-11-19": {
+      "within_250km": 709,
+      "within_100km": 149,
+      "crop_within_250km": 663,
+      "pk_punjab": 397,
+      "in_punjab": 329,
+      "two_punjabs": 726
+     },
+     "2026-11-20": {
+      "within_250km": 654,
+      "within_100km": 197,
+      "crop_within_250km": 606,
+      "pk_punjab": 492,
+      "in_punjab": 159,
+      "two_punjabs": 651
+     },
+     "2026-11-21": {
+      "within_250km": 334,
+      "within_100km": 86,
+      "crop_within_250km": 320,
+      "pk_punjab": 229,
+      "in_punjab": 120,
+      "two_punjabs": 349
+     },
+     "2026-11-22": {
+      "within_250km": 455,
+      "within_100km": 123,
+      "crop_within_250km": 408,
+      "pk_punjab": 312,
+      "in_punjab": 128,
+      "two_punjabs": 440
+     },
+     "2026-11-23": {
+      "within_250km": 439,
+      "within_100km": 140,
+      "crop_within_250km": 379,
+      "pk_punjab": 300,
+      "in_punjab": 113,
+      "two_punjabs": 413
+     },
+     "2026-11-24": {
+      "within_250km": 342,
+      "within_100km": 72,
+      "crop_within_250km": 297,
+      "pk_punjab": 190,
+      "in_punjab": 124,
+      "two_punjabs": 314
+     },
+     "2026-11-25": {
+      "within_250km": 338,
+      "within_100km": 88,
+      "crop_within_250km": 259,
+      "pk_punjab": 251,
+      "in_punjab": 69,
+      "two_punjabs": 320
+     },
+     "2026-11-26": {
+      "within_250km": 282,
+      "within_100km": 91,
+      "crop_within_250km": 230,
+      "pk_punjab": 176,
+      "in_punjab": 62,
+      "two_punjabs": 238
+     },
+     "2026-11-27": {
+      "within_250km": 146,
+      "within_100km": 41,
+      "crop_within_250km": 128,
+      "pk_punjab": 110,
+      "in_punjab": 33,
+      "two_punjabs": 143
+     },
+     "2026-11-28": {
+      "within_250km": 185,
+      "within_100km": 42,
+      "crop_within_250km": 149,
+      "pk_punjab": 152,
+      "in_punjab": 33,
+      "two_punjabs": 185
+     },
+     "2026-11-29": {
+      "within_250km": 203,
+      "within_100km": 50,
+      "crop_within_250km": 156,
+      "pk_punjab": 143,
+      "in_punjab": 28,
+      "two_punjabs": 171
+     }
+    },
+    "d27": 146,
+    "d28": 185,
+    "d29_so_far": 203,
+    "d29_last_detection_pkt": "13:47",
+    "n_full_days": 28,
+    "mean_1_to_20": 1155,
+    "mean_21_to_26": 365,
+    "mean_27_to_28": 166,
+    "highest_day": "2026-11-08",
+    "highest": 2745,
+    "two_lowest_days": [
+     "2026-11-27",
+     "2026-11-28"
+    ],
+    "third_lowest": 282,
+    "third_lowest_day": "2026-11-26",
+    "fall_from_1_20_mean_pct": 86,
+    "within_100km_27": 41,
+    "within_100km_28": 42,
+    "within_100km_mean_1_to_20": 348,
+    "whole_in_punjab_27": 33,
+    "whole_in_punjab_28": 33,
+    "whole_in_punjab_mean_1_to_20": 544,
+    "whole_pk_punjab_27": 110,
+    "whole_pk_punjab_28": 152,
+    "whole_pk_punjab_mean_1_to_20": 682,
+    "crop_share_27_28_pct": 84
+   },
+   "source": "NASA FIRMS VIIRS and MODIS detections merged by HamariHawa's daily archive (hamarihawa.org/api/day), retrieved 29 Nov 2026 at 18:52 PKT by fetch_days.py; data/day-summaries/ (each file keeps the day's summary and the spots within 250 km of Lahore)",
+   "method": "Great-circle distance from the city centre point the site uses for Lahore. 'Whole' province figures are the archive's totals for all of Pakistani Punjab and all of Indian Punjab, not only the part within 250 km. Fire spots are satellite heat detections of every kind; the archive labels those on farmland as crop. Near-real-time data: 29 Nov was incomplete at retrieval and the latest days can still change. Satellites pass a few times a day and cannot see fires through cloud or thick fog, and small fires are missed."
+  },
+  {
+   "id": "wind_air",
+   "claim": "Lahore, 16 to 28 Nov 2026, day by day: IQAir's daily PM2.5, the mean wind at the airport from noon to 5 pm, and fire spots within 250 km",
+   "value": {
+    "days": [
+     {
+      "date": "2026-11-16",
+      "pm25": 139.1,
+      "pm25_r": 139,
+      "afternoon_wind_kmh": 9.4,
+      "fires_250km": 1324
+     },
+     {
+      "date": "2026-11-17",
+      "pm25": 127.4,
+      "pm25_r": 127,
+      "afternoon_wind_kmh": 10.8,
+      "fires_250km": 686
+     },
+     {
+      "date": "2026-11-18",
+      "pm25": 161.7,
+      "pm25_r": 162,
+      "afternoon_wind_kmh": 7.4,
+      "fires_250km": 924
+     },
+     {
+      "date": "2026-11-19",
+      "pm25": 171.6,
+      "pm25_r": 172,
+      "afternoon_wind_kmh": 5.4,
+      "fires_250km": 709
+     },
+     {
+      "date": "2026-11-20",
+      "pm25": 199.3,
+      "pm25_r": 199,
+      "afternoon_wind_kmh": 5.7,
+      "fires_250km": 654
+     },
+     {
+      "date": "2026-11-21",
+      "pm25": 226.4,
+      "pm25_r": 226,
+      "afternoon_wind_kmh": 2.7,
+      "fires_250km": 334
+     },
+     {
+      "date": "2026-11-22",
+      "pm25": 199.3,
+      "pm25_r": 199,
+      "afternoon_wind_kmh": 7.6,
+      "fires_250km": 455
+     },
+     {
+      "date": "2026-11-23",
+      "pm25": 166.0,
+      "pm25_r": 166,
+      "afternoon_wind_kmh": 8.2,
+      "fires_250km": 439
+     },
+     {
+      "date": "2026-11-24",
+      "pm25": 146.1,
+      "pm25_r": 146,
+      "afternoon_wind_kmh": 6.1,
+      "fires_250km": 342
+     },
+     {
+      "date": "2026-11-25",
+      "pm25": 184.5,
+      "pm25_r": 185,
+      "afternoon_wind_kmh": 5.9,
+      "fires_250km": 338
+     },
+     {
+      "date": "2026-11-26",
+      "pm25": 202.7,
+      "pm25_r": 203,
+      "afternoon_wind_kmh": 6.4,
+      "fires_250km": 282
+     },
+     {
+      "date": "2026-11-27",
+      "pm25": 175.1,
+      "pm25_r": 175,
+      "afternoon_wind_kmh": 4.4,
+      "fires_250km": 146
+     },
+     {
+      "date": "2026-11-28",
+      "pm25": 255.3,
+      "pm25_r": 255,
+      "afternoon_wind_kmh": 4.1,
+      "fires_250km": 185
+     }
+    ],
+    "n_days": 13,
+    "corr_afternoon_wind_pm25": -0.75,
+    "corr_fires_pm25": -0.57,
+    "corr_fires_afternoon_wind": 0.61,
+    "corr_fires_pm25_1_to_28": 0.06,
+    "n_days_1_to_28": 28,
+    "calm_days": [
+     "2026-11-21",
+     "2026-11-27",
+     "2026-11-28"
+    ],
+    "calm_days_n": 3,
+    "calm_days_mean_pm25": 219,
+    "breezy_days": [
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-22",
+     "2026-11-23"
+    ],
+    "breezy_days_n": 5,
+    "breezy_days_mean_pm25": 159,
+    "calm_threshold_kmh": 5,
+    "breezy_threshold_kmh": 7,
+    "wind_min": 2.7,
+    "wind_max": 10.8,
+    "d21_wind": 2.7,
+    "d21_pm25": 226,
+    "d21_fires": 334,
+    "d17_wind": 10.8,
+    "d17_pm25": 127,
+    "d16_fires": 1324,
+    "d16_pm25": 139,
+    "d16_wind": 9.4
+   },
+   "source": "IQAir daily figures (entry lahore_days), Lahore airport reports (entry airport), fire spots (entry fires)",
+   "method": "Pearson correlation across the days. Thirteen days is a short run and the three series are not independent from day to day; a correlation is not a cause. IQAir's day runs from 5 am to 5 am Pakistan time, the fire count from midnight to midnight."
+  },
+  {
+   "id": "forecast",
+   "claim": "What the weather and air-quality models showed for Lahore for the ten days from 29 Nov to 8 Dec 2026, as fetched at 4:51 pm on 29 Nov, set against the rules of the site's 'Breathe again' forecast",
+   "value": {
+    "days": {
+     "2026-11-29": {
+      "cams_pm25": 192,
+      "cams_ratio_to_past_week": 1.41,
+      "cams_pct_vs_past_week": "+41%",
+      "rain_mm": {
+       "ecmwf": 0.0,
+       "gfs": 0.0,
+       "icon": 0.0
+      },
+      "models_with_rain": 3,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 5.7,
+      "ventilation_m2s": 1556
+     },
+     "2026-11-30": {
+      "cams_pm25": 177,
+      "cams_ratio_to_past_week": 1.3,
+      "cams_pct_vs_past_week": "+30%",
+      "rain_mm": {
+       "ecmwf": 0.0,
+       "gfs": 0.0,
+       "icon": 0.0
+      },
+      "models_with_rain": 3,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 5.5,
+      "ventilation_m2s": 1537
+     },
+     "2026-12-01": {
+      "cams_pm25": 148,
+      "cams_ratio_to_past_week": 1.09,
+      "cams_pct_vs_past_week": "+9%",
+      "rain_mm": {
+       "ecmwf": 0.0,
+       "gfs": 0.0,
+       "icon": 0.0
+      },
+      "models_with_rain": 3,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 6.6,
+      "ventilation_m2s": 2067
+     },
+     "2026-12-02": {
+      "cams_pm25": 179,
+      "cams_ratio_to_past_week": 1.32,
+      "cams_pct_vs_past_week": "+32%",
+      "rain_mm": {
+       "ecmwf": 0.0,
+       "gfs": 0.0,
+       "icon": 0.0
+      },
+      "models_with_rain": 3,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 4.3,
+      "ventilation_m2s": 1328
+     },
+     "2026-12-03": {
+      "cams_pm25": 214,
+      "cams_ratio_to_past_week": 1.58,
+      "cams_pct_vs_past_week": "+58%",
+      "rain_mm": {
+       "ecmwf": 0.0,
+       "gfs": 0.0,
+       "icon": 0.0
+      },
+      "models_with_rain": 3,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 4.1,
+      "ventilation_m2s": 1179
+     },
+     "2026-12-04": {
+      "cams_pm25": null,
+      "cams_ratio_to_past_week": null,
+      "cams_pct_vs_past_week": null,
+      "rain_mm": {
+       "ecmwf": 1.5,
+       "gfs": 0.0,
+       "icon": 0.0
+      },
+      "models_with_rain": 3,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 7.4,
+      "ventilation_m2s": 1757
+     },
+     "2026-12-05": {
+      "cams_pm25": null,
+      "cams_ratio_to_past_week": null,
+      "cams_pct_vs_past_week": null,
+      "rain_mm": {
+       "ecmwf": 1.2,
+       "gfs": 0.0,
+       "icon": 4.5
+      },
+      "models_with_rain": 3,
+      "models_2mm_or_more": 1,
+      "rain_majority": false,
+      "wind_max_kmh_median": 8.5,
+      "ventilation_m2s": 1571
+     },
+     "2026-12-06": {
+      "cams_pm25": null,
+      "cams_ratio_to_past_week": null,
+      "cams_pct_vs_past_week": null,
+      "rain_mm": {
+       "ecmwf": 0.8,
+       "gfs": 0.0,
+       "icon": null
+      },
+      "models_with_rain": 2,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 8.8,
+      "ventilation_m2s": 4084
+     },
+     "2026-12-07": {
+      "cams_pm25": null,
+      "cams_ratio_to_past_week": null,
+      "cams_pct_vs_past_week": null,
+      "rain_mm": {
+       "ecmwf": 0.0,
+       "gfs": 0.0,
+       "icon": null
+      },
+      "models_with_rain": 2,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 9.3,
+      "ventilation_m2s": 4912
+     },
+     "2026-12-08": {
+      "cams_pm25": null,
+      "cams_ratio_to_past_week": null,
+      "cams_pct_vs_past_week": null,
+      "rain_mm": {
+       "ecmwf": 1.2,
+       "gfs": 0.0,
+       "icon": null
+      },
+      "models_with_rain": 2,
+      "models_2mm_or_more": 0,
+      "rain_majority": false,
+      "wind_max_kmh_median": 8.6,
+      "ventilation_m2s": 5272
+     },
+     "2026-12-09": {
+      "cams_pm25": null,
+      "cams_ratio_to_past_week": null,
+      "cams_pct_vs_past_week": null,
+      "rain_mm": {
+       "ecmwf": 2.2,
+       "gfs": 0.0,
+       "icon": null
+      },
+      "models_with_rain": 2,
+      "models_2mm_or_more": 1,
+      "rain_majority": false,
+      "wind_max_kmh_median": 9.3,
+      "ventilation_m2s": 5799
+     }
+    },
+    "cams_past_week_mean": 136,
+    "cams_past_week_days": {
+     "2026-11-28": 178,
+     "2026-11-27": 157,
+     "2026-11-26": 173,
+     "2026-11-25": 159,
+     "2026-11-24": 76,
+     "2026-11-23": 57,
+     "2026-11-22": 150
+    },
+    "cams_ratio_min": 1.09,
+    "cams_ratio_min_day": "2026-12-01",
+    "cams_ratio_max": 1.58,
+    "cams_ratio_max_day": "2026-12-03",
+    "cams_pct_above_min": 9,
+    "cams_pct_above_max": 58,
+    "cams_last_day": "2026-12-03",
+    "break_rule_ratio": 0.7,
+    "days_meeting_any_rule": 0,
+    "days_any_model_2mm": [
+     "2026-12-05"
+    ],
+    "wind_max_kmh_highest_median": 9.3,
+    "wind_rule_kmh": 20,
+    "wind_max_kmh_highest_any_model": 15.3,
+    "ventilation_past_week": {
+     "2026-11-28": 865,
+     "2026-11-27": 745,
+     "2026-11-26": 2113,
+     "2026-11-25": 2210,
+     "2026-11-24": 2763,
+     "2026-11-23": 3660,
+     "2026-11-22": 3615
+    },
+    "ventilation_27": 745,
+    "ventilation_28": 865,
+    "ventilation_22_to_24_min": 2763,
+    "ventilation_22_to_24_max": 3660,
+    "ventilation_past_week_median": 2210,
+    "ventilation_rule": 6000,
+    "ventilation_highest_next_10": 5272,
+    "ventilation_highest_day": "2026-12-08",
+    "ventilation_03_dec": 1179,
+    "cams_23": 57,
+    "cams_24": 76,
+    "iqair_23": 166,
+    "iqair_24": 146,
+    "cams_28": 178,
+    "iqair_28": 255
+   },
+   "source": "Open-Meteo: Copernicus CAMS PM2.5 (air-quality API) and ECMWF IFS, NOAA GFS and DWD ICON forecasts (forecast API), fetched 29 Nov 2026 at 16:51 PKT; data/forecast/",
+   "method": "The widget's rules (site/public/breathe.js): a break is a day CAMS puts at 0.7 or less of its own mean of the past seven days; beyond CAMS's horizon, rain of 2 mm or more in a majority of the models that reach the day, or a median daily maximum wind of 20 km/h or more, or afternoon ventilation (GFS mixing-layer height x wind, highest hour from 10 am to 5 pm) of at least 6,000 m2/s and 1.5 times the past week's median. These are model outputs, not measurements; the series for past days is the model's own latest analysis, not what was forecast at the time."
+  },
+  {
+   "id": "official",
+   "claim": "Official action and statements reported in the days covered",
+   "value": {
+    "psca_week": {
+     "violations": 2223,
+     "fines": 1028,
+     "warnings": 787,
+     "smoke_vehicles": 831,
+     "lahore_vehicle_echallans": 333,
+     "uncovered_material_vehicles": 1026,
+     "barbecue_chimney_smoke": 137,
+     "kiln_smoke_incidents": 23,
+     "waste_burning_incidents": 36,
+     "construction_site_violations": 168
+    },
+    "motorway": "M4 closed between Faisalabad and Pindi Bhattian early on 29 Nov because of dense fog",
+    "school_trips_km": 50
+   },
+   "source": "Dawn, 23 Nov 2026, 'PSCA intensifies operation against smog and air pollution' (dawn.com/news/2046417); Arab News Pakistan, 29 Nov 2026 (motorway police statement); Daily Pakistan, 28 Nov 2026 (School Education Department notification)",
+   "method": "Figures as reported by the newspapers from official spokespersons, for the seven days before 23 Nov, across Punjab unless marked Lahore. We read the three articles in full on 29 Nov 2026 (the report uses the first two); we have not seen the notifications themselves. The categories listed do not add up to the total."
+  },
+  {
+   "id": "clock",
+   "claim": "The same two days read by the clock: IQAir's hourly PM2.5 city figure for Lahore at the moments the explainer describes, micrograms per cubic metre",
+   "value": {
+    "low_sat": 168,
+    "low_sun": 132,
+    "low_sat_times_who": 11,
+    "low_sun_times_who": 9,
+    "at_1700_fri": 106,
+    "at_2300_fri": 199,
+    "at_1700_sat": 219,
+    "at_2300_sat": 302,
+    "evening_rise_per_hour_fri": 16,
+    "evening_rise_per_hour_sat": 14,
+    "night2_2300_to_0800_min": 297,
+    "night2_2300_to_0800_max": 322,
+    "night2_2300_to_0800_hours": 10,
+    "at_0700_sat": 280,
+    "at_0800_sat": 276,
+    "at_0700_sun": 307,
+    "at_0800_sun": 298,
+    "school_hours_sat": 278,
+    "school_hours_sun": 303,
+    "school_over_low_sat": 1.7,
+    "school_over_low_sun": 2.3,
+    "morning_fall_sat_pct": 39,
+    "morning_fall_sun_pct": 56,
+    "added_night1": 174,
+    "added_night2": 154,
+    "added_night2_from_1700": 103,
+    "at_0200_sun": 322,
+    "at_0500_sun": 297,
+    "rise_before_1700_sat": 51,
+    "sunset_pkt": "about 5:00 pm",
+    "sunrise_pkt": "about 6:45 am",
+    "weekdays": {
+     "2026-11-27": "Friday",
+     "2026-11-28": "Saturday",
+     "2026-11-29": "Sunday"
+    }
+   },
+   "source": "IQAir Lahore city page (entry lahore_hours)",
+   "method": "School hours = the mean of the hours from 7 am and 8 am. Evening rise per hour = (11 pm figure - 5 pm figure) / 6, an average: single hours ranged from -4 to +27. added_night1 = the first night's highest hour minus the 5 pm figure before it; our record starts at 5 pm on 27 Nov, so that day's afternoon low is not known. added_night2 = the second night's highest hour minus the lowest hour of the afternoon before it; added_night2_from_1700 = the same from the 5 pm figure, the like-for-like comparison with the first night. Morning fall = from the 8 am figure to the afternoon's lowest hour. Both mornings fell on a weekend, so no school run was measured; the figures say what the air was at those hours. Sunrise and sunset for Lahore in late November are approximate clock times, not from a data file."
+  },
+  {
+   "id": "lid",
+   "claim": "The GFS weather model's height of the mixing layer over Lahore (the 'lid'), metres above the ground, 26 to 29 Nov 2026",
+   "value": {
+    "afternoon_peak_m": {
+     "26": 1205.0,
+     "27": 1025.0,
+     "28": 1005.0,
+     "29": 1000.0
+    },
+    "afternoon_peak_28": 1005,
+    "afternoon_peak_hour_28": 14,
+    "night_max_m": 30,
+    "night_hours_checked": 28,
+    "night_below_m": 100,
+    "at_1700_m": {
+     "27": 10,
+     "28": 10,
+     "29": 10
+    },
+    "at_0900_m": {
+     "28": 190,
+     "29": 190
+    },
+    "peak_22": 1430,
+    "hours_28": {
+     "00:00": 25,
+     "01:00": 20,
+     "02:00": 20,
+     "03:00": 15,
+     "04:00": 15,
+     "05:00": 15,
+     "06:00": 10,
+     "07:00": 15,
+     "08:00": 55,
+     "09:00": 190,
+     "10:00": 345,
+     "11:00": 525,
+     "12:00": 740,
+     "13:00": 910,
+     "14:00": 1005,
+     "15:00": 1005,
+     "16:00": 240,
+     "17:00": 10,
+     "18:00": 10,
+     "19:00": 10,
+     "20:00": 15,
+     "21:00": 20,
+     "22:00": 20,
+     "23:00": 15
+    },
+    "hours": {
+     "2026-11-27 17:00": 10,
+     "2026-11-27 18:00": 10,
+     "2026-11-27 19:00": 10,
+     "2026-11-27 20:00": 10,
+     "2026-11-27 21:00": 20,
+     "2026-11-27 22:00": 25,
+     "2026-11-27 23:00": 30,
+     "2026-11-28 00:00": 25,
+     "2026-11-28 01:00": 20,
+     "2026-11-28 02:00": 20,
+     "2026-11-28 03:00": 15,
+     "2026-11-28 04:00": 15,
+     "2026-11-28 05:00": 15,
+     "2026-11-28 06:00": 10,
+     "2026-11-28 07:00": 15,
+     "2026-11-28 08:00": 55,
+     "2026-11-28 09:00": 190,
+     "2026-11-28 10:00": 345,
+     "2026-11-28 11:00": 525,
+     "2026-11-28 12:00": 740,
+     "2026-11-28 13:00": 910,
+     "2026-11-28 14:00": 1005,
+     "2026-11-28 15:00": 1005,
+     "2026-11-28 16:00": 240,
+     "2026-11-28 17:00": 10,
+     "2026-11-28 18:00": 10,
+     "2026-11-28 19:00": 10,
+     "2026-11-28 20:00": 15,
+     "2026-11-28 21:00": 20,
+     "2026-11-28 22:00": 20,
+     "2026-11-28 23:00": 15,
+     "2026-11-29 00:00": 10,
+     "2026-11-29 01:00": 15,
+     "2026-11-29 02:00": 15,
+     "2026-11-29 03:00": 25,
+     "2026-11-29 04:00": 20,
+     "2026-11-29 05:00": 20,
+     "2026-11-29 06:00": 20,
+     "2026-11-29 07:00": 20,
+     "2026-11-29 08:00": 70,
+     "2026-11-29 09:00": 190,
+     "2026-11-29 10:00": 340,
+     "2026-11-29 11:00": 540,
+     "2026-11-29 12:00": 735,
+     "2026-11-29 13:00": 900,
+     "2026-11-29 14:00": 985,
+     "2026-11-29 15:00": 1000,
+     "2026-11-29 16:00": 285,
+     "2026-11-29 17:00": 10
+    }
+   },
+   "source": "Open-Meteo, NOAA GFS boundary_layer_height at 31.55 N, 74.34 E, fetched 29 Nov 2026 at 16:51 PKT; data/forecast/gfs-hourly-2026-11-29T1651PKT.json",
+   "method": "A model's estimate, not a measurement: nobody measures this height over Lahore. The model's night values (10 to 30 m) sit at its lower limit, so the text says only 'under 100 m'. Past hours are the model's own latest analysis."
+  },
+  {
+   "id": "areas",
+   "claim": "Each Lahore station on the night of 28-29 Nov (7 pm to 8 am) and the afternoon of 29 Nov (10 am to 5 pm), PM2.5 in micrograms per cubic metre",
+   "value": {
+    "n": 55,
+    "rows": [
+     {
+      "station": "a-block-model-town",
+      "name": "A Block Model Town",
+      "operator": "JDWGroup",
+      "night_mean": 296,
+      "night_peak": 322,
+      "afternoon_low": 118,
+      "morning_7_8": 313,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.5,
+      "night_over_afternoon_mean": 1.9
+     },
+     {
+      "station": "allama-iqbal-town-b-lhe",
+      "name": "Allama Iqbal Town B",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 456,
+      "night_peak": 538,
+      "afternoon_low": 151,
+      "morning_7_8": 421,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 3.0,
+      "night_over_afternoon_mean": 2.2
+     },
+     {
+      "station": "arc-lahore",
+      "name": "ARC Lahore",
+      "operator": "The Urban Unit",
+      "night_mean": 367,
+      "night_peak": 426,
+      "afternoon_low": 120,
+      "morning_7_8": 346,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 3.1,
+      "night_over_afternoon_mean": 2.2
+     },
+     {
+      "station": "arkstation1",
+      "name": "Arkstation1",
+      "operator": "arkStation2",
+      "night_mean": 379,
+      "night_peak": 417,
+      "afternoon_low": 162,
+      "morning_7_8": 369,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.3,
+      "night_over_afternoon_mean": 2.0
+     },
+     {
+      "station": "arm",
+      "name": "ARM",
+      "operator": "Abdul Rehman Monnoo",
+      "night_mean": 362,
+      "night_peak": 400,
+      "afternoon_low": 162,
+      "morning_7_8": 358,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.2,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "askari-10",
+      "name": "Askari 10",
+      "operator": "Anonymous",
+      "night_mean": 154,
+      "night_peak": 175,
+      "afternoon_low": 58,
+      "morning_7_8": 148,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.7,
+      "night_over_afternoon_mean": 2.0
+     },
+     {
+      "station": "b-block-phase-5-dha",
+      "name": "B Block Phase 5 DHA",
+      "operator": "Responsible Resident",
+      "night_mean": 222,
+      "night_peak": 238,
+      "afternoon_low": 84,
+      "morning_7_8": 233,
+      "morning_hours_read": 1,
+      "night_over_afternoon": 2.6,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "barki-lahore",
+      "name": "Barki Lahore",
+      "operator": "Homer Simpson",
+      "night_mean": 331,
+      "night_peak": 432,
+      "afternoon_low": 99,
+      "morning_7_8": 349,
+      "morning_hours_read": 1,
+      "night_over_afternoon": 3.3,
+      "night_over_afternoon_mean": 2.1
+     },
+     {
+      "station": "barki-road",
+      "name": "Barki Road",
+      "operator": "Punjab Environmental Protection Agency",
+      "night_mean": 275,
+      "night_peak": 330,
+      "afternoon_low": 137,
+      "morning_7_8": 328,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.0,
+      "night_over_afternoon_mean": 1.2
+     },
+     {
+      "station": "bedian-thethar-rd-lhe",
+      "name": "Bedian Thethar Rd",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 313,
+      "night_peak": 350,
+      "afternoon_low": 140,
+      "morning_7_8": 293,
+      "morning_hours_read": 1,
+      "night_over_afternoon": 2.2,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "burki-rd-paragon-b-lhe",
+      "name": "Burki Rd Paragon B",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 335,
+      "night_peak": 396,
+      "afternoon_low": 174,
+      "morning_7_8": 368,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 1.9,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "cerp-office",
+      "name": "CERP Office",
+      "operator": "CERP Lahore",
+      "night_mean": 469,
+      "night_peak": 519,
+      "afternoon_low": 187,
+      "morning_7_8": 461,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.5,
+      "night_over_afternoon_mean": 2.1
+     },
+     {
+      "station": "civil-secretariat",
+      "name": "Civil Secretariat",
+      "operator": "The Urban Unit",
+      "night_mean": 215,
+      "night_peak": 296,
+      "afternoon_low": 68,
+      "morning_7_8": 166,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 3.2,
+      "night_over_afternoon_mean": 2.4
+     },
+     {
+      "station": "dha-phase-6",
+      "name": "DHA Phase 6",
+      "operator": "Punjab Environmental Protection Agency",
+      "night_mean": 304,
+      "night_peak": 387,
+      "afternoon_low": 133,
+      "morning_7_8": 299,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.3,
+      "night_over_afternoon_mean": 1.4
+     },
+     {
+      "station": "diamond-paint-industries-pvt-ltd",
+      "name": "Diamond Paint Industries Pvt Ltd",
+      "operator": "Diamond Paints",
+      "night_mean": 327,
+      "night_peak": 380,
+      "afternoon_low": 131,
+      "morning_7_8": 308,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.5,
+      "night_over_afternoon_mean": 1.9
+     },
+     {
+      "station": "egerton-road",
+      "name": "Egerton Road",
+      "operator": "Punjab Environmental Protection Agency",
+      "night_mean": 381,
+      "night_peak": 457,
+      "afternoon_low": 86,
+      "morning_7_8": 368,
+      "morning_hours_read": 1,
+      "night_over_afternoon": 4.5,
+      "night_over_afternoon_mean": 2.2
+     },
+     {
+      "station": "ferozepur-rd-a-lhe",
+      "name": "Ferozepur Rd A",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 262,
+      "night_peak": 303,
+      "afternoon_low": 125,
+      "morning_7_8": 255,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.1,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "foot-mouth-disease-research-centre",
+      "name": "Foot Mouth Disease Research Centre",
+      "operator": "The Urban Unit",
+      "night_mean": 442,
+      "night_peak": 491,
+      "afternoon_low": 132,
+      "morning_7_8": 469,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 3.3,
+      "night_over_afternoon_mean": 2.5
+     },
+     {
+      "station": "generation-pvt-ltd",
+      "name": "Generation Pvt Ltd",
+      "operator": "GENERATION",
+      "night_mean": 139,
+      "night_peak": 165,
+      "afternoon_low": 54,
+      "morning_7_8": 135,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.6,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "ghazi-road-interchange",
+      "name": "Ghazi Road Interchange",
+      "operator": "Pakistan",
+      "night_mean": 283,
+      "night_peak": 336,
+      "afternoon_low": 125,
+      "morning_7_8": 298,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.3,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "gt-road",
+      "name": "GT Road",
+      "operator": "Punjab Environmental Protection Agency",
+      "night_mean": 378,
+      "night_peak": 633,
+      "afternoon_low": 132,
+      "morning_7_8": 633,
+      "morning_hours_read": 1,
+      "night_over_afternoon": 2.9,
+      "night_over_afternoon_mean": 1.4
+     },
+     {
+      "station": "gurumangat-rd-b-lhe",
+      "name": "Gurumangat Rd B",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 318,
+      "night_peak": 382,
+      "afternoon_low": 120,
+      "morning_7_8": 334,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.6,
+      "night_over_afternoon_mean": 1.9
+     },
+     {
+      "station": "hbfc-society-dha-phase-5-hussainy-house",
+      "name": "HBFC Society DHA Phase 5 Hussainy House",
+      "operator": "The Urban Unit",
+      "night_mean": 181,
+      "night_peak": 205,
+      "afternoon_low": 69,
+      "morning_7_8": 172,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.6,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "hc-askari-10",
+      "name": "HC Askari 10",
+      "operator": "Haris Chaudhry",
+      "night_mean": 313,
+      "night_peak": 345,
+      "afternoon_low": 114,
+      "morning_7_8": 300,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.7,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "hiking-mountaineering-club-gcu-lahore",
+      "name": "Hiking Mountaineering Club GCU Lahore",
+      "operator": "HMC GCU Lahore",
+      "night_mean": 308,
+      "night_peak": 363,
+      "afternoon_low": 136,
+      "morning_7_8": 325,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.3,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "honda-gateway",
+      "name": "Honda Gateway",
+      "operator": "Honda Gateway",
+      "night_mean": 297,
+      "night_peak": 340,
+      "afternoon_low": 167,
+      "morning_7_8": 295,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 1.8,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "icchra-maqbool-rd-lhe",
+      "name": "Icchra Maqbool Rd",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 326,
+      "night_peak": 393,
+      "afternoon_low": 127,
+      "morning_7_8": 303,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.6,
+      "night_over_afternoon_mean": 2.0
+     },
+     {
+      "station": "ieee-punjab-university-lhr",
+      "name": "IEEE Punjab University Lhr",
+      "operator": "The Urban Unit",
+      "night_mean": 381,
+      "night_peak": 447,
+      "afternoon_low": 123,
+      "morning_7_8": 391,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 3.1,
+      "night_over_afternoon_mean": 2.5
+     },
+     {
+      "station": "johar-town-a-lhe",
+      "name": "Johar Town A",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 303,
+      "night_peak": 335,
+      "afternoon_low": 127,
+      "morning_7_8": 306,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.4,
+      "night_over_afternoon_mean": 1.7
+     },
+     {
+      "station": "johar-town-b-lhe",
+      "name": "Johar Town B",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 297,
+      "night_peak": 342,
+      "afternoon_low": 140,
+      "morning_7_8": 294,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.1,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "kickstart-mm-alam",
+      "name": "Kickstart Mm Alam",
+      "operator": "Kickstart Coworking Spaces",
+      "night_mean": 315,
+      "night_peak": 380,
+      "afternoon_low": 140,
+      "morning_7_8": 317,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.3,
+      "night_over_afternoon_mean": 1.7
+     },
+     {
+      "station": "las-lahore",
+      "name": "LAS Lahore",
+      "operator": "Lahore American School",
+      "night_mean": 300,
+      "night_peak": 337,
+      "afternoon_low": 131,
+      "morning_7_8": 327,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.3,
+      "night_over_afternoon_mean": 2.0
+     },
+     {
+      "station": "learning-alliance-intl-dha",
+      "name": "Learning Alliance Intl DHA",
+      "operator": "The Urban Unit",
+      "night_mean": 213,
+      "night_peak": 263,
+      "afternoon_low": 85,
+      "morning_7_8": 246,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.5,
+      "night_over_afternoon_mean": 2.0
+     },
+     {
+      "station": "model-town-a-lhe",
+      "name": "Model Town A",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 280,
+      "night_peak": 299,
+      "afternoon_low": 110,
+      "morning_7_8": 296,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.5,
+      "night_over_afternoon_mean": 1.9
+     },
+     {
+      "station": "model-town-cd-ground",
+      "name": "Model Town CD Ground",
+      "operator": "The Urban Unit",
+      "night_mean": 209,
+      "night_peak": 269,
+      "afternoon_low": 75,
+      "morning_7_8": 210,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.8,
+      "night_over_afternoon_mean": 2.1
+     },
+     {
+      "station": "model-town-link-rd-b-lhe",
+      "name": "Model Town Link Rd B",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 372,
+      "night_peak": 423,
+      "afternoon_low": 174,
+      "morning_7_8": 363,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.1,
+      "night_over_afternoon_mean": 1.7
+     },
+     {
+      "station": "near-ada-plot-raiwind-road",
+      "name": "Near ADA Plot Raiwind Road",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 247,
+      "night_peak": 281,
+      "afternoon_low": 112,
+      "morning_7_8": 270,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.2,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "pakistan-engineering-services-pvt-ltd",
+      "name": "Pakistan Engineering Services Pvt Ltd",
+      "operator": "PES",
+      "night_mean": 310,
+      "night_peak": 339,
+      "afternoon_low": 144,
+      "morning_7_8": 288,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.2,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "punjab-university",
+      "name": "Punjab University",
+      "operator": "Punjab Environmental Protection Agency",
+      "night_mean": 269,
+      "night_peak": 325,
+      "afternoon_low": 114,
+      "morning_7_8": 284,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.4,
+      "night_over_afternoon_mean": 1.5
+     },
+     {
+      "station": "revenue-employees-coop-housing-society",
+      "name": "Revenue Employees Coop Housing Society",
+      "operator": "SNH",
+      "night_mean": 199,
+      "night_peak": 225,
+      "afternoon_low": 83,
+      "morning_7_8": 206,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.4,
+      "night_over_afternoon_mean": 1.7
+     },
+     {
+      "station": "safari-park",
+      "name": "Safari Park",
+      "operator": "Punjab Environmental Protection Agency",
+      "night_mean": 439,
+      "night_peak": 499,
+      "afternoon_low": 210,
+      "morning_7_8": 447,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.1,
+      "night_over_afternoon_mean": 1.4
+     },
+     {
+      "station": "scarsdale-international-school",
+      "name": "Scarsdale International School",
+      "operator": "Scarsdale International School",
+      "night_mean": 261,
+      "night_peak": 281,
+      "afternoon_low": 133,
+      "morning_7_8": 263,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.0,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "shahdara",
+      "name": "Shahdara",
+      "operator": "Punjab Environmental Protection Agency",
+      "night_mean": 405,
+      "night_peak": 543,
+      "afternoon_low": 120,
+      "morning_7_8": 376,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 3.4,
+      "night_over_afternoon_mean": 2.0
+     },
+     {
+      "station": "syed-maratib-ali-road",
+      "name": "Syed Maratib Ali Road",
+      "operator": "SA",
+      "night_mean": 362,
+      "night_peak": 417,
+      "afternoon_low": 123,
+      "morning_7_8": 408,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.9,
+      "night_over_afternoon_mean": 2.1
+     },
+     {
+      "station": "the-university-of-lahore",
+      "name": "The University Of Lahore",
+      "operator": "The University of Lahore",
+      "night_mean": 339,
+      "night_peak": 394,
+      "afternoon_low": 179,
+      "morning_7_8": 359,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 1.9,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "trinity-school-lahore",
+      "name": "Trinity School Lahore",
+      "operator": "Trinity School Lahore",
+      "night_mean": 218,
+      "night_peak": 241,
+      "afternoon_low": 105,
+      "morning_7_8": 224,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.1,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "tufail-road-near-rahat-bakery",
+      "name": "Tufail Road Near Rahat Bakery",
+      "operator": "TA",
+      "night_mean": 270,
+      "night_peak": 306,
+      "afternoon_low": 109,
+      "morning_7_8": 262,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.5,
+      "night_over_afternoon_mean": 1.9
+     },
+     {
+      "station": "university-of-central-punjab",
+      "name": "University Of Central Punjab",
+      "operator": "University of Central Punjab",
+      "night_mean": 289,
+      "night_peak": 319,
+      "afternoon_low": 140,
+      "morning_7_8": 289,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.1,
+      "night_over_afternoon_mean": 1.5
+     },
+     {
+      "station": "university-of-management-and-technology",
+      "name": "University Of Management And Technology",
+      "operator": "Center for Disaster Management - UMT",
+      "night_mean": 226,
+      "night_peak": 262,
+      "afternoon_low": 97,
+      "morning_7_8": 237,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.3,
+      "night_over_afternoon_mean": 1.7
+     },
+     {
+      "station": "upper-mall-road-lhe",
+      "name": "Upper Mall Road",
+      "operator": "Pakistan Air Quality Initiative",
+      "night_mean": 324,
+      "night_peak": 373,
+      "afternoon_low": 137,
+      "morning_7_8": 359,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.4,
+      "night_over_afternoon_mean": 1.9
+     },
+     {
+      "station": "valancia-town-lahore",
+      "name": "Valancia Town Lahore",
+      "operator": "Valancia Town Lahore",
+      "night_mean": 277,
+      "night_peak": 303,
+      "afternoon_low": 135,
+      "morning_7_8": 293,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.0,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "vts",
+      "name": "VTS",
+      "operator": "VTS",
+      "night_mean": 310,
+      "night_peak": 339,
+      "afternoon_low": 130,
+      "morning_7_8": 323,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.4,
+      "night_over_afternoon_mean": 1.8
+     },
+     {
+      "station": "w-r",
+      "name": "W R",
+      "operator": "WR",
+      "night_mean": 234,
+      "night_peak": 252,
+      "afternoon_low": 111,
+      "morning_7_8": 212,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.1,
+      "night_over_afternoon_mean": 1.6
+     },
+     {
+      "station": "wagha-border",
+      "name": "Wagha Border",
+      "operator": "Punjab Environmental Protection Agency",
+      "night_mean": 104,
+      "night_peak": 180,
+      "afternoon_low": 45,
+      "morning_7_8": 73,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.3,
+      "night_over_afternoon_mean": 1.1
+     },
+     {
+      "station": "wwf-pakistan",
+      "name": "WWF Pakistan",
+      "operator": "WWF-PAKISTAN",
+      "night_mean": 298,
+      "night_peak": 331,
+      "afternoon_low": 139,
+      "morning_7_8": 310,
+      "morning_hours_read": 2,
+      "night_over_afternoon": 2.1,
+      "night_over_afternoon_mean": 1.8
+     }
+    ],
+    "all_night_above_afternoon_low": 55,
+    "ratio_median": 2.4,
+    "ratio_vs_afternoon_mean_median": 1.8,
+    "ratio_vs_afternoon_mean_min": 1.06,
+    "morning_single_hour_rows": 5,
+    "ratio_min": 1.8,
+    "ratio_max": 4.5,
+    "night_mean_min": 104,
+    "night_mean_max": 469,
+    "afternoon_low_min": 45,
+    "afternoon_low_max": 210
+   },
+   "source": "IQAir station pages (entry stations)",
+   "method": "A station is listed if it has at least 11 of the 14 night hours and at least 5 of the 8 afternoon hours. Names are made from the station's address on IQAir. Readings as displayed, not independently checked; a single sensor can be wrong, and some government stations repeat values."
+  }
+ ]
+}

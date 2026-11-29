@@ -313,6 +313,10 @@ def trends_page():
 
 
 REPORTS = [  # newest first: (path, date, title, summary per language)
+    ("/report/lahore-still-air-nov-2026/", "2026-11-30", "A winter night in Lahore, hour by hour", {
+        "en": "Two days in Lahore by the clock, with an hour-by-hour animation. The air was cleanest at 2 to 3 pm (168 and 132 µg/m³ of PM2.5), got worse from late afternoon, and stayed at or near its worst through the night and until 8 am (up to 322), on the days with the month's fewest fires nearby. A weather model puts the lid of air over the city at about 1,000 m in mid-afternoon and under 100 m at night.",
+        "ur": "لاہور کے دو دن گھڑی کے حساب سے، گھنٹہ بہ گھنٹہ متحرک خاکے کے ساتھ۔ فضا دوپہر 2 سے 3 بجے سب سے صاف رہی (PM2.5 کے 168 اور 132 µg/m³)، سہ پہر ڈھلنے سے بگڑنے لگی، اور رات بھر اور صبح 8 بجے تک اپنی بدترین حالت پر یا اس کے قریب رہی (322 تک)؛ یہ وہ دن تھے جب آس پاس مہینے کی سب سے کم آگ تھی۔ ایک موسمی ماڈل کے مطابق شہر پر ہوا کا ڈھکن دوپہر کے بعد تقریباً 1,000 میٹر پر اور رات کو 100 میٹر سے نیچے ہوتا ہے۔",
+        "hi": "लाहौर के दो दिन घड़ी के हिसाब से, घंटे-दर-घंटे ऐनिमेशन के साथ। हवा दोपहर 2 से 3 बजे सबसे साफ़ रही (PM2.5 के 168 और 132 µg/m³), दोपहर ढलने से बिगड़ने लगी, और रात भर और सुबह 8 बजे तक अपनी सबसे ख़राब हालत पर या उसके क़रीब रही (322 तक); ये वे दिन थे जब आसपास महीने की सबसे कम आग थी। एक मौसम मॉडल के मुताबिक़ शहर पर हवा का ढक्कन दोपहर बाद लगभग 1,000 मीटर पर और रात को 100 मीटर से नीचे होता है।"}),
     ("/report/ravi-drains/", "2026-11-24", "The Ravi darkens below Lahore: a nine-year satellite baseline of river colour for checking measures on sewage and industrial discharge", {
         "en": "On 47 of 49 low-cloud dates from 2018 to 2026 the Ravi was darker below Lahore than above it in satellite images, by 26% on a typical October date, with no clear trend. The fall begins about where a channel from the Mehmood Booti side enters the river. This is a baseline of colour, not of pollution, for checking measures on sewage and industrial discharge.",
         "ur": "2018 سے 2026 تک کم بادل والی 49 میں سے 47 تاریخوں پر سیٹلائٹ تصویروں میں راوی کا رنگ لاہور سے نیچے، اوپر کے مقابلے میں گہرا تھا، اکتوبر کی ایک عام تاریخ پر 26%، اور اس میں کوئی واضح رجحان نہیں۔ یہ کمی تقریباً وہیں سے شروع ہوتی ہے جہاں محمود بوٹی کی طرف سے ایک نالہ دریا میں گرتا ہے۔ یہ رنگ کا بنیادی ریکارڈ ہے، آلودگی کا نہیں، تاکہ سیوریج اور صنعتی اخراج پر اقدامات کو پرکھا جا سکے۔",
@@ -588,6 +592,7 @@ SITEMAP = [  # (path, source files whose last commit dates the page, changefreq,
     ("/", ["site/public/index.html", "site/public/app.js", "site/public/i18n.js"], "hourly", "1.0", True),
     ("/sites/", ["site/public/sites/index.html", "site/public/sites/sites.js", "site/public/sources/sites.json"], "daily", "0.9", True),
     ("/trends/", ["scripts/pages/trends-en.html", "site/public/trends/trends.js"], "daily", "0.8", True),
+    ("/report/lahore-still-air-nov-2026/", ["scripts/reports/lahore-still-air-nov-2026/article.en.html", "site/public/report/lahore-still-air-nov-2026/data.json"], "monthly", "0.8", True),
     ("/report/ravi-drains/", ["scripts/reports/ravi-drains/article.en.html", "site/public/report/ravi-drains/data.json"], "monthly", "0.8", True),
     ("/report/landfill-methane/", ["scripts/reports/landfill-methane/article.en.html", "site/public/report/landfill-methane/data.json"], "monthly", "0.8", True),
     ("/report/punjab-rain-nov-2026/", ["scripts/reports/punjab-rain-nov-2026/article.en.html", "site/public/report/punjab-rain-nov-2026/data.json"], "monthly", "0.8", True),

@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<!-- Google tag (gtag.js), only on the real site so local and preview traffic isn't counted -->
+<script>
+  if (location.hostname === "hamarihawa.org") {
+    var s = document.createElement("script");
+    s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=G-JQFHSTFN9H";
+    document.head.appendChild(s);
+  }
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JQFHSTFN9H');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A winter night in Lahore, hour by hour · HamariHawa</title>
+<meta name="description" content="Two days in Lahore by the clock, 27 to 29 November 2026, with an hour-by-hour animation: the air was cleanest at 2 to 3 pm, got worse from late afternoon, and stayed at or near its worst through the night and until 8 am, under a shallow, still layer of air, on the days with the month&#x27;s fewest fires nearby.">
+<link rel="canonical" href="https://hamarihawa.org/report/lahore-still-air-nov-2026/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A winter night in Lahore, hour by hour · HamariHawa">
+<meta property="og:description" content="Two days in Lahore by the clock, 27 to 29 November 2026, with an hour-by-hour animation: the air was cleanest at 2 to 3 pm, got worse from late afternoon, and stayed at or near its worst through the night and until 8 am, under a shallow, still layer of air, on the days with the month&#x27;s fewest fires nearby.">
+<meta property="og:site_name" content="HamariHawa">
+<meta property="og:url" content="https://hamarihawa.org/report/lahore-still-air-nov-2026/">
+<meta property="og:image" content="https://hamarihawa.org/report/lahore-still-air-nov-2026/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two days in Lahore by the clock, 27 to 29 November 2026, with an hour-by-hour animation: the air was cleanest at 2 to 3 pm, got worse from late afternoon, and stayed at or near its worst through the night and until 8 am, under a shallow, still layer of air, on the days with the month&#x27;s fewest fires nearby.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hamarihawa">
+<meta name="twitter:creator" content="@hammadtariq">
+<meta name="twitter:title" content="A winter night in Lahore, hour by hour · HamariHawa">
+<meta name="twitter:description" content="Two days in Lahore by the clock, 27 to 29 November 2026, with an hour-by-hour animation: the air was cleanest at 2 to 3 pm, got worse from late afternoon, and stayed at or near its worst through the night and until 8 am, under a shallow, still layer of air, on the days with the month&#x27;s fewest fires nearby.">
+<meta name="twitter:image" content="https://hamarihawa.org/report/lahore-still-air-nov-2026/share.jpg">
+<meta name="twitter:image:alt" content="Two days in Lahore by the clock, 27 to 29 November 2026, with an hour-by-hour animation: the air was cleanest at 2 to 3 pm, got worse from late afternoon, and stayed at or near its worst through the night and until 8 am, under a shallow, still layer of air, on the days with the month&#x27;s fewest fires nearby.">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="HamariHawa updates" href="/updates/feed.xml">
+<style>
+  .doc .kicker { font-family: var(--hand); color: var(--fire); font-size: 16px; margin-bottom: 4px; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 22px 0 26px; }
+  .fact { padding: 14px 14px 12px; }
+  .fact b { display: block; font-family: var(--hand); font-size: 34px; line-height: 1.1; color: var(--fire); }
+  .fact span { display: block; font-size: 13.5px; color: var(--ink-2); line-height: 1.35; margin-top: 4px; }
+  .fact b[dir="ltr"] { unicode-bidi: isolate; }
+  @media (max-width: 760px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+  .rfig { margin: 18px 0 8px; }
+  .rfig figcaption { font-size: 14px; color: var(--ink-2); margin-bottom: 4px; }
+  .rchart { display: block; width: 100%; height: auto; overflow: visible; }
+  .rchart .grid { stroke: var(--hair); }
+  .rchart .tick { font: 13px var(--sans); fill: var(--ink-3); }
+  .rchart .lab { font: 700 15px var(--hand); }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--ink-2); margin-top: 4px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-inline-end: 6px; }
+  .doc caption { text-align: start; color: var(--ink-3); font-size: 14px; padding-bottom: 4px; }
+  .doc td, .doc th { white-space: nowrap; }
+  .doc td:first-child, .doc th:first-child { white-space: normal; }
+  .doc table.guide td, .doc table.guide th { white-space: normal; vertical-align: top; min-width: 8.5em; font-size: 14.5px; line-height: 1.4; }
+  .doc table.guide td:first-child { min-width: 7em; }
+  .doc p.note { font-size: 14px; color: var(--ink-2); }
+  @media (max-width: 640px) {
+    .doc table.guide, .doc table.guide tbody, .doc table.guide tr, .doc table.guide td { display: block; min-width: 0; }
+    .doc table.guide thead { display: none; }
+    .doc table.guide caption { display: block; width: auto; }
+    .doc table.guide tr { padding: 10px 0; border-top: 1px solid var(--hair); }
+    .doc table.guide td { border: 0; padding: 3px 0; }
+    .doc table.guide td:first-child { font-size: 16px; }
+    .doc table.guide td + td::before { content: attr(data-l); display: block; font-size: 12.5px; color: var(--ink-3); }
+  }
+  .rshare { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 18px; }
+  .rshare span { flex: none; min-width: 0; font-size: 14px; color: var(--ink-3); margin-inline-end: 2px; }
+  .doc .rshare a, .rshare button { display: inline-block; flex: none; margin: 0; line-height: 1.4; border: 1.5px solid var(--line); background: var(--bg); border-radius: 99px; padding: 5px 14px; font: 600 14px var(--sans); text-decoration: none; cursor: pointer; color: var(--ink); }
+  .doc .rshare a.wa { background: #1f9d55; border-color: #1f9d55; color: #fff; }
+  html[lang="ur"] .rshare span, html[lang="ur"] .rshare a, html[lang="ur"] .rshare button { font-family: var(--urdu); }
+  @media print { .rshare { display: none; } }
+  html[lang="ur"] .doc .kicker, html[lang="ur"] .rchart .lab { font-family: var(--urdu); }
+  html[lang="ur"] .rfig figcaption, html[lang="ur"] .fact span, html[lang="ur"] .doc caption { font-family: var(--urdu); line-height: 2; }
+</style>
+<script>
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest && e.target.closest("[data-copy]");
+  if (!b) return;
+  const was = b.textContent;
+  try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = b.dataset.done; } catch { b.textContent = b.dataset.copy; return; }
+  setTimeout(() => (b.textContent = was), 2000);
+});
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Report",
+ "@id": "https://hamarihawa.org/report/lahore-still-air-nov-2026/#report",
+ "name": "A winter night in Lahore, hour by hour",
+ "headline": "A winter night in Lahore, hour by hour",
+ "url": "https://hamarihawa.org/report/lahore-still-air-nov-2026/",
+ "datePublished": "2026-11-30",
+ "inLanguage": [
+  "en",
+  "ur",
+  "hi"
+ ],
+ "author": {
+  "@type": "Person",
+  "@id": "https://hammadtariq.com/#me",
+  "name": "Hammad Tariq",
+  "url": "https://hammadtariq.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "@id": "https://hamarihawa.org/#org",
+  "name": "HamariHawa",
+  "url": "https://hamarihawa.org/"
+ },
+ "isPartOf": {
+  "@id": "https://hamarihawa.org/#website"
+ },
+ "abstract": "An explainer with its evidence. IQAir's hourly PM2.5 figure for Lahore, followed from 5 pm on 27 November to 5 pm on 29 November 2026, was lowest at 2 to 3 pm on both days (168 and 132 µg/m³), began rising in the late afternoon, and was at or near its highest from late night to 8 am (280 at 7 am on 28 November, 322 at 2 am on 29 November). The first night added 174 µg/m³ to the 5 pm figure and the second 103; the second ended higher because the afternoon before it cleared less, so it started from about twice the level. A weather model puts the mixing layer at about 1,000 m in mid-afternoon and under 100 m from about 5 pm to about 9 am; that height is not measured over Lahore, and the data cannot separate a lower layer from higher evening emissions. Lahore airport's wind averaged under 2 km/h on both nights, which was ordinary for the fortnight. NASA's satellites recorded 146 and 185 fire spots within 250 km of Lahore on 27 and 28 November, the two lowest daily counts of 1 to 28 November, against an average of 1,155 a day from 1 to 20 November, while IQAir's daily figure for 28 November, 255 µg/m³, was the highest since 2 November. The page records these days as a baseline for checking measures against year-round sources of pollution. It covers two nights, does not show which sources produced the pollution, and does not measure whether any measure is working.",
+ "isBasedOn": {
+  "@type": "Dataset",
+  "name": "Evidence for \"A winter night in Lahore, hour by hour\"",
+  "url": "https://hamarihawa.org/report/lahore-still-air-nov-2026/data.json",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ }
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c2 6 9 9 9 17a9 9 0 0 1-18 0c0-5 3-7 4-11 1 3 2 4 3 4 0-4 0-7 2-10z' fill='none' stroke='%23d62d20' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap">
+<link rel="stylesheet" href="/app.css?v=202610290000">
+<style>
+  .doc { max-width: 760px; margin: 0 auto; padding: 36px 20px 60px; }
+  .doc h1 { font-family: var(--hand); font-size: clamp(32px, 5vw, 44px); }
+  .doc h2 { font-size: 23px; margin: 34px 0 8px; }
+  .doc h3 { font-size: 18px; margin: 20px 0 6px; }
+  .doc p, .doc li { color: var(--ink-2); font-size: 16.5px; line-height: 1.65; }
+  .doc p + p { margin-top: 10px; }
+  .doc ul, .doc ol { padding-inline-start: 22px; margin: 8px 0; }
+  .doc li + li { margin-top: 6px; }
+  .doc code { font-size: 14px; background: #f4f2ec; padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  .doc.wide { max-width: 980px; }
+  .doc .byline { color: var(--ink-3); font-size: 14px; margin-top: 4px; }
+  .doc .lede { font-size: 18px; color: var(--ink); margin-top: 8px; }
+  .doc .callout { padding: 16px 20px; margin: 22px 0; }
+  .doc .callout p { color: var(--ink); }
+  .doc .entry { padding: 18px 0; border-top: 1px dashed var(--hair); }
+  .doc .entry time { font-family: var(--hand); color: var(--ink-3); font-size: 15px; }
+  .doc .entry h2 { margin: 2px 0 6px; font-size: 21px; }
+  .doc .entry h2 a { color: inherit; text-decoration: none; }
+  .doc table { border-collapse: collapse; width: 100%; font-size: 14.5px; margin: 10px 0; }
+  .doc th, .doc td { text-align: start; padding: 6px 8px; border-bottom: 1px solid var(--hair); vertical-align: top; color: var(--ink-2); }
+  .doc .table-wrap { overflow-x: auto; }
+  article[hidden] { display: none; }
+  html[lang="ur"] .doc p, html[lang="ur"] .doc li, html[lang="ur"] .doc td { line-height: 2.2; font-size: 15.5px; }
+  html[lang="ur"] .doc h1, html[lang="ur"] .doc h2, html[lang="ur"] .doc h3 { font-family: var(--urdu); line-height: 1.9; }
+  @media (max-width: 860px) { .doc { padding: 24px 16px 48px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="HamariHawa home">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3c2 6 9 9 9 17a9 9 0 0 1-18 0c0-5 3-7 4-11 1 3 2 4 3 4 0-4 0-7 2-10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 24c4-2 7 2 11 0s7-2 11 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+    <span class="word">HamariHawa</span>
+  </a>
+  <nav class="menu" aria-label="Pages">
+    <a href="/" data-nav="map" data-en="Live map" data-ur="تازہ نقشہ" data-hi="लाइव नक्शा">Live map</a>
+    <a href="/air/" data-nav="air" data-en="City air" data-ur="شہروں کی ہوا" data-hi="शहरों की हवा">City air</a>
+    <a href="/rankings/" data-nav="rankings" data-en="Rankings" data-ur="درجہ بندی" data-hi="रैंकिंग">Rankings</a>
+    <a href="/sites/" data-nav="sites" data-en="Pollution sites" data-ur="آلودگی کے مقامات" data-hi="प्रदूषण के ठिकाने">Pollution sites</a>
+    <a href="/trends/" data-nav="trends" data-en="Fire trends" data-ur="آگ کا رجحان" data-hi="आग का रुझान">Fire trends</a>
+    <a href="/reports/" data-nav="reports" aria-current="page" data-en="Reports" data-ur="رپورٹس" data-hi="रिपोर्ट">Reports</a>
+    <a href="/about/" data-nav="about" data-en="About" data-ur="تعارف" data-hi="परिचय">About</a>
+  </nav>
+  <div class="top-right">
+    <a class="gh" href="https://github.com/hammadtq/hamarihawa" aria-label="Source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en">EN</button><button data-lang="ur" lang="ur">اردو</button><button data-lang="hi" lang="hi">हिन्दी</button>
+    </div>
+  </div>
+</header>
+
+<main class="doc wide">
+<article data-lang="en">
+  <p class="kicker">Explainer · 30 Nov 2026</p>
+  <h1>A winter night in Lahore, hour by hour</h1>
+  <p class="byline">By <a href="https://hammadtariq.com/" rel="author">Hammad Tariq</a></p>
+  <div class="rshare"><span>Share this report</span><a class="wa" href="https://wa.me/?text=A%20winter%20night%20in%20Lahore%2C%20hour%20by%20hour%20https%3A//hamarihawa.org/report/lahore-still-air-nov-2026/" target="_blank" rel="noopener">WhatsApp</a><a href="https://x.com/intent/post?text=A%20winter%20night%20in%20Lahore%2C%20hour%20by%20hour&amp;url=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F" target="_blank" rel="noopener">Facebook</a><button type="button" data-copy="https://hamarihawa.org/report/lahore-still-air-nov-2026/" data-done="Link copied">Copy link</button></div>
+  <p class="lede">On two winter days in Lahore the air began getting worse in the late afternoon, before the sun was down. It stayed at or near its worst through the night and into the morning, started to clear after 8 am, and was at its best in the middle of the afternoon. Then it began again.</p>
+  <div class="nightanim" data-alt="Animation of Lahore over two days, one hour at a time. A dashed line, the lid of air over the city, sits about 1,000 metres up in mid-afternoon and drops to just above the rooftops from sunset until the next morning. The haze under it thickens through the night as the PM2.5 figure rises, and thins the next afternoon" data-hours="midnight|1 am|2 am|3 am|4 am|5 am|6 am|7 am|8 am|9 am|10 am|11 am|noon|1 pm|2 pm|3 pm|4 pm|5 pm|6 pm|7 pm|8 pm|9 pm|10 pm|11 pm" data-days="Friday 27 Nov|Saturday 28 Nov|Sunday 29 Nov" data-unit="µg/m³ of PM2.5, {x} times the WHO guideline for a day" data-lid="the lid: about {m} m up" data-lid-low="the lid: under 100 m" data-ph-sunset="Towards sunset. The ground cools and the lid comes down." data-ph-evening="Evening. The hours of traffic and cooking, under a low lid." data-ph-night="Night. The streets empty, and the air does not clear." data-ph-morning="Morning. The air is still at or near the night's worst as the day starts." data-ph-late="Late morning. The sun lifts the lid and the air starts to clear." data-ph-afternoon="Mid-afternoon. The lid is at its highest: the best air of the day." data-play="Play" data-pause="Pause"></div>
+  <p class="note">Each step is one hour, from 5 pm on Friday 27 November to 5 pm on Sunday 29 November 2026. The number is IQAir's figure for the city in that hour. The dashed line is a weather model's estimate of the lid, the top of the layer in which the city's air mixes. The city and the haze are a drawing, not to scale.</p>
+  <p>This page follows those two days hour by hour, using the 57 air monitors that IQAir shows for the city. These were not days of heavy crop burning: satellites saw fewer fires around Lahore on 27 and 28 November than on any earlier day of the month. The numbers are fine particles in the air (PM2.5), in micrograms per cubic metre; the World Health Organization's guideline for a whole day is 15.</p>
+  <div class="facts"><div class="fact sketch"><b dir="ltr">2–3 pm</b><span>the cleanest hours on both days, at 168 and 132; still about ten times the WHO guideline for a day</span></div><div class="fact sketch"><b dir="ltr">278, 303</b><span>the air from 7 to 9 am on the two mornings, about twice the afternoon's lowest hour</span></div><div class="fact sketch"><b dir="ltr">+174, +103</b><span>what each of the two nights added to the 5 pm figure by its highest hour</span></div><div class="fact sketch"><b dir="ltr">146</b><span>fire spots within 250 km of Lahore on 27 November, the fewest of any day from 1 to 28 November</span></div></div>
+
+  <h2 id="clock">The day, by the clock</h2>
+  <figure class="rfig"><img src="clock.svg" alt="Lahore's hourly PM2.5 figure for two days laid out by the clock from 5 pm to 5 pm. Both days are lowest at 2 to 3 pm, rise from late afternoon, are highest from late night to 8 am and fall again by early afternoon. The first night reaches 280 and the second 322" style="width:100%;height:auto"></figure>
+  <p><b>Mid-afternoon: the best air of the day.</b> On both days the lowest hour came at 2 or 3 pm: 168 on Saturday and 132 on Sunday. That is the best Lahore got on those two days, and it was 9 to 11 times the WHO guideline for a day.</p>
+  <p><b>Late afternoon and evening: the rise.</b> The sun sets at about 5 pm at this time of year, and the rise began before that. On Saturday the figure turned up from 3 pm and had put on 51 by 5 pm. Through the evening it climbed by 14 to 16 an hour on average: from 106 at 5 pm on Friday to 199 by 11 pm, and from 219 to 302 on Saturday. These are also the hours of the evening traffic and of cooking.</p>
+  <p><b>The night: the city asleep in it.</b> The air did not improve once the streets emptied. On Friday night the figure rose every hour until 7 am. On Saturday night it reached about 300 by 11 pm and stayed between 297 and 322 for 10 hours, until 9 am; its highest hour was 2 am.</p>
+  <p><b>7 to 9 am: at or near the night's worst, as the day starts.</b> The figure was 280 and 276 at 7 and 8 am on Saturday, and 307 and 298 on Sunday. On Saturday 7 am was the worst hour of the night. Those are the hours when, on a school day, children leave home. The air then was about twice as polluted as it would be by mid-afternoon (1.7 times on Saturday, 2.3 times on Sunday). The two mornings were a Saturday and a Sunday, so we have not yet measured a full school and working day.</p>
+  <p><b>From 8 am: it clears.</b> From 8 am the figure fell every hour until mid-afternoon, by 39% on Saturday and 56% on Sunday. Then the rise began again.</p>
+
+  <h2 id="lid">Why: a lid over the city</h2>
+  <figure class="rfig"><img src="lid.svg" alt="Drawing of Lahore at about 3 pm and at midnight. In the afternoon the lid of air is about 1,000 metres up and the pollution is spread through a deep layer. At midnight the lid is under 100 metres, just above the rooftops, and the pollution is packed beneath it" style="width:100%;height:auto"></figure>
+  <p>Think of a pot on a stove with its lid on. During the day the sun warms the ground, the warm air rises and mixes, and whatever the city puts into the air is spread through a deep layer. A weather model puts the top of that layer at about 1,000 m over Lahore at 2 to 3 pm on these days. As the sun gets low the ground cools quickly, the air next to it turns colder than the air above, and it stops rising. The model's layer collapses between 3 and 5 pm, to under 100 m, and stays there until about 9 the next morning.</p>
+  <p>The city does not stop at sunset. Traffic, kitchens, heaters, kilns, factories and fires keep adding to the air, but now into a layer many times shallower, and on these nights there was almost no wind to carry it away: Lahore airport's wind averaged 1.9 and 1.1 km/h. The same city fills a much smaller space, which would explain why the figure climbs. The timing in the monitors broadly matches the model: the air is cleanest when the lid is highest, gets worse as the lid comes down in the late afternoon, and clears as it lifts in the morning.</p>
+  <p>It is not a full account. Early on Sunday the figure fell from 322 to 297 while the model's lid did not move, and these data cannot separate a lower lid from more being emitted in the evening. The height of the lid is a weather model's estimate. Nobody measures it over Lahore, and the model's night-time figure is at its lower limit, so we say only that it is under 100 m.</p>
+
+  <h2 id="fail">When the afternoon does not clear it</h2>
+  <p>The second night was the worse of the two, but it did not add more. Friday night added 174 to the 5 pm figure by its highest hour. Saturday night added 103, and still ended higher, at 322, because it started from about twice the level: Saturday afternoon only got down to 168, and by 5 pm the figure was back at 219, against 106 at 5 pm on Friday. Our record starts at 5 pm on Friday, so we do not know how low that afternoon got. IQAir's daily figure for 28 November, 255, was the highest since 2 November.</p>
+  <p>So a winter day in Lahore depends on two things: how much the night adds, and how far the next afternoon clears it. When an afternoon leaves the air higher than the afternoon before, the next night starts higher. Sunday afternoon cleared further, to 132. The wind at the airport does not explain the difference by itself: it averaged 4.4 km/h on Friday afternoon, 4.1 on Saturday and 5.1 on Sunday, all weak and close together.</p>
+  <p>It does not have to get worse every day. In November IQAir's daily figure never rose for more than 4 days in a row (18 to 21 November) before falling again. We have hourly readings only for these two days, so we cannot say whether those earlier runs worked the same way.</p>
+
+  <h2 id="areas">Area by area</h2>
+  <p>The pattern held across the city. At every one of the 55 monitors with enough readings, the night average was above the afternoon average, typically 1.8 times as high, and 2.4 times the afternoon's lowest hour. The levels differed a great deal from one place to another: the night average ran from 104 to 469.</p>
+  <details><summary>Find a monitor near you (55 monitors, night of 28 to 29 November)</summary>
+  <div class="table-wrap"><table><caption>PM2.5 in µg/m³. Night = 7 pm to 8 am. 7 to 9 am = the average of the hours from 7 am and 8 am; at 5 monitors only one of the two had a reading. Afternoon = lowest hour from 10 am to 5 pm on 29 November. A dash means no reading. Readings are as IQAir displayed them; a single sensor can be wrong</caption>
+    <thead><tr><th>Monitor (IQAir's name)</th><th>Night average</th><th>7 to 9 am</th><th>Lowest afternoon hour</th></tr></thead>
+    <tbody>
+      <tr><td dir="ltr">A Block Model Town</td><td>296</td><td>313</td><td>118</td></tr>
+      <tr><td dir="ltr">Allama Iqbal Town B</td><td>456</td><td>421</td><td>151</td></tr>
+      <tr><td dir="ltr">ARC Lahore</td><td>367</td><td>346</td><td>120</td></tr>
+      <tr><td dir="ltr">Arkstation1</td><td>379</td><td>369</td><td>162</td></tr>
+      <tr><td dir="ltr">ARM</td><td>362</td><td>358</td><td>162</td></tr>
+      <tr><td dir="ltr">Askari 10</td><td>154</td><td>148</td><td>58</td></tr>
+      <tr><td dir="ltr">B Block Phase 5 DHA</td><td>222</td><td>233</td><td>84</td></tr>
+      <tr><td dir="ltr">Barki Lahore</td><td>331</td><td>349</td><td>99</td></tr>
+      <tr><td dir="ltr">Barki Road</td><td>275</td><td>328</td><td>137</td></tr>
+      <tr><td dir="ltr">Bedian Thethar Rd</td><td>313</td><td>293</td><td>140</td></tr>
+      <tr><td dir="ltr">Burki Rd Paragon B</td><td>335</td><td>368</td><td>174</td></tr>
+      <tr><td dir="ltr">CERP Office</td><td>469</td><td>461</td><td>187</td></tr>
+      <tr><td dir="ltr">Civil Secretariat</td><td>215</td><td>166</td><td>68</td></tr>
+      <tr><td dir="ltr">DHA Phase 6</td><td>304</td><td>299</td><td>133</td></tr>
+      <tr><td dir="ltr">Diamond Paint Industries Pvt Ltd</td><td>327</td><td>308</td><td>131</td></tr>
+      <tr><td dir="ltr">Egerton Road</td><td>381</td><td>368</td><td>86</td></tr>
+      <tr><td dir="ltr">Ferozepur Rd A</td><td>262</td><td>255</td><td>125</td></tr>
+      <tr><td dir="ltr">Foot Mouth Disease Research Centre</td><td>442</td><td>469</td><td>132</td></tr>
+      <tr><td dir="ltr">Generation Pvt Ltd</td><td>139</td><td>135</td><td>54</td></tr>
+      <tr><td dir="ltr">Ghazi Road Interchange</td><td>283</td><td>298</td><td>125</td></tr>
+      <tr><td dir="ltr">GT Road</td><td>378</td><td>633</td><td>132</td></tr>
+      <tr><td dir="ltr">Gurumangat Rd B</td><td>318</td><td>334</td><td>120</td></tr>
+      <tr><td dir="ltr">HBFC Society DHA Phase 5 Hussainy House</td><td>181</td><td>172</td><td>69</td></tr>
+      <tr><td dir="ltr">HC Askari 10</td><td>313</td><td>300</td><td>114</td></tr>
+      <tr><td dir="ltr">Hiking Mountaineering Club GCU Lahore</td><td>308</td><td>325</td><td>136</td></tr>
+      <tr><td dir="ltr">Honda Gateway</td><td>297</td><td>295</td><td>167</td></tr>
+      <tr><td dir="ltr">Icchra Maqbool Rd</td><td>326</td><td>303</td><td>127</td></tr>
+      <tr><td dir="ltr">IEEE Punjab University Lhr</td><td>381</td><td>391</td><td>123</td></tr>
+      <tr><td dir="ltr">Johar Town A</td><td>303</td><td>306</td><td>127</td></tr>
+      <tr><td dir="ltr">Johar Town B</td><td>297</td><td>294</td><td>140</td></tr>
+      <tr><td dir="ltr">Kickstart Mm Alam</td><td>315</td><td>317</td><td>140</td></tr>
+      <tr><td dir="ltr">LAS Lahore</td><td>300</td><td>327</td><td>131</td></tr>
+      <tr><td dir="ltr">Learning Alliance Intl DHA</td><td>213</td><td>246</td><td>85</td></tr>
+      <tr><td dir="ltr">Model Town A</td><td>280</td><td>296</td><td>110</td></tr>
+      <tr><td dir="ltr">Model Town CD Ground</td><td>209</td><td>210</td><td>75</td></tr>
+      <tr><td dir="ltr">Model Town Link Rd B</td><td>372</td><td>363</td><td>174</td></tr>
+      <tr><td dir="ltr">Near ADA Plot Raiwind Road</td><td>247</td><td>270</td><td>112</td></tr>
+      <tr><td dir="ltr">Pakistan Engineering Services Pvt Ltd</td><td>310</td><td>288</td><td>144</td></tr>
+      <tr><td dir="ltr">Punjab University</td><td>269</td><td>284</td><td>114</td></tr>
+      <tr><td dir="ltr">Revenue Employees Coop Housing Society</td><td>199</td><td>206</td><td>83</td></tr>
+      <tr><td dir="ltr">Safari Park</td><td>439</td><td>447</td><td>210</td></tr>
+      <tr><td dir="ltr">Scarsdale International School</td><td>261</td><td>263</td><td>133</td></tr>
+      <tr><td dir="ltr">Shahdara</td><td>405</td><td>376</td><td>120</td></tr>
+      <tr><td dir="ltr">Syed Maratib Ali Road</td><td>362</td><td>408</td><td>123</td></tr>
+      <tr><td dir="ltr">The University Of Lahore</td><td>339</td><td>359</td><td>179</td></tr>
+      <tr><td dir="ltr">Trinity School Lahore</td><td>218</td><td>224</td><td>105</td></tr>
+      <tr><td dir="ltr">Tufail Road Near Rahat Bakery</td><td>270</td><td>262</td><td>109</td></tr>
+      <tr><td dir="ltr">University Of Central Punjab</td><td>289</td><td>289</td><td>140</td></tr>
+      <tr><td dir="ltr">University Of Management And Technology</td><td>226</td><td>237</td><td>97</td></tr>
+      <tr><td dir="ltr">Upper Mall Road</td><td>324</td><td>359</td><td>137</td></tr>
+      <tr><td dir="ltr">Valancia Town Lahore</td><td>277</td><td>293</td><td>135</td></tr>
+      <tr><td dir="ltr">VTS</td><td>310</td><td>323</td><td>130</td></tr>
+      <tr><td dir="ltr">W R</td><td>234</td><td>212</td><td>111</td></tr>
+      <tr><td dir="ltr">Wagha Border</td><td>104</td><td>73</td><td>45</td></tr>
+      <tr><td dir="ltr">WWF Pakistan</td><td>298</td><td>310</td><td>139</td></tr>
+    </tbody></table></div></details>
+
+  <h2 id="unknown">What this does not tell you</h2>
+  <ul>
+    <li><b>Which sources.</b> The monitors count particles. They cannot say how much came from traffic, industry, kilns, waste burning or household fuel, or how much was older smoke still in the air.</li>
+    <li><b>Every winter night.</b> This is two nights in late November with almost no wind, one ending on a Saturday morning and one on a Sunday. We are capturing more days to see how a typical one looks; IQAir shows only the last 48 hours of hourly readings.</li>
+    <li><b>What is safe.</b> We report which hours were lowest and highest. Even the lowest hour was far above the WHO guideline, and we do not give health advice.</li>
+  </ul>
+
+  <h2 id="evidence">The evidence</h2>
+  <p>The rest of this page is the record behind the explainer: the fire counts, the hourly and daily figures, the stations, the weather reports, the other cities, the forecast for the next ten days and the limits of the data. It also sets these days down as a baseline against which Punjab's measures on year-round pollution sources can be checked later.</p>
+  <div class="callout sketch"><p><b>Check this page.</b> Every number here is in <a href="data.json"><code>data.json</code></a>, with its source and method, and the raw files and scripts sit alongside it. Air readings are what IQAir displayed on 29 November; they come from sensors run by 31 different operators and are not independently quality-checked. Fire counts are satellite heat detections of every kind, most of them on farmland, and fog and cloud can hide fires. Wind, fog and visibility come from one place, Lahore airport. This is a monitoring page: it sets out what the instruments show and says plainly what they cannot show.</p></div>
+
+  <h2 id="check">What is being checked</h2>
+  <p>Punjab's smog measures fall into two groups. One is aimed at crop-residue fires, which burn for a few weeks after the rice harvest. The other is aimed at sources that run all year inside and around the cities. In the week before 23 November, the Punjab Safe Cities Authority reported 2,223 environmental violations across the province, among them 831 vehicles giving off smoke, 1,026 vehicles carrying construction material uncovered, 168 violations at construction sites, 137 cases of smoke from barbecue outlets and chimneys, 36 of waste burning and 23 of smoke from brick kilns (Dawn, 23 November).</p>
+  <p>Fire counts around Lahore have fallen steeply since the middle of November. On 27 and 28 November there were fewer fires nearby than on any earlier day of the month, so these days show something close to the air the second group of measures has to improve. This report records them as a baseline, so that later still days, this winter and next, can be compared with them.</p>
+
+  <h2 id="fires">Fewer fires, and the worst day since 2 November</h2>
+  <figure class="rfig"><img src="fires-air.svg" alt="Two charts for 1 to 28 November 2026. The first shows daily fire spots within 250 km of Lahore falling from 2,745 on 8 November to 146 on 27 November. The second shows IQAir's daily PM2.5 figure for Lahore, which is 89 on 13 November and 255 on 28 November" style="width:100%;height:auto"></figure>
+  <p>The count of fire spots within 250 km of Lahore peaked at 2,745 on 8 November and averaged 1,155 a day from 1 to 20 November. From 21 to 26 November the average was 365. On 27 and 28 November it was 146 and 185, 86% below the average of 1 to 20 November; the next lowest day of the month had 282. About 84% of the spots on those two days were on farmland. Within 100 km of the city there were 41 spots on the 27th and 42 on the 28th, against an average of 348 from 1 to 20 November. For 29 November the count stood at 203 when we retrieved it, with nothing recorded after 1:47 pm, so that day is incomplete and we do not rank it.</p>
+  <p>The fall was on both sides of the border. Across the whole of Indian Punjab the count was 33 on each of 27 and 28 November, against an average of 544 a day from 1 to 20 November. Across the whole of Pakistani Punjab it was 110 and 152, against 682.</p>
+  <p>Lahore's air did not follow. IQAir's daily figure was 146 µg/m³ on 24 November, 185 on the 25th, 203 on the 26th, 175 on the 27th and 255 on the 28th. Of the 29 days from 31 October to 28 November only 2 November was higher, at 283, and each of the 25 days in between was lower. On the one day we could check, IQAir's daily figure matched the hours from 5 am to 5 am in Pakistan, so its figure for 28 November takes in most of the night of 28 to 29 November. The WHO guideline for PM2.5 over 24 hours is 15 µg/m³.</p>
+
+  <h2 id="nights">The two nights in numbers</h2>
+  <figure class="rfig"><img src="lahore.svg" alt="Bar chart of IQAir's hourly PM2.5 figure for Lahore from 5 pm on 27 November to 5 pm on 29 November 2026. It rises from 106 to 280 by 7 am on 28 November, falls only to 168 that afternoon, rises to 322 at 2 am on 29 November and falls to 132 that afternoon" style="width:100%;height:auto"></figure>
+  <div class="table-wrap"><table><caption>IQAir's city figure for Lahore, PM2.5 in µg/m³, and Lahore airport's weather reports. A night here is 7 pm to 8 am</caption>
+    <thead><tr><th></th><th>Night of 27–28 Nov</th><th>Night of 28–29 Nov</th></tr></thead>
+    <tbody>
+    <tr><td>City figure at 5 pm, before the night</td><td>106</td><td>219</td></tr>
+    <tr><td>Average over the night</td><td>226</td><td>299</td></tr>
+    <tr><td>Highest hour</td><td>280 (7 am)</td><td>322 (2 am)</td></tr>
+    <tr><td>Hours at 300 or more</td><td>0</td><td>8</td></tr>
+    <tr><td>Average wind at the airport, km/h</td><td>1.9</td><td>1.1</td></tr>
+    <tr><td>Airport reports with no wind at all</td><td>61%</td><td>75%</td></tr>
+    <tr><td>Lowest visibility at the airport, m</td><td>600</td><td>600</td></tr>
+    </tbody></table></div>
+  <p>At 5 pm on 27 November the city figure stood at 106 µg/m³. It rose through the night without a break and reached 280 in the hour from 7 am on the 28th, a rise of 174 in 14 hours.</p>
+  <p>The day that followed did not clear it. The lowest hour of Saturday 28 November was 168, at 2 pm, and by 5 pm the figure was back at 219, about twice the level of the same hour a day earlier. The second night started from there. From 9 pm to 8 am, 12 hours in a row, every hour was higher than the worst hour of the night before. The figure reached 322 at 2 am on the 29th, 3.1 times its level 33 hours earlier, and the night averaged 299 against 226, 32% higher.</p>
+  <p>Sunday 29 November cleared further than Saturday had: the lowest hour was 132, at 3 pm, and the figure at 5 pm was 146.</p>
+
+  <h2 id="stations">Across the city</h2>
+  <p>IQAir's Lahore page linked 57 stations on 29 November, and 56 of them had enough readings on both nights to compare. 54 read higher on the second night, with a typical rise of 31%. The two that did not were at the Wagah border, on the city's eastern edge, and in Askari 10. Of the 9 stations run by the Punjab Environmental Protection Agency, 8 read higher. Of all 57 stations, 25 had at least one hour at 300 µg/m³ or more on the first night and 41 on the second.</p>
+  <p>IQAir also shows city figures for two gases that come mainly from burning fuel. Nitrogen dioxide was about the same on the two evenings: it averaged 86 µg/m³ from 7 pm to 11 pm on the 27th and 79 on the 28th, against 24 on the afternoon of the 28th. Carbon monoxide was 2.3 times higher on the second evening than on the first and reached its highest hour at 11 pm. The two gases do not tell the same story, IQAir's page does not say how many instruments each figure rests on, and the carbon monoxide figure jumps from hour to hour, so we do not draw a conclusion from them.</p>
+
+  <h2 id="weather">The weather</h2>
+  <p>No rain was reported at Lahore airport on any of the 14 nights from 15 November. The one thing its reports show on these two nights and on none of the 12 before is fog: at 7 am and 7:30 am on both 28 and 29 November, with visibility down to 600 m. The difference from earlier nights is small, since the lowest visibility on those was 800 m, reported as mist, and on the first night the fog came at the end of the rise, not before it. Early on the 29th the motorway police closed part of the M4 between Faisalabad and Pindi Bhattian because of dense fog (Arab News, 29 November).</p>
+  <p>The wind at night was not new. On every one of the 14 nights the airport's wind averaged under 5 km/h, between 0.3 and 4.2. The two nights in this report, at 1.9 and 1.1 km/h, were ordinary for the fortnight. The strongest wind in any single night report was 11 km/h.</p>
+  <p>The afternoons differed more. From noon to 5 pm the wind averaged 4.1 km/h on 28 November and 4.4 on the 27th, two of the three weakest afternoons of the 13 days. A weather model's estimate of how well the afternoon air mixes and moves, the depth of the mixing layer multiplied by the wind, was 745 and 865 m²/s on 27 and 28 November, against 2,763 to 3,660 from 22 to 24 November. That is a model's figure, not a measurement.</p>
+  <div class="table-wrap"><table><caption>Lahore, day by day: fire spots within 250 km, average wind at the airport from noon to 5 pm, and IQAir's daily PM2.5 figure</caption>
+    <thead><tr><th>Date</th><th>Fire spots within 250 km</th><th>Afternoon wind, km/h</th><th>PM2.5, µg/m³</th></tr></thead>
+    <tbody>
+    <tr><td>16 Nov</td><td>1,324</td><td>9.4</td><td>139</td></tr>
+    <tr><td>17 Nov</td><td>686</td><td>10.8</td><td>127</td></tr>
+    <tr><td>18 Nov</td><td>924</td><td>7.4</td><td>162</td></tr>
+    <tr><td>19 Nov</td><td>709</td><td>5.4</td><td>172</td></tr>
+    <tr><td>20 Nov</td><td>654</td><td>5.7</td><td>199</td></tr>
+    <tr><td>21 Nov</td><td>334</td><td>2.7</td><td>226</td></tr>
+    <tr><td>22 Nov</td><td>455</td><td>7.6</td><td>199</td></tr>
+    <tr><td>23 Nov</td><td>439</td><td>8.2</td><td>166</td></tr>
+    <tr><td>24 Nov</td><td>342</td><td>6.1</td><td>146</td></tr>
+    <tr><td>25 Nov</td><td>338</td><td>5.9</td><td>185</td></tr>
+    <tr><td>26 Nov</td><td>282</td><td>6.4</td><td>203</td></tr>
+    <tr><td>27 Nov</td><td>146</td><td>4.4</td><td>175</td></tr>
+    <tr><td>28 Nov</td><td>185</td><td>4.1</td><td>255</td></tr>
+    </tbody></table></div>
+  <p>Across these 13 days, the daily air figure was higher on the days with less afternoon wind (a correlation of -0.75). The three days whose afternoon wind averaged under 5 km/h (21, 27 and 28 November) had an average of 219 µg/m³; the five days at 7 km/h or more had 159. The air figure also rose as the fire count fell (a correlation of -0.57), the opposite of what more fires would do. On 16 November, with 1,324 fire spots within 250 km and an afternoon wind of 9.4 km/h, the figure was 139. On 21 November, with 334 spots and 2.7 km/h, it was 226.</p>
+  <p>Thirteen days is a short run, and a correlation is not a cause. The windier afternoons were also the days with more fires (a correlation of 0.61), so the two cannot be separated in these data, and with so few days the two correlations are not clearly different from each other. Smoke can also take a day or more to arrive and can stay in still air after the fires that made it are out. So these numbers do not show that fires had stopped mattering. They show that on the two days with the fewest fires nearby, Lahore had an ordinary day for the month and then its second worst.</p>
+
+  <h2 id="cities">Other cities</h2>
+  <div class="table-wrap"><table><caption>IQAir city figures, PM2.5 in µg/m³, averaged over 7 pm to 8 am Pakistan time</caption>
+    <thead><tr><th>City</th><th>Stations linked</th><th>Night of 27–28 Nov</th><th>Night of 28–29 Nov</th><th>Change</th></tr></thead>
+    <tbody>
+    <tr><td>Lahore</td><td>57</td><td>226</td><td>299</td><td dir="ltr">+32%</td></tr>
+    <tr><td>Faisalabad</td><td>10</td><td>176</td><td>252</td><td dir="ltr">+43%</td></tr>
+    <tr><td>Multan</td><td>10</td><td>185</td><td>191</td><td dir="ltr">+3%</td></tr>
+    <tr><td>Rawalpindi</td><td>17</td><td>135</td><td>148</td><td dir="ltr">+9%</td></tr>
+    <tr><td>Islamabad</td><td>24</td><td>137</td><td>132</td><td dir="ltr">−3%</td></tr>
+    <tr><td>Gujranwala</td><td>9</td><td>299</td><td>255</td><td dir="ltr">−15%</td></tr>
+    <tr><td>Sialkot</td><td>6</td><td>254</td><td>179</td><td dir="ltr">−29%</td></tr>
+    <tr><td>Amritsar</td><td>1</td><td>206</td><td>199</td><td dir="ltr">−3%</td></tr>
+    <tr><td>Delhi</td><td>31</td><td>208</td><td>190</td><td dir="ltr">−8%</td></tr>
+    </tbody></table></div>
+  <p>The rise was not general. Faisalabad rose more than Lahore, Multan, Rawalpindi and Islamabad changed little, and Gujranwala and Sialkot fell. Sialkot's airport reported calm in every report on both nights and fog in the second half of each, with visibility down to 150 m, and its air figure still fell, from 254 to 179. So a calm, foggy night was not a worse night everywhere; what is being emitted, and where the air has come from, differ from city to city, and these data cannot separate them. Amritsar is a single government feed; it and Delhi are shown for reference.</p>
+
+  <h2 id="next">What the models show for the next ten days</h2>
+  <p>The city page's <a href="/air/lahore/#breathe-en">"Breathe again" forecast</a> looks for the next day on which Lahore's air should be noticeably lighter. On the afternoon of 29 November it showed none in ten days. The table gives the model output fetched at 4:51 pm that day, which we set against the forecast's rules.</p>
+  <div class="table-wrap"><table><caption>Model forecasts for Lahore fetched at 4:51 pm on 29 November. PM2.5 is the Copernicus CAMS forecast against its own average of the past seven days; a dash means the model does not reach that day</caption>
+    <thead><tr><th>Day</th><th>PM2.5 against the past week (CAMS)</th><th>Rain, mm: ECMWF</th><th>GFS</th><th>ICON</th><th>Peak wind, km/h (middle of the models)</th><th>Afternoon mixing, m²/s (GFS)</th></tr></thead>
+    <tbody>
+    <tr><td>29 Nov</td><td dir="ltr">+41%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>5.7</td><td>1,556</td></tr>
+    <tr><td>30 Nov</td><td dir="ltr">+30%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>5.5</td><td>1,537</td></tr>
+    <tr><td>1 Dec</td><td dir="ltr">+9%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>6.6</td><td>2,067</td></tr>
+    <tr><td>2 Dec</td><td dir="ltr">+32%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>4.3</td><td>1,328</td></tr>
+    <tr><td>3 Dec</td><td dir="ltr">+58%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>4.1</td><td>1,179</td></tr>
+    <tr><td>4 Dec</td><td dir="ltr">–</td><td>1.5</td><td>0.0</td><td>0.0</td><td>7.4</td><td>1,757</td></tr>
+    <tr><td>5 Dec</td><td dir="ltr">–</td><td>1.2</td><td>0.0</td><td>4.5</td><td>8.5</td><td>1,571</td></tr>
+    <tr><td>6 Dec</td><td dir="ltr">–</td><td>0.8</td><td>0.0</td><td>–</td><td>8.8</td><td>4,084</td></tr>
+    <tr><td>7 Dec</td><td dir="ltr">–</td><td>0.0</td><td>0.0</td><td>–</td><td>9.3</td><td>4,912</td></tr>
+    <tr><td>8 Dec</td><td dir="ltr">–</td><td>1.2</td><td>0.0</td><td>–</td><td>8.6</td><td>5,272</td></tr>
+    </tbody></table></div>
+  <p>The forecast calls a day a break when the air-quality model puts it at least 30% below the model's own past week. For the five days it covers, to 3 December, the model put every day above its past week instead, by 9% to 58%. Beyond that the forecast goes by the weather alone and needs one of three things: rain of 2 mm or more in a majority of the weather models, a peak wind of 20 km/h or more, or afternoon mixing of at least 6,000 m²/s and one and a half times the past week's. One model showed 4.5 mm of rain on 5 December; the other two showed 1.2 mm and none. No model showed a peak wind above 15.3 km/h on any of the ten days. The afternoon mixing figure rose to 5,272 m²/s by 8 December, short of the threshold.</p>
+  <p>This is a forecast, and the air-quality model has limits. For 23 and 24 November it gives 57 and 76 µg/m³, where IQAir's daily figures were 166 and 146; that dip lowers the past-week average against which the coming days are judged. We have saved the forecast and will compare it with what IQAir shows for the same days.</p>
+
+  <h2 id="baseline">The baseline</h2>
+  <ul>
+    <li><b>Still afternoons.</b> On the three days from 16 to 28 November when the airport's afternoon wind averaged under 5 km/h, IQAir's daily figure for Lahore averaged 219 µg/m³.</li>
+    <li><b>The overnight build-up.</b> With few fires nearby and almost no wind, the city figure rose by 174 µg/m³ in 14 hours on the first night and by 154 in 12 hours, from the afternoon's lowest hour, on the second.</li>
+    <li><b>What would count as improvement.</b> Lower figures than these on days with the same weather: afternoon wind under 5 km/h, no rain, and few fires within 250 km. One such day proves little, because weather that looks the same at the airport can differ higher up; a run of them across this winter and the next would be evidence. We will add later still days to this record.</li>
+  </ul>
+
+  <h2 id="limits">What the data can and cannot tell us</h2>
+  <ul>
+    <li><b>What was measured.</b> The two lowest daily fire counts of the month around Lahore. The second-highest daily PM2.5 figure of 29 days. A rise from 106 to 322 µg/m³ in 33 hours, seen at 54 of 56 stations. No rain, and nights as still as the rest of the fortnight.</li>
+    <li><b>What that makes unlikely.</b> That a fresh surge of fires near Lahore caused the pollution of 27 and 28 November.</li>
+    <li><b>What it cannot show.</b> How much of the pollution came from which source: traffic, industry, kilns, waste burning, household fuel, older smoke still in the air, or pollution carried in from elsewhere. Nor how much of the rise was dampness itself: some low-cost sensors read higher in very humid air, and we have not checked which stations do. The airport's air was about as damp on the first night as on the second (temperature 3.5°C and 3.4°C above the dew point on average).</li>
+    <li><b>Fog and the fire count.</b> Satellites cannot see fires through fog or cloud. The fog reported at Lahore airport was at 7 am, and the detections in our files fall after midnight and between noon and 4 pm, but thick haze can also hide small fires, so the true number may be higher than the count on any day.</li>
+    <li><b>Two nights.</b> This is one episode. It does not measure whether any government measure is working; it records the level against which that can later be checked.</li>
+  </ul>
+
+  <h2 id="method">Method and sources</h2>
+  <ul>
+    <li><b>Air quality:</b> IQAir's Lahore city page, its 57 linked station pages and eight other city pages, History, hourly and daily, read on 29 November at 6:37 pm Pakistan time; the hours from 5 pm and 6 pm on 27 November come from a read at about 4:55 pm, and the 18 hours the two reads share were identical. IQAir keeps about 48 hours of hourly history. Figures are PM2.5 concentrations, not the air quality index that news reports quote. The city figure is the median of the stations reporting in an hour (<a href="https://www.iqair.com/support-articles/air-quality/data-computation">IQAir data computation</a>). Hours are given by their start. A station is compared across the two nights if it has at least 11 of the 14 hourly readings on each.</li>
+    <li><b>Wind, fog and visibility:</b> airport weather reports (METAR) for Lahore, Faisalabad, Multan, Sialkot and Amritsar from the <a href="https://mesonet.agron.iastate.edu/">Iowa Environmental Mesonet</a> archive, 15 to 29 November; the first report in our file is from 5 am on the 15th. Night figures use every report from 7 pm up to, but not including, 9 am, counting calm as zero; afternoon figures use noon to 5 pm. Knots are converted to km/h.</li>
+    <li><b>Fires:</b> NASA FIRMS VIIRS and MODIS detections merged by HamariHawa's daily archive (<a href="https://hamarihawa.org/api/day?d=2026-11-28">hamarihawa.org/api/day</a>), retrieved at 6:52 pm on 29 November; near-real-time data, counted per Pakistan-time day within 250 km of the centre of Lahore. A fire spot is a satellite heat detection of any kind, including kilns and industry. The latest days can still change as late data arrive.</li>
+    <li><b>Models:</b> Copernicus CAMS PM2.5 and the ECMWF, GFS and ICON weather forecasts through <a href="https://open-meteo.com/">Open-Meteo</a>, fetched at 4:51 pm on 29 November; the model's hours after that time on 29 November are forecasts. They are used for the height of the lid, for the afternoon mixing figure and in the section on the next ten days; every other number in this report is an observation.</li>
+    <li><b>Official action:</b> Dawn, 23 November 2026 (Punjab Safe Cities Authority figures), and Arab News, 29 November 2026 (motorway closure). We read both articles; we have not seen the notifications themselves.</li>
+  </ul>
+  <p class="note">The raw files behind every chart and table, and the scripts that make them, are in the site's repository under <code>scripts/reports/lahore-still-air-nov-2026/</code>.</p>
+  <div class="rshare"><span>Share this report</span><a class="wa" href="https://wa.me/?text=A%20winter%20night%20in%20Lahore%2C%20hour%20by%20hour%20https%3A//hamarihawa.org/report/lahore-still-air-nov-2026/" target="_blank" rel="noopener">WhatsApp</a><a href="https://x.com/intent/post?text=A%20winter%20night%20in%20Lahore%2C%20hour%20by%20hour&amp;url=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F" target="_blank" rel="noopener">Facebook</a><button type="button" data-copy="https://hamarihawa.org/report/lahore-still-air-nov-2026/" data-done="Link copied">Copy link</button></div>
+</article>
+<article data-lang="ur" hidden>
+  <p class="kicker">وضاحتی رپورٹ · 30 نومبر 2026</p>
+  <h1>لاہور میں سردیوں کی ایک رات، گھنٹہ بہ گھنٹہ</h1>
+  <p class="byline">تحریر: <a href="https://hammadtariq.com/" rel="author">حماد طارق</a></p>
+  <div class="rshare"><span>یہ رپورٹ شیئر کریں</span><a class="wa" href="https://wa.me/?text=%D9%84%D8%A7%DB%81%D9%88%D8%B1%20%D9%85%DB%8C%DA%BA%20%D8%B3%D8%B1%D8%AF%DB%8C%D9%88%DA%BA%20%DA%A9%DB%8C%20%D8%A7%DB%8C%DA%A9%20%D8%B1%D8%A7%D8%AA%D8%8C%20%DA%AF%DA%BE%D9%86%D9%B9%DB%81%20%D8%A8%DB%81%20%DA%AF%DA%BE%D9%86%D9%B9%DB%81%20https%3A//hamarihawa.org/report/lahore-still-air-nov-2026/%3Flang%3Dur" target="_blank" rel="noopener">واٹس ایپ</a><a href="https://x.com/intent/post?text=%D9%84%D8%A7%DB%81%D9%88%D8%B1%20%D9%85%DB%8C%DA%BA%20%D8%B3%D8%B1%D8%AF%DB%8C%D9%88%DA%BA%20%DA%A9%DB%8C%20%D8%A7%DB%8C%DA%A9%20%D8%B1%D8%A7%D8%AA%D8%8C%20%DA%AF%DA%BE%D9%86%D9%B9%DB%81%20%D8%A8%DB%81%20%DA%AF%DA%BE%D9%86%D9%B9%DB%81&amp;url=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F%3Flang%3Dur" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F%3Flang%3Dur" target="_blank" rel="noopener">فیس بک</a><button type="button" data-copy="https://hamarihawa.org/report/lahore-still-air-nov-2026/?lang=ur" data-done="لنک کاپی ہو گیا">لنک کاپی کریں</button></div>
+  <p class="lede">سردیوں کے دو دنوں میں لاہور کی فضا سہ پہر ڈھلتے ہی، سورج ڈوبنے سے پہلے، بگڑنے لگی۔ رات بھر اور صبح تک وہ اپنی بدترین حالت پر یا اس کے قریب رہی، صبح 8 بجے کے بعد صاف ہونا شروع ہوئی، اور دوپہر کے بعد سب سے بہتر رہی۔ پھر وہی سلسلہ دوبارہ شروع ہو گیا۔</p>
+  <div class="nightanim" data-alt="دو دنوں کے لاہور کی متحرک تصویر، ہر قدم پر ایک گھنٹہ۔ ایک نقطہ دار لکیر، یعنی شہر کے اوپر ہوا کا ڈھکن، دوپہر کے بعد تقریباً 1,000 میٹر کی بلندی پر ہوتی ہے اور غروبِ آفتاب سے اگلی صبح تک چھتوں کے ذرا اوپر آ جاتی ہے۔ رات بھر PM2.5 کا عدد بڑھنے کے ساتھ اس کے نیچے کا غبار گاڑھا ہوتا جاتا ہے اور اگلی سہ پہر ہلکا پڑ جاتا ہے" data-sep="، " data-hours="رات 12 بجے|رات 1 بجے|رات 2 بجے|رات 3 بجے|صبح 4 بجے|صبح 5 بجے|صبح 6 بجے|صبح 7 بجے|صبح 8 بجے|صبح 9 بجے|صبح 10 بجے|دن 11 بجے|دوپہر 12 بجے|دوپہر 1 بجے|دوپہر 2 بجے|سہ پہر 3 بجے|سہ پہر 4 بجے|شام 5 بجے|شام 6 بجے|شام 7 بجے|رات 8 بجے|رات 9 بجے|رات 10 بجے|رات 11 بجے" data-days="جمعہ 27 نومبر|ہفتہ 28 نومبر|اتوار 29 نومبر" data-unit="µg/m³ ‏PM2.5، عالمی ادارۂ صحت کی ایک دن کی رہنما حد کا {x} گنا" data-lid="ڈھکن: تقریباً {m} میٹر اوپر" data-lid-low="ڈھکن: 100 میٹر سے نیچے" data-ph-sunset="سورج ڈھل رہا ہے۔ زمین ٹھنڈی ہوتی ہے اور ڈھکن نیچے آ جاتا ہے۔" data-ph-evening="شام۔ ٹریفک اور کھانا پکنے کے اوقات، اور ڈھکن نیچا۔" data-ph-night="رات۔ سڑکیں خالی ہو جاتی ہیں، مگر فضا صاف نہیں ہوتی۔" data-ph-morning="صبح۔ دن شروع ہو رہا ہے اور فضا اب بھی رات کی بدترین حالت پر یا اس کے قریب ہے۔" data-ph-late="دن چڑھ رہا ہے۔ دھوپ ڈھکن کو اوپر اٹھاتی ہے اور فضا صاف ہونے لگتی ہے۔" data-ph-afternoon="دوپہر کے بعد۔ ڈھکن سب سے اونچا ہے: دن کی سب سے بہتر فضا۔" data-play="چلائیں" data-pause="روکیں"></div>
+  <p class="note">ہر قدم ایک گھنٹہ ہے، جمعہ 27 نومبر شام 5 بجے سے اتوار 29 نومبر 2026 شام 5 بجے تک۔ عدد اُس گھنٹے کے لیے شہر کا وہ عدد ہے جو IQAir نے دکھایا۔ نقطہ دار لکیر ایک موسمی ماڈل کا اندازہ ہے کہ ڈھکن کہاں ہے، یعنی ہوا کی اُس تہہ کی چھت جس میں شہر کی فضا گھلتی ملتی ہے۔ شہر اور غبار محض خاکہ ہیں، پیمانے کے مطابق نہیں۔</p>
+  <p>یہ صفحہ انہی دو دنوں کو گھنٹہ بہ گھنٹہ دیکھتا ہے، ہوا ناپنے والے اُن 57 مانیٹروں کی مدد سے جو IQAir لاہور کے لیے دکھاتا ہے۔ ان دنوں فصلوں کی باقیات زیادہ نہیں جل رہی تھیں: 27 اور 28 نومبر کو سیٹلائٹوں نے لاہور کے گرد مہینے کے کسی بھی پچھلے دن سے کم آگ دیکھی۔ اعداد ہوا میں موجود باریک ذرات (PM2.5) کے ہیں، مائیکروگرام فی مکعب میٹر میں؛ عالمی ادارۂ صحت (WHO) کی پورے دن کے لیے رہنما حد 15 ہے۔</p>
+  <div class="facts"><div class="fact sketch"><b dir="ltr">2–3</b><span>دوپہر 2 سے 3 بجے: دونوں دن سب سے صاف گھنٹے، 168 اور 132 پر؛ پھر بھی عالمی ادارۂ صحت کی ایک دن کی رہنما حد کا تقریباً دس گنا</span></div><div class="fact sketch"><b dir="ltr">278, 303</b><span>دونوں صبحوں کو 7 سے 9 بجے کا عدد، سہ پہر کے سب سے کم گھنٹے کا تقریباً دگنا</span></div><div class="fact sketch"><b dir="ltr">+174, +103</b><span>دونوں راتوں نے شام 5 بجے کے عدد میں اپنے بلند ترین گھنٹے تک اتنا اضافہ کیا</span></div><div class="fact sketch"><b dir="ltr">146</b><span>27 نومبر کو لاہور سے 250 کلومیٹر کے اندر آگ کے مقامات، 1 سے 28 نومبر کے تمام دنوں میں سب سے کم</span></div></div>
+
+  <h2 id="clock">دن، گھڑی کے حساب سے</h2>
+  <figure class="rfig"><img src="clock.ur.svg" alt="لاہور کا دو دنوں کا فی گھنٹہ PM2.5 عدد، گھڑی کے حساب سے شام 5 بجے سے شام 5 بجے تک۔ دونوں دن عدد دوپہر 2 سے 3 بجے سب سے کم ہے، سہ پہر ڈھلنے سے بڑھتا ہے، رات گئے سے صبح 8 بجے تک سب سے زیادہ رہتا ہے اور دوپہر تک پھر گر جاتا ہے۔ پہلی رات یہ 280 تک اور دوسری رات 322 تک پہنچتا ہے" style="width:100%;height:auto"></figure>
+  <p><b>دوپہر کے بعد: دن کی سب سے بہتر فضا۔</b> دونوں دن سب سے کم عدد والا گھنٹہ 2 یا 3 بجے آیا: ہفتے کو 168 اور اتوار کو 132۔ ان دو دنوں میں لاہور کی فضا اس سے بہتر نہیں ہوئی، اور یہ بھی عالمی ادارۂ صحت کی ایک دن کی رہنما حد کا 9 سے 11 گنا تھا۔</p>
+  <p><b>سہ پہر ڈھلنے سے شام تک: عدد چڑھتا ہے۔</b> سال کے اس حصے میں سورج تقریباً 5 بجے ڈوبتا ہے، مگر عدد اس سے پہلے ہی بڑھنے لگا تھا۔ ہفتے کو یہ 3 بجے سے اوپر جانے لگا اور 5 بجے تک 51 بڑھ چکا تھا۔ شام بھر یہ اوسطاً 14 سے 16 فی گھنٹہ کے حساب سے چڑھتا رہا: جمعے کو شام 5 بجے کے 106 سے رات 11 بجے تک 199، اور ہفتے کو 219 سے 302۔ یہی شام کی ٹریفک اور کھانا پکنے کے اوقات بھی ہیں۔</p>
+  <p><b>رات: شہر اسی فضا میں سوتا ہے۔</b> سڑکیں خالی ہونے کے بعد بھی فضا بہتر نہیں ہوئی۔ جمعے کی رات عدد صبح 7 بجے تک ہر گھنٹے بڑھتا رہا۔ ہفتے کی رات یہ 11 بجے تک تقریباً 300 پر پہنچ گیا اور 10 گھنٹے، یعنی صبح 9 بجے تک، 297 اور 322 کے درمیان رہا؛ اس کا بلند ترین گھنٹہ رات 2 بجے کا تھا۔</p>
+  <p><b>صبح 7 سے 9 بجے: دن شروع ہوتا ہے اور فضا رات کی بدترین حالت پر یا اس کے قریب ہوتی ہے۔</b> ہفتے کو صبح 7 اور 8 بجے عدد 280 اور 276 تھا، اور اتوار کو 307 اور 298۔ ہفتے کو صبح 7 بجے کا گھنٹہ پوری رات کا بدترین گھنٹہ تھا۔ اسکول کے دن بچے انہی اوقات میں گھر سے نکلتے ہیں۔ اُس وقت فضا دوپہر کے بعد کے مقابلے میں تقریباً دگنی آلودہ تھی (ہفتے کو 1.7 گنا، اتوار کو 2.3 گنا)۔ یہ دونوں صبحیں ہفتے اور اتوار کی تھیں، اس لیے اسکول اور دفتر کے کسی پورے دن کی پیمائش ابھی ہمارے پاس نہیں۔</p>
+  <p><b>صبح 8 بجے سے: فضا صاف ہونے لگتی ہے۔</b> صبح 8 بجے سے دوپہر کے بعد تک عدد ہر گھنٹے گرتا گیا، ہفتے کو 39% اور اتوار کو 56%۔ پھر وہی چڑھائی دوبارہ شروع ہو گئی۔</p>
+
+  <h2 id="lid">وجہ: شہر پر ایک ڈھکن</h2>
+  <figure class="rfig"><img src="lid.ur.svg" alt="لاہور کا خاکہ، تقریباً سہ پہر 3 بجے اور آدھی رات کو۔ سہ پہر میں ہوا کا ڈھکن تقریباً 1,000 میٹر اوپر ہے اور آلودگی ایک گہری تہہ میں پھیلی ہوئی ہے۔ آدھی رات کو ڈھکن 100 میٹر سے نیچے، چھتوں کے ذرا اوپر ہے اور آلودگی اس کے نیچے سمٹی ہوئی ہے" style="width:100%;height:auto"></figure>
+  <p>چولہے پر رکھی ڈھکی ہوئی دیگچی کا تصور کیجیے۔ دن میں دھوپ زمین کو گرم کرتی ہے، گرم ہوا اوپر اٹھتی اور گھلتی ملتی ہے، اور شہر جو کچھ ہوا میں چھوڑتا ہے وہ ایک گہری تہہ میں پھیل جاتا ہے۔ ایک موسمی ماڈل کے مطابق ان دنوں دوپہر 2 سے 3 بجے لاہور پر اس تہہ کی چھت تقریباً 1,000 میٹر پر تھی۔ سورج ڈھلتے ہی زمین تیزی سے ٹھنڈی ہوتی ہے، اس سے لگی ہوا اوپر کی ہوا سے زیادہ ٹھنڈی ہو جاتی ہے اور اوپر اٹھنا بند کر دیتی ہے۔ ماڈل میں یہ تہہ 3 سے 5 بجے کے درمیان بیٹھ کر 100 میٹر سے نیچے آ جاتی ہے اور اگلی صبح تقریباً 9 بجے تک وہیں رہتی ہے۔</p>
+  <p>شہر سورج ڈوبنے پر رک نہیں جاتا۔ ٹریفک، چولہے، ہیٹر، بھٹے، کارخانے اور آگ ہوا میں اپنا حصہ ڈالتے رہتے ہیں، مگر اب کئی گنا پتلی تہہ میں، اور ان راتوں میں اسے اڑا لے جانے والی ہوا بھی تقریباً نہیں تھی: لاہور کے ہوائی اڈے پر ہوا کی اوسط رفتار 1.9 اور 1.1 کلومیٹر فی گھنٹہ رہی۔ وہی شہر کہیں چھوٹی جگہ کو بھرتا ہے، اور عدد کے چڑھنے کی وجہ یہی ہو سکتی ہے۔ مانیٹروں میں اوقات موٹے طور پر ماڈل سے ملتے ہیں: فضا اُس وقت سب سے صاف ہوتی ہے جب ڈھکن سب سے اونچا ہو، سہ پہر ڈھلنے پر ڈھکن کے نیچے آتے ہی بگڑتی ہے، اور صبح اس کے اٹھنے پر صاف ہونے لگتی ہے۔</p>
+  <p>یہ پوری وضاحت نہیں۔ اتوار کو تڑکے عدد 322 سے گر کر 297 پر آ گیا جبکہ ماڈل کا ڈھکن اپنی جگہ سے نہیں ہلا، اور اس ڈیٹا سے یہ الگ نہیں کیا جا سکتا کہ کتنا اثر نیچے ڈھکن کا ہے اور کتنا شام کو زیادہ اخراج کا۔ ڈھکن کی اونچائی ایک موسمی ماڈل کا اندازہ ہے۔ لاہور پر اسے کوئی نہیں ناپتا، اور ماڈل کا رات کا عدد اس کی کم سے کم حد پر ہے، اس لیے ہم صرف اتنا کہتے ہیں کہ یہ 100 میٹر سے نیچے ہے۔</p>
+
+  <h2 id="fail">جب سہ پہر فضا کو پوری طرح صاف نہ کر پائے</h2>
+  <p>دونوں راتوں میں دوسری زیادہ خراب تھی، مگر اس نے اضافہ زیادہ نہیں کیا۔ جمعے کی رات نے شام 5 بجے کے عدد میں اپنے بلند ترین گھنٹے تک 174 کا اضافہ کیا۔ ہفتے کی رات نے 103 کا اضافہ کیا اور پھر بھی زیادہ اونچی، 322 پر، جا کر رکی، کیونکہ وہ تقریباً دگنی سطح سے شروع ہوئی تھی: ہفتے کی سہ پہر عدد صرف 168 تک نیچے آیا اور شام 5 بجے تک واپس 219 پر تھا، جبکہ جمعے کو شام 5 بجے یہ 106 تھا۔ ہمارا ریکارڈ جمعے کی شام 5 بجے سے شروع ہوتا ہے، اس لیے ہم نہیں جانتے کہ اُس سہ پہر عدد کتنا نیچے گیا تھا۔ 28 نومبر کے لیے IQAir کا یومیہ عدد، 255، 2 نومبر کے بعد سب سے زیادہ تھا۔</p>
+  <p>یوں لاہور میں سردیوں کا ایک دن دو باتوں پر منحصر ہے: رات کتنا اضافہ کرتی ہے، اور اگلی سہ پہر اسے کہاں تک صاف کرتی ہے۔ جب کوئی سہ پہر فضا کو پچھلی سہ پہر سے اونچی سطح پر چھوڑ دے تو اگلی رات اونچی سطح سے شروع ہوتی ہے۔ اتوار کی سہ پہر فضا زیادہ صاف ہوئی اور عدد 132 تک آ گیا۔ ہوائی اڈے کی ہوا اکیلی اس فرق کی وضاحت نہیں کرتی: جمعے کی سہ پہر اس کی اوسط رفتار 4.4 کلومیٹر فی گھنٹہ تھی، ہفتے کو 4.1 اور اتوار کو 5.1؛ تینوں دن ہوا ہلکی تھی اور فرق معمولی۔</p>
+  <p>ضروری نہیں کہ فضا ہر روز پہلے سے زیادہ خراب ہو۔ نومبر میں IQAir کا یومیہ عدد کبھی لگاتار 4 دن سے زیادہ نہیں بڑھا (18 سے 21 نومبر) اور پھر گر گیا۔ فی گھنٹہ ریڈنگز ہمارے پاس صرف انہی دو دنوں کی ہیں، اس لیے ہم نہیں کہہ سکتے کہ پہلے کے وہ سلسلے بھی اسی طرح بنے تھے۔</p>
+
+  <h2 id="areas">علاقہ بہ علاقہ</h2>
+  <p>یہی صورت پورے شہر میں رہی۔ جن 55 مانیٹروں کی ریڈنگز کافی تھیں، ان میں سے ہر ایک پر رات کا اوسط سہ پہر کے اوسط سے زیادہ تھا، عام طور پر 1.8 گنا، اور سہ پہر کے سب سے کم گھنٹے کا 2.4 گنا۔ البتہ سطح جگہ جگہ بہت مختلف تھی: رات کا اوسط 104 سے 469 تک رہا۔</p>
+  <details><summary>اپنے قریب کا مانیٹر دیکھیں (55 مانیٹر، 28 اور 29 نومبر کی درمیانی رات)</summary>
+  <div class="table-wrap"><table><caption>PM2.5، µg/m³ میں۔ رات = شام 7 بجے سے صبح 8 بجے۔ صبح 7 سے 9 بجے = صبح 7 اور 8 بجے کے گھنٹوں کا اوسط؛ 5 مانیٹروں پر ان دو میں سے صرف ایک گھنٹے کی ریڈنگ تھی۔ سہ پہر = 29 نومبر کو صبح 10 بجے سے شام 5 بجے تک کا سب سے کم گھنٹہ۔ لکیر کا مطلب ہے کہ ریڈنگ نہیں تھی۔ ریڈنگز ویسی ہیں جیسی IQAir نے دکھائیں؛ کوئی ایک سینسر غلط بھی ہو سکتا ہے</caption>
+    <thead><tr><th>مانیٹر (IQAir کا نام)</th><th>رات کا اوسط</th><th>صبح 7 سے 9 بجے</th><th>سہ پہر کا سب سے کم گھنٹہ</th></tr></thead>
+    <tbody>
+      <tr><td dir="ltr">A Block Model Town</td><td>296</td><td>313</td><td>118</td></tr>
+      <tr><td dir="ltr">Allama Iqbal Town B</td><td>456</td><td>421</td><td>151</td></tr>
+      <tr><td dir="ltr">ARC Lahore</td><td>367</td><td>346</td><td>120</td></tr>
+      <tr><td dir="ltr">Arkstation1</td><td>379</td><td>369</td><td>162</td></tr>
+      <tr><td dir="ltr">ARM</td><td>362</td><td>358</td><td>162</td></tr>
+      <tr><td dir="ltr">Askari 10</td><td>154</td><td>148</td><td>58</td></tr>
+      <tr><td dir="ltr">B Block Phase 5 DHA</td><td>222</td><td>233</td><td>84</td></tr>
+      <tr><td dir="ltr">Barki Lahore</td><td>331</td><td>349</td><td>99</td></tr>
+      <tr><td dir="ltr">Barki Road</td><td>275</td><td>328</td><td>137</td></tr>
+      <tr><td dir="ltr">Bedian Thethar Rd</td><td>313</td><td>293</td><td>140</td></tr>
+      <tr><td dir="ltr">Burki Rd Paragon B</td><td>335</td><td>368</td><td>174</td></tr>
+      <tr><td dir="ltr">CERP Office</td><td>469</td><td>461</td><td>187</td></tr>
+      <tr><td dir="ltr">Civil Secretariat</td><td>215</td><td>166</td><td>68</td></tr>
+      <tr><td dir="ltr">DHA Phase 6</td><td>304</td><td>299</td><td>133</td></tr>
+      <tr><td dir="ltr">Diamond Paint Industries Pvt Ltd</td><td>327</td><td>308</td><td>131</td></tr>
+      <tr><td dir="ltr">Egerton Road</td><td>381</td><td>368</td><td>86</td></tr>
+      <tr><td dir="ltr">Ferozepur Rd A</td><td>262</td><td>255</td><td>125</td></tr>
+      <tr><td dir="ltr">Foot Mouth Disease Research Centre</td><td>442</td><td>469</td><td>132</td></tr>
+      <tr><td dir="ltr">Generation Pvt Ltd</td><td>139</td><td>135</td><td>54</td></tr>
+      <tr><td dir="ltr">Ghazi Road Interchange</td><td>283</td><td>298</td><td>125</td></tr>
+      <tr><td dir="ltr">GT Road</td><td>378</td><td>633</td><td>132</td></tr>
+      <tr><td dir="ltr">Gurumangat Rd B</td><td>318</td><td>334</td><td>120</td></tr>
+      <tr><td dir="ltr">HBFC Society DHA Phase 5 Hussainy House</td><td>181</td><td>172</td><td>69</td></tr>
+      <tr><td dir="ltr">HC Askari 10</td><td>313</td><td>300</td><td>114</td></tr>
+      <tr><td dir="ltr">Hiking Mountaineering Club GCU Lahore</td><td>308</td><td>325</td><td>136</td></tr>
+      <tr><td dir="ltr">Honda Gateway</td><td>297</td><td>295</td><td>167</td></tr>
+      <tr><td dir="ltr">Icchra Maqbool Rd</td><td>326</td><td>303</td><td>127</td></tr>
+      <tr><td dir="ltr">IEEE Punjab University Lhr</td><td>381</td><td>391</td><td>123</td></tr>
+      <tr><td dir="ltr">Johar Town A</td><td>303</td><td>306</td><td>127</td></tr>
+      <tr><td dir="ltr">Johar Town B</td><td>297</td><td>294</td><td>140</td></tr>
+      <tr><td dir="ltr">Kickstart Mm Alam</td><td>315</td><td>317</td><td>140</td></tr>
+      <tr><td dir="ltr">LAS Lahore</td><td>300</td><td>327</td><td>131</td></tr>
+      <tr><td dir="ltr">Learning Alliance Intl DHA</td><td>213</td><td>246</td><td>85</td></tr>
+      <tr><td dir="ltr">Model Town A</td><td>280</td><td>296</td><td>110</td></tr>
+      <tr><td dir="ltr">Model Town CD Ground</td><td>209</td><td>210</td><td>75</td></tr>
+      <tr><td dir="ltr">Model Town Link Rd B</td><td>372</td><td>363</td><td>174</td></tr>
+      <tr><td dir="ltr">Near ADA Plot Raiwind Road</td><td>247</td><td>270</td><td>112</td></tr>
+      <tr><td dir="ltr">Pakistan Engineering Services Pvt Ltd</td><td>310</td><td>288</td><td>144</td></tr>
+      <tr><td dir="ltr">Punjab University</td><td>269</td><td>284</td><td>114</td></tr>
+      <tr><td dir="ltr">Revenue Employees Coop Housing Society</td><td>199</td><td>206</td><td>83</td></tr>
+      <tr><td dir="ltr">Safari Park</td><td>439</td><td>447</td><td>210</td></tr>
+      <tr><td dir="ltr">Scarsdale International School</td><td>261</td><td>263</td><td>133</td></tr>
+      <tr><td dir="ltr">Shahdara</td><td>405</td><td>376</td><td>120</td></tr>
+      <tr><td dir="ltr">Syed Maratib Ali Road</td><td>362</td><td>408</td><td>123</td></tr>
+      <tr><td dir="ltr">The University Of Lahore</td><td>339</td><td>359</td><td>179</td></tr>
+      <tr><td dir="ltr">Trinity School Lahore</td><td>218</td><td>224</td><td>105</td></tr>
+      <tr><td dir="ltr">Tufail Road Near Rahat Bakery</td><td>270</td><td>262</td><td>109</td></tr>
+      <tr><td dir="ltr">University Of Central Punjab</td><td>289</td><td>289</td><td>140</td></tr>
+      <tr><td dir="ltr">University Of Management And Technology</td><td>226</td><td>237</td><td>97</td></tr>
+      <tr><td dir="ltr">Upper Mall Road</td><td>324</td><td>359</td><td>137</td></tr>
+      <tr><td dir="ltr">Valancia Town Lahore</td><td>277</td><td>293</td><td>135</td></tr>
+      <tr><td dir="ltr">VTS</td><td>310</td><td>323</td><td>130</td></tr>
+      <tr><td dir="ltr">W R</td><td>234</td><td>212</td><td>111</td></tr>
+      <tr><td dir="ltr">Wagha Border</td><td>104</td><td>73</td><td>45</td></tr>
+      <tr><td dir="ltr">WWF Pakistan</td><td>298</td><td>310</td><td>139</td></tr>
+    </tbody></table></div></details>
+
+  <h2 id="unknown">یہ صفحہ کیا نہیں بتاتا</h2>
+  <ul>
+    <li><b>کون سے ذرائع۔</b> مانیٹر ذرات گنتے ہیں۔ وہ یہ نہیں بتا سکتے کہ کتنا حصہ ٹریفک کا ہے، کتنا صنعت، بھٹوں، کوڑا جلانے یا گھریلو ایندھن کا، اور کتنا اُس پرانے دھوئیں کا جو ابھی ہوا میں موجود ہے۔</li>
+    <li><b>سردیوں کی ہر رات۔</b> یہ نومبر کے آخر کی دو راتیں ہیں جن میں ہوا تقریباً بند تھی؛ ایک ہفتے کی صبح ختم ہوئی اور دوسری اتوار کی صبح۔ ایک عام دن کیسا ہوتا ہے، یہ دیکھنے کے لیے ہم مزید دن محفوظ کر رہے ہیں؛ IQAir فی گھنٹہ ریڈنگز صرف پچھلے 48 گھنٹوں کی دکھاتا ہے۔</li>
+    <li><b>محفوظ کیا ہے۔</b> ہم یہ بتاتے ہیں کہ کون سے گھنٹے سب سے کم اور کون سے سب سے زیادہ تھے۔ سب سے کم گھنٹہ بھی عالمی ادارۂ صحت کی رہنما حد سے کہیں اوپر تھا، اور ہم صحت کا مشورہ نہیں دیتے۔</li>
+  </ul>
+
+  <h2 id="evidence">ثبوت</h2>
+  <p>اس صفحے کا باقی حصہ اس وضاحت کے پیچھے کا ریکارڈ ہے: آگ کی گنتی، فی گھنٹہ اور یومیہ اعداد، اسٹیشن، موسم کی رپورٹیں، دوسرے شہر، اگلے دس دن کی پیش گوئی اور ڈیٹا کی حدود۔ یہ ان دنوں کو ایک بنیادی ریکارڈ کے طور پر بھی درج کرتا ہے، تاکہ سال بھر چلنے والے آلودگی کے ذرائع پر پنجاب کے اقدامات کو بعد میں اس کے مقابل پرکھا جا سکے۔</p>
+  <div class="callout sketch"><p><b>اس صفحے کو خود جانچیں۔</b> یہاں کا ہر عدد <a href="data.json"><code>data.json</code></a> میں اپنے ماخذ اور طریقے کے ساتھ موجود ہے، اور خام فائلیں اور اسکرپٹ بھی ساتھ رکھے گئے ہیں۔ فضا کی ریڈنگز وہ ہیں جو IQAir نے 29 نومبر کو دکھائیں؛ یہ 31 مختلف اداروں اور افراد کے چلائے ہوئے سینسروں سے آتی ہیں اور ان کے معیار کی الگ سے جانچ نہیں ہوئی۔ آگ کی گنتی میں سیٹلائٹ سے ملنے والی ہر قسم کی حرارت کی نشاندہیاں شامل ہیں، جن میں سے زیادہ تر کھیتوں پر ہیں، اور دھند اور بادل آگ کو چھپا سکتے ہیں۔ ہوا، دھند اور حدِ نگاہ ایک ہی جگہ، لاہور کے ہوائی اڈے، کی ہیں۔ یہ نگرانی کا صفحہ ہے: یہ بتاتا ہے کہ آلات کیا دکھاتے ہیں، اور صاف کہتا ہے کہ وہ کیا نہیں دکھا سکتے۔</p></div>
+
+  <h2 id="check">کس چیز کو پرکھا جا رہا ہے</h2>
+  <p>اسموگ کے خلاف پنجاب کے اقدامات دو طرح کے ہیں۔ ایک کا ہدف فصلوں کی باقیات کی آگ ہے، جو دھان کی کٹائی کے بعد چند ہفتے جلتی ہے۔ دوسرے کا ہدف وہ ذرائع ہیں جو شہروں کے اندر اور گرد سال بھر چلتے ہیں۔ 23 نومبر سے پہلے کے ہفتے میں پنجاب سیف سٹیز اتھارٹی نے صوبے بھر میں ماحولیاتی خلاف ورزیوں کے 2,223 واقعات رپورٹ کیے، جن میں دھواں چھوڑتی 831 گاڑیاں، تعمیراتی سامان ڈھانپے بغیر لے جاتی 1,026 گاڑیاں، تعمیراتی مقامات پر 168 خلاف ورزیاں، باربی کیو کی دکانوں اور چمنیوں سے دھوئیں کے 137 واقعات، کوڑا جلانے کے 36 اور اینٹوں کے بھٹوں سے دھوئیں کے 23 واقعات شامل تھے (ڈان، 23 نومبر)۔</p>
+  <p>نومبر کے وسط سے لاہور کے گرد آگ کی گنتی تیزی سے گری ہے۔ 27 اور 28 نومبر کو آس پاس مہینے کے کسی بھی پچھلے دن سے کم آگ تھی، اس لیے یہ دن تقریباً وہی فضا دکھاتے ہیں جسے دوسری قسم کے اقدامات کو بہتر کرنا ہے۔ یہ رپورٹ انہیں ایک بنیادی ریکارڈ کے طور پر درج کرتی ہے، تاکہ اس سردی اور اگلی سردی کے بند ہوا والے دنوں کا ان سے موازنہ کیا جا سکے۔</p>
+
+  <h2 id="fires">آگ کم، اور 2 نومبر کے بعد کا بدترین دن</h2>
+  <figure class="rfig"><img src="fires-air.ur.svg" alt="1 سے 28 نومبر 2026 کے دو چارٹ۔ پہلا دکھاتا ہے کہ لاہور سے 250 کلومیٹر کے اندر آگ کے یومیہ مقامات 8 نومبر کے 2,745 سے گر کر 27 نومبر کو 146 رہ گئے۔ دوسرا لاہور کے لیے IQAir کا یومیہ PM2.5 عدد دکھاتا ہے، جو 13 نومبر کو 89 اور 28 نومبر کو 255 ہے" style="width:100%;height:auto"></figure>
+  <p>لاہور سے 250 کلومیٹر کے اندر آگ کے مقامات کی گنتی 8 نومبر کو 2,745 کی چوٹی پر تھی اور 1 سے 20 نومبر تک اس کا اوسط 1,155 یومیہ رہا۔ 21 سے 26 نومبر تک اوسط 365 تھا۔ 27 اور 28 نومبر کو گنتی 146 اور 185 رہی، یعنی 1 سے 20 نومبر کے اوسط سے 86% کم؛ ان کے بعد مہینے کے سب سے کم دن کی گنتی 282 تھی۔ ان دو دنوں کے تقریباً 84% مقامات کھیتوں پر تھے۔ شہر سے 100 کلومیٹر کے اندر 27 تاریخ کو 41 اور 28 کو 42 مقامات تھے، جبکہ 1 سے 20 نومبر کا اوسط 348 تھا۔ 29 نومبر کی گنتی، جب ہم نے اسے حاصل کیا، 203 تھی اور دوپہر 1:47 کے بعد کچھ درج نہیں تھا، اس لیے وہ دن نامکمل ہے اور ہم نے اسے درجہ بندی میں شامل نہیں کیا۔</p>
+  <p>کمی سرحد کے دونوں طرف آئی۔ پورے بھارتی پنجاب میں 27 اور 28 نومبر دونوں دن گنتی 33 رہی، جبکہ 1 سے 20 نومبر کا اوسط 544 یومیہ تھا۔ پورے پاکستانی پنجاب میں یہ 110 اور 152 رہی، جبکہ اوسط 682 تھا۔</p>
+  <p>لاہور کی فضا نے اس کا ساتھ نہیں دیا۔ IQAir کا یومیہ عدد 24 نومبر کو 146 µg/m³ تھا، 25 کو 185، 26 کو 203، 27 کو 175 اور 28 کو 255۔ 31 اکتوبر سے 28 نومبر تک کے 29 دنوں میں صرف 2 نومبر کا عدد اس سے زیادہ تھا، 283، اور بیچ کے 25 دنوں میں سے ہر ایک کا عدد کم تھا۔ جس ایک دن کی ہم جانچ کر سکے، اُس دن IQAir کا یومیہ عدد پاکستانی وقت کے صبح 5 بجے سے اگلی صبح 5 بجے تک کے گھنٹوں سے ملتا تھا، اس لیے 28 نومبر کے عدد میں 28 اور 29 نومبر کی درمیانی رات کا بیشتر حصہ شامل ہے۔ PM2.5 کے لیے عالمی ادارۂ صحت کی 24 گھنٹوں کی رہنما حد 15 µg/m³ ہے۔</p>
+
+  <h2 id="nights">دو راتیں، اعداد میں</h2>
+  <figure class="rfig"><img src="lahore.ur.svg" alt="27 نومبر شام 5 بجے سے 29 نومبر 2026 شام 5 بجے تک لاہور کے لیے IQAir کے فی گھنٹہ PM2.5 عدد کا بار چارٹ۔ عدد 106 سے بڑھ کر 28 نومبر صبح 7 بجے تک 280 ہو جاتا ہے، اُس سہ پہر صرف 168 تک گرتا ہے، 29 نومبر رات 2 بجے 322 تک چڑھتا ہے اور اُس سہ پہر 132 تک گر جاتا ہے" style="width:100%;height:auto"></figure>
+  <div class="table-wrap"><table><caption>لاہور کے لیے IQAir کا شہری عدد، PM2.5، µg/m³ میں، اور لاہور کے ہوائی اڈے کی موسمی رپورٹیں۔ یہاں رات سے مراد شام 7 بجے سے صبح 8 بجے ہے</caption>
+    <thead><tr><th></th><th>27 اور 28 نومبر کی درمیانی رات</th><th>28 اور 29 نومبر کی درمیانی رات</th></tr></thead>
+    <tbody>
+    <tr><td>رات سے پہلے، شام 5 بجے شہری عدد</td><td>106</td><td>219</td></tr>
+    <tr><td>رات بھر کا اوسط</td><td>226</td><td>299</td></tr>
+    <tr><td>بلند ترین گھنٹہ</td><td>280 (صبح 7 بجے)</td><td>322 (رات 2 بجے)</td></tr>
+    <tr><td>300 یا اس سے اوپر کے گھنٹے</td><td>0</td><td>8</td></tr>
+    <tr><td>ہوائی اڈے پر ہوا کی اوسط رفتار، کلومیٹر فی گھنٹہ</td><td>1.9</td><td>1.1</td></tr>
+    <tr><td>ہوائی اڈے کی وہ رپورٹیں جن میں ہوا بالکل بند تھی</td><td>61%</td><td>75%</td></tr>
+    <tr><td>ہوائی اڈے پر کم سے کم حدِ نگاہ، میٹر</td><td>600</td><td>600</td></tr>
+    </tbody></table></div>
+  <p>27 نومبر کو شام 5 بجے شہری عدد 106 µg/m³ تھا۔ یہ رات بھر بغیر رکے بڑھتا رہا اور 28 تاریخ کو صبح 7 بجے کے گھنٹے میں 280 تک پہنچ گیا، یعنی 14 گھنٹوں میں 174 کا اضافہ۔</p>
+  <p>اگلے دن نے اسے صاف نہیں کیا۔ ہفتہ 28 نومبر کا سب سے کم گھنٹہ دوپہر 2 بجے کا تھا، 168، اور شام 5 بجے تک عدد واپس 219 پر تھا، جو ایک دن پہلے اسی گھنٹے کی سطح کا تقریباً دگنا ہے۔ دوسری رات یہیں سے شروع ہوئی۔ رات 9 بجے سے صبح 8 بجے تک، لگاتار 12 گھنٹے، ہر گھنٹہ پچھلی رات کے بدترین گھنٹے سے اوپر رہا۔ 29 تاریخ کو رات 2 بجے عدد 322 تک پہنچا، جو 33 گھنٹے پہلے کی سطح کا 3.1 گنا ہے، اور رات کا اوسط 226 کے مقابلے میں 299 رہا، یعنی 32% زیادہ۔</p>
+  <p>اتوار 29 نومبر کو فضا ہفتے سے زیادہ صاف ہوئی: سب سے کم گھنٹہ سہ پہر 3 بجے کا تھا، 132، اور شام 5 بجے عدد 146 تھا۔</p>
+
+  <h2 id="stations">پورے شہر میں</h2>
+  <p>29 نومبر کو IQAir کے لاہور والے صفحے پر 57 اسٹیشن درج تھے، اور ان میں سے 56 کی ریڈنگز دونوں راتوں کے موازنے کے لیے کافی تھیں۔ 54 پر دوسری رات عدد زیادہ رہا، اور اضافہ عام طور پر 31% تھا۔ جن دو پر ایسا نہیں ہوا ان میں سے ایک واہگہ بارڈر پر تھا، جو شہر کے مشرقی کنارے پر ہے، اور دوسرا عسکری 10 میں۔ پنجاب کے ادارۂ تحفظِ ماحول کے 9 اسٹیشنوں میں سے 8 پر عدد زیادہ رہا۔ کل 57 اسٹیشنوں میں سے 25 پر پہلی رات کم از کم ایک گھنٹہ 300 µg/m³ یا اس سے اوپر رہا، اور دوسری رات 41 پر۔</p>
+  <p>IQAir دو ایسی گیسوں کے شہری اعداد بھی دکھاتا ہے جو زیادہ تر ایندھن جلنے سے بنتی ہیں۔ نائٹروجن ڈائی آکسائیڈ دونوں شاموں کو تقریباً برابر رہی: 27 تاریخ کو شام 7 سے رات 11 بجے تک اس کا اوسط 86 µg/m³ تھا اور 28 کو 79، جبکہ 28 کی سہ پہر یہ 24 تھا۔ کاربن مونو آکسائیڈ دوسری شام پہلی کے مقابلے میں 2.3 گنا رہی اور اس کا بلند ترین گھنٹہ رات 11 بجے کا تھا۔ دونوں گیسیں ایک ہی بات نہیں بتاتیں، IQAir کا صفحہ یہ نہیں بتاتا کہ ہر عدد کتنے آلات پر مبنی ہے، اور کاربن مونو آکسائیڈ کا عدد ہر گھنٹے اوپر نیچے ہوتا رہتا ہے، اس لیے ہم ان سے کوئی نتیجہ نہیں نکالتے۔</p>
+
+  <h2 id="weather">موسم</h2>
+  <p>15 نومبر سے شروع ہونے والی 14 راتوں میں سے کسی میں بھی لاہور کے ہوائی اڈے پر بارش رپورٹ نہیں ہوئی۔ اس کی رپورٹوں میں ان دو راتوں کی ایک ہی بات ایسی ہے جو پچھلی 12 راتوں میں سے کسی میں نہیں: دھند، جو 28 اور 29 نومبر دونوں کو صبح 7 اور 7:30 بجے رپورٹ ہوئی اور حدِ نگاہ 600 میٹر تک گر گئی۔ پچھلی راتوں سے فرق تھوڑا ہے، کیونکہ ان میں کم سے کم حدِ نگاہ 800 میٹر تھی جسے ہلکی دھند لکھا گیا، اور پہلی رات دھند عدد کے چڑھنے کے آخر میں آئی، اس سے پہلے نہیں۔ 29 تاریخ کو تڑکے موٹروے پولیس نے گہری دھند کے باعث ایم 4 کا فیصل آباد اور پنڈی بھٹیاں کے درمیان کا حصہ بند کر دیا (عرب نیوز، 29 نومبر)۔</p>
+  <p>رات کو ہوا کا بند ہونا کوئی نئی بات نہیں تھی۔ ان 14 راتوں میں سے ہر رات ہوائی اڈے پر ہوا کی اوسط رفتار 5 کلومیٹر فی گھنٹہ سے کم رہی، 0.3 اور 4.2 کے درمیان۔ اس رپورٹ کی دو راتیں، 1.9 اور 1.1 کلومیٹر فی گھنٹہ کے ساتھ، ان دو ہفتوں کی عام راتوں جیسی تھیں۔ رات کی کسی ایک رپورٹ میں سب سے تیز ہوا 11 کلومیٹر فی گھنٹہ تھی۔</p>
+  <p>سہ پہروں میں فرق زیادہ تھا۔ دوپہر 12 بجے سے شام 5 بجے تک ہوا کی اوسط رفتار 28 نومبر کو 4.1 کلومیٹر فی گھنٹہ اور 27 کو 4.4 تھی؛ 13 دنوں کی تین سب سے ہلکی ہوا والی سہ پہروں میں سے دو یہی تھیں۔ ایک موسمی ماڈل یہ اندازہ دیتا ہے کہ سہ پہر کی ہوا کتنی اچھی طرح گھلتی اور چلتی ہے (گھلنے والی تہہ کی گہرائی ضرب ہوا کی رفتار)۔ 27 اور 28 نومبر کو یہ عدد 745 اور 865 m²/s تھا، جبکہ 22 سے 24 نومبر تک یہ 2,763 سے 3,660 رہا۔ یہ ماڈل کا عدد ہے، پیمائش نہیں۔</p>
+  <div class="table-wrap"><table><caption>لاہور، دن بہ دن: 250 کلومیٹر کے اندر آگ کے مقامات، دوپہر 12 بجے سے شام 5 بجے تک ہوائی اڈے پر ہوا کی اوسط رفتار، اور IQAir کا یومیہ PM2.5 عدد</caption>
+    <thead><tr><th>تاریخ</th><th>250 کلومیٹر کے اندر آگ کے مقامات</th><th>سہ پہر کی ہوا، کلومیٹر فی گھنٹہ</th><th>PM2.5، µg/m³</th></tr></thead>
+    <tbody>
+    <tr><td>16 نومبر</td><td>1,324</td><td>9.4</td><td>139</td></tr>
+    <tr><td>17 نومبر</td><td>686</td><td>10.8</td><td>127</td></tr>
+    <tr><td>18 نومبر</td><td>924</td><td>7.4</td><td>162</td></tr>
+    <tr><td>19 نومبر</td><td>709</td><td>5.4</td><td>172</td></tr>
+    <tr><td>20 نومبر</td><td>654</td><td>5.7</td><td>199</td></tr>
+    <tr><td>21 نومبر</td><td>334</td><td>2.7</td><td>226</td></tr>
+    <tr><td>22 نومبر</td><td>455</td><td>7.6</td><td>199</td></tr>
+    <tr><td>23 نومبر</td><td>439</td><td>8.2</td><td>166</td></tr>
+    <tr><td>24 نومبر</td><td>342</td><td>6.1</td><td>146</td></tr>
+    <tr><td>25 نومبر</td><td>338</td><td>5.9</td><td>185</td></tr>
+    <tr><td>26 نومبر</td><td>282</td><td>6.4</td><td>203</td></tr>
+    <tr><td>27 نومبر</td><td>146</td><td>4.4</td><td>175</td></tr>
+    <tr><td>28 نومبر</td><td>185</td><td>4.1</td><td>255</td></tr>
+    </tbody></table></div>
+  <p>ان 13 دنوں میں فضا کا یومیہ عدد اُن دنوں زیادہ رہا جب سہ پہر کی ہوا کم تھی (باہمی تعلق -0.75)۔ جن تین دنوں (21، 27 اور 28 نومبر) میں سہ پہر کی ہوا کی اوسط رفتار 5 کلومیٹر فی گھنٹہ سے کم تھی ان کا اوسط 219 µg/m³ رہا؛ جن پانچ دنوں میں یہ 7 کلومیٹر فی گھنٹہ یا اس سے زیادہ تھی ان کا اوسط 159 تھا۔ آگ کی گنتی گرنے کے ساتھ بھی فضا کا عدد بڑھا (باہمی تعلق -0.57)، حالانکہ زیادہ آگ کا اثر ہوتا تو اس کا الٹ ہونا چاہیے تھا۔ 16 نومبر کو، جب 250 کلومیٹر کے اندر آگ کے 1,324 مقامات تھے اور سہ پہر کی ہوا 9.4 کلومیٹر فی گھنٹہ تھی، عدد 139 تھا۔ 21 نومبر کو، 334 مقامات اور 2.7 کلومیٹر فی گھنٹہ ہوا کے ساتھ، یہ 226 تھا۔</p>
+  <p>تیرہ دن تھوڑی مدت ہے، اور باہمی تعلق سبب کا ثبوت نہیں ہوتا۔ جن سہ پہروں میں ہوا تیز تھی انہی دنوں آگ بھی زیادہ تھی (باہمی تعلق 0.61)، اس لیے اس ڈیٹا میں دونوں کو الگ نہیں کیا جا سکتا، اور اتنے کم دنوں کے ساتھ دونوں تعلق ایک دوسرے سے واضح طور پر مختلف بھی نہیں۔ دھوئیں کو پہنچنے میں ایک دن یا زیادہ بھی لگ سکتا ہے، اور جس آگ سے وہ اٹھا اس کے بجھنے کے بعد بھی وہ بند ہوا میں ٹھہرا رہ سکتا ہے۔ اس لیے یہ اعداد یہ نہیں دکھاتے کہ آگ کا اثر ختم ہو گیا تھا۔ یہ اتنا دکھاتے ہیں کہ جن دو دنوں میں آس پاس سب سے کم آگ تھی، ان میں لاہور کا ایک دن مہینے کے عام دنوں جیسا تھا اور اگلا مہینے کا دوسرا بدترین دن۔</p>
+
+  <h2 id="cities">دوسرے شہر</h2>
+  <div class="table-wrap"><table><caption>IQAir کے شہری اعداد، PM2.5، µg/m³ میں، پاکستانی وقت کے مطابق شام 7 بجے سے صبح 8 بجے تک کا اوسط</caption>
+    <thead><tr><th>شہر</th><th>درج اسٹیشن</th><th>27 اور 28 نومبر کی درمیانی رات</th><th>28 اور 29 نومبر کی درمیانی رات</th><th>تبدیلی</th></tr></thead>
+    <tbody>
+    <tr><td>لاہور</td><td>57</td><td>226</td><td>299</td><td dir="ltr">+32%</td></tr>
+    <tr><td>فیصل آباد</td><td>10</td><td>176</td><td>252</td><td dir="ltr">+43%</td></tr>
+    <tr><td>ملتان</td><td>10</td><td>185</td><td>191</td><td dir="ltr">+3%</td></tr>
+    <tr><td>راولپنڈی</td><td>17</td><td>135</td><td>148</td><td dir="ltr">+9%</td></tr>
+    <tr><td>اسلام آباد</td><td>24</td><td>137</td><td>132</td><td dir="ltr">−3%</td></tr>
+    <tr><td>گوجرانوالہ</td><td>9</td><td>299</td><td>255</td><td dir="ltr">−15%</td></tr>
+    <tr><td>سیالکوٹ</td><td>6</td><td>254</td><td>179</td><td dir="ltr">−29%</td></tr>
+    <tr><td>امرتسر</td><td>1</td><td>206</td><td>199</td><td dir="ltr">−3%</td></tr>
+    <tr><td>دہلی</td><td>31</td><td>208</td><td>190</td><td dir="ltr">−8%</td></tr>
+    </tbody></table></div>
+  <p>اضافہ ہر جگہ نہیں ہوا۔ فیصل آباد میں اضافہ لاہور سے زیادہ تھا، ملتان، راولپنڈی اور اسلام آباد میں خاص فرق نہیں پڑا، اور گوجرانوالہ اور سیالکوٹ میں عدد گرا۔ سیالکوٹ کے ہوائی اڈے نے دونوں راتوں کی ہر رپورٹ میں ہوا بند بتائی اور ہر رات کے دوسرے نصف میں دھند، جس میں حدِ نگاہ 150 میٹر تک گر گئی، اور پھر بھی وہاں فضا کا عدد 254 سے گر کر 179 پر آ گیا۔ یعنی بند ہوا اور دھند والی رات ہر جگہ زیادہ خراب رات نہیں تھی؛ کیا خارج ہو رہا ہے اور ہوا کہاں سے آئی ہے، یہ شہر شہر مختلف ہے، اور اس ڈیٹا سے انہیں الگ نہیں کیا جا سکتا۔ امرتسر کا عدد ایک ہی سرکاری فیڈ ہے؛ اسے اور دہلی کو صرف حوالے کے لیے دکھایا گیا ہے۔</p>
+
+  <h2 id="next">اگلے دس دن کے بارے میں ماڈل کیا دکھاتے ہیں</h2>
+  <p>شہر کے صفحے پر <a href="/air/lahore/#breathe-ur">”سکھ کا سانس کب ملے گا“ والی پیش گوئی</a> وہ اگلا دن ڈھونڈتی ہے جب لاہور کی فضا نمایاں طور پر ہلکی ہونی چاہیے۔ 29 نومبر کی سہ پہر اس نے دس دن میں ایسا کوئی دن نہیں دکھایا۔ جدول میں ماڈلوں کے وہ اعداد ہیں جو اُس دن سہ پہر 4:51 پر حاصل کیے گئے، اور ہم نے انہیں اس پیش گوئی کے اصولوں کے سامنے رکھا ہے۔</p>
+  <div class="table-wrap"><table><caption>لاہور کے لیے ماڈلوں کی پیش گوئیاں، 29 نومبر کو سہ پہر 4:51 پر حاصل کی گئیں۔ PM2.5 کوپرنیکس CAMS کی پیش گوئی ہے، اس کے اپنے پچھلے سات دن کے اوسط کے مقابلے میں؛ لکیر کا مطلب ہے کہ ماڈل اُس دن تک نہیں پہنچتا</caption>
+    <thead><tr><th>دن</th><th>PM2.5، پچھلے ہفتے کے مقابلے میں (CAMS)</th><th>بارش، ملی میٹر: ECMWF</th><th>GFS</th><th>ICON</th><th>سب سے تیز ہوا، کلومیٹر فی گھنٹہ (ماڈلوں کا درمیانی عدد)</th><th>سہ پہر میں ہوا کا گھلنا، m²/s ‏(GFS)</th></tr></thead>
+    <tbody>
+    <tr><td>29 نومبر</td><td dir="ltr">+41%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>5.7</td><td>1,556</td></tr>
+    <tr><td>30 نومبر</td><td dir="ltr">+30%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>5.5</td><td>1,537</td></tr>
+    <tr><td>1 دسمبر</td><td dir="ltr">+9%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>6.6</td><td>2,067</td></tr>
+    <tr><td>2 دسمبر</td><td dir="ltr">+32%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>4.3</td><td>1,328</td></tr>
+    <tr><td>3 دسمبر</td><td dir="ltr">+58%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>4.1</td><td>1,179</td></tr>
+    <tr><td>4 دسمبر</td><td dir="ltr">–</td><td>1.5</td><td>0.0</td><td>0.0</td><td>7.4</td><td>1,757</td></tr>
+    <tr><td>5 دسمبر</td><td dir="ltr">–</td><td>1.2</td><td>0.0</td><td>4.5</td><td>8.5</td><td>1,571</td></tr>
+    <tr><td>6 دسمبر</td><td dir="ltr">–</td><td>0.8</td><td>0.0</td><td>–</td><td>8.8</td><td>4,084</td></tr>
+    <tr><td>7 دسمبر</td><td dir="ltr">–</td><td>0.0</td><td>0.0</td><td>–</td><td>9.3</td><td>4,912</td></tr>
+    <tr><td>8 دسمبر</td><td dir="ltr">–</td><td>1.2</td><td>0.0</td><td>–</td><td>8.6</td><td>5,272</td></tr>
+    </tbody></table></div>
+  <p>یہ پیش گوئی کسی دن کو تب وقفہ کہتی ہے جب فضائی معیار کا ماڈل اسے ماڈل کے اپنے پچھلے ہفتے سے کم از کم 30% نیچے رکھے۔ ماڈل 3 دسمبر تک کے پانچ دن دکھاتا ہے، اور ان میں اس نے الٹا ہر دن کو اپنے پچھلے ہفتے سے اوپر رکھا، 9% سے 58% تک۔ اس کے آگے پیش گوئی صرف موسم پر چلتی ہے اور اسے تین میں سے ایک چیز درکار ہے: موسمی ماڈلوں کی اکثریت میں 2 ملی میٹر یا زیادہ بارش، دن کی سب سے تیز ہوا 20 کلومیٹر فی گھنٹہ یا اس سے زیادہ، یا سہ پہر میں ہوا کے گھلنے کا عدد کم از کم 6,000 m²/s اور پچھلے ہفتے کا ڈیڑھ گنا۔ ایک ماڈل نے 5 دسمبر کو 4.5 ملی میٹر بارش دکھائی؛ باقی دو میں سے ایک نے 1.2 ملی میٹر اور دوسرے نے بالکل نہیں۔ دس دنوں میں سے کسی دن بھی کسی ماڈل نے 15.3 کلومیٹر فی گھنٹہ سے تیز ہوا نہیں دکھائی۔ سہ پہر میں ہوا کے گھلنے کا عدد 8 دسمبر تک بڑھ کر 5,272 m²/s ہوا، جو مقررہ حد سے کم ہے۔</p>
+  <p>یہ پیش گوئی ہے، اور فضائی معیار کے ماڈل کی اپنی حدود ہیں۔ 23 اور 24 نومبر کے لیے وہ 57 اور 76 µg/m³ دیتا ہے، جبکہ IQAir کے یومیہ اعداد 166 اور 146 تھے؛ یہ کمی پچھلے ہفتے کے اُس اوسط کو نیچے لے آتی ہے جس کے مقابلے میں آنے والے دنوں کو پرکھا جاتا ہے۔ ہم نے یہ پیش گوئی محفوظ کر لی ہے اور اس کا موازنہ اُن اعداد سے کریں گے جو IQAir انہی دنوں کے لیے دکھائے گا۔</p>
+
+  <h2 id="baseline">بنیادی ریکارڈ</h2>
+  <ul>
+    <li><b>بند ہوا والی سہ پہریں۔</b> 16 سے 28 نومبر کے جن تین دنوں میں ہوائی اڈے پر سہ پہر کی ہوا کی اوسط رفتار 5 کلومیٹر فی گھنٹہ سے کم رہی، ان میں لاہور کے لیے IQAir کے یومیہ عدد کا اوسط 219 µg/m³ تھا۔</li>
+    <li><b>رات بھر میں آلودگی کا جمع ہونا۔</b> جب آس پاس آگ کم تھی اور ہوا تقریباً بند، شہری عدد پہلی رات 14 گھنٹوں میں 174 µg/m³ بڑھا، اور دوسری رات سہ پہر کے سب سے کم گھنٹے سے 12 گھنٹوں میں 154۔</li>
+    <li><b>بہتری کسے مانا جائے گا۔</b> ایسے ہی موسم والے دنوں میں ان سے کم اعداد: سہ پہر کی ہوا 5 کلومیٹر فی گھنٹہ سے کم، بارش نہیں، اور 250 کلومیٹر کے اندر آگ کم۔ ایسا ایک دن کچھ خاص ثابت نہیں کرتا، کیونکہ جو موسم ہوائی اڈے پر ایک جیسا دکھائی دے وہ اوپر کی فضا میں مختلف ہو سکتا ہے؛ اس سردی اور اگلی سردی میں ایسے کئی دن مل جائیں تو وہ ثبوت ہو گا۔ بند ہوا والے آئندہ دن ہم اس ریکارڈ میں شامل کرتے جائیں گے۔</li>
+  </ul>
+
+  <h2 id="limits">ڈیٹا کیا بتا سکتا ہے اور کیا نہیں</h2>
+  <ul>
+    <li><b>کیا ناپا گیا۔</b> لاہور کے گرد آگ کی مہینے کی دو سب سے کم یومیہ گنتیاں۔ 29 دنوں میں دوسرا سب سے اونچا یومیہ PM2.5 عدد۔ 33 گھنٹوں میں 106 سے 322 µg/m³ تک اضافہ، جو 56 میں سے 54 اسٹیشنوں پر دیکھا گیا۔ بارش نہیں، اور راتیں ان دو ہفتوں کی باقی راتوں جتنی ہی بند ہوا والی۔</li>
+    <li><b>اس سے کس بات کا امکان کم ہو جاتا ہے۔</b> یہ کہ 27 اور 28 نومبر کی آلودگی لاہور کے قریب آگ میں کسی تازہ اضافے سے ہوئی۔</li>
+    <li><b>یہ کیا نہیں دکھا سکتا۔</b> آلودگی کا کتنا حصہ کس ذریعے سے آیا: ٹریفک، صنعت، بھٹے، کوڑا جلانا، گھریلو ایندھن، ہوا میں ٹھہرا ہوا پرانا دھواں، یا کہیں اور سے آئی ہوئی آلودگی۔ نہ یہ کہ اضافے میں کتنا حصہ خود نمی کا تھا: کچھ سستے سینسر بہت مرطوب ہوا میں زیادہ عدد دکھاتے ہیں، اور ہم نے یہ نہیں جانچا کہ کون سے اسٹیشن ایسا کرتے ہیں۔ ہوائی اڈے پر ہوا پہلی رات بھی تقریباً اتنی ہی مرطوب تھی جتنی دوسری رات (درجۂ حرارت اوسطاً نقطۂ شبنم سے 3.5°C اور 3.4°C اوپر)۔</li>
+    <li><b>دھند اور آگ کی گنتی۔</b> سیٹلائٹ دھند یا بادل کے پار آگ نہیں دیکھ سکتے۔ لاہور کے ہوائی اڈے پر دھند صبح 7 بجے رپورٹ ہوئی، جبکہ ہماری فائلوں میں نشاندہیاں آدھی رات کے بعد اور دوپہر 12 سے سہ پہر 4 بجے کے درمیان کی ہیں، مگر گہرا غبار بھی چھوٹی آگ کو چھپا سکتا ہے، اس لیے کسی بھی دن اصل تعداد گنتی سے زیادہ ہو سکتی ہے۔</li>
+    <li><b>دو راتیں۔</b> یہ ایک ہی واقعہ ہے۔ یہ اس بات کی پیمائش نہیں کہ کوئی سرکاری اقدام کام کر رہا ہے یا نہیں؛ یہ وہ سطح درج کرتا ہے جس کے مقابل اسے بعد میں پرکھا جا سکتا ہے۔</li>
+  </ul>
+
+  <h2 id="method">طریقہ اور ماخذ</h2>
+  <ul>
+    <li><b>فضائی معیار:</b> IQAir کا لاہور شہر کا صفحہ، اس پر درج 57 اسٹیشنوں کے صفحات اور آٹھ دوسرے شہروں کے صفحات، History، فی گھنٹہ اور یومیہ، جو 29 نومبر کو پاکستانی وقت کے مطابق شام 6:37 پر پڑھے گئے؛ 27 نومبر کے شام 5 اور 6 بجے کے گھنٹے تقریباً سہ پہر 4:55 پر پہلی بار پڑھے گئے صفحے سے ہیں، اور جو 18 گھنٹے دونوں بار کے پڑھنے میں مشترک ہیں وہ ہو بہو ایک جیسے تھے۔ IQAir تقریباً 48 گھنٹوں کا فی گھنٹہ ریکارڈ رکھتا ہے۔ اعداد PM2.5 کی مقدار کے ہیں، اُس ایئر کوالٹی انڈیکس کے نہیں جو خبروں میں بتایا جاتا ہے۔ شہری عدد ایک گھنٹے میں ریڈنگ دینے والے اسٹیشنوں کا وسطانیہ ہے (<a href="https://www.iqair.com/support-articles/air-quality/data-computation">IQAir data computation</a>)۔ ہر گھنٹہ اپنے آغاز کے وقت سے لکھا گیا ہے۔ کسی اسٹیشن کا دونوں راتوں میں موازنہ تب کیا گیا ہے جب ہر رات کی 14 فی گھنٹہ ریڈنگز میں سے کم از کم 11 موجود ہوں۔</li>
+    <li><b>ہوا، دھند اور حدِ نگاہ:</b> لاہور، فیصل آباد، ملتان، سیالکوٹ اور امرتسر کے ہوائی اڈوں کی موسمی رپورٹیں (METAR)، <a href="https://mesonet.agron.iastate.edu/">Iowa Environmental Mesonet</a> کے آرکائیو سے، 15 سے 29 نومبر تک؛ ہماری فائل کی پہلی رپورٹ 15 تاریخ کی صبح 5 بجے کی ہے۔ رات کے اعداد میں شام 7 بجے سے صبح 9 بجے سے ذرا پہلے تک کی ہر رپورٹ شامل ہے (9 بجے کی رپورٹ شامل نہیں)، اور بند ہوا کو صفر گنا گیا ہے؛ سہ پہر کے اعداد دوپہر 12 بجے سے شام 5 بجے تک کے ہیں۔ ناٹ کو کلومیٹر فی گھنٹہ میں بدلا گیا ہے۔</li>
+    <li><b>آگ:</b> ناسا FIRMS کی VIIRS اور MODIS نشاندہیاں، جنہیں ہماری ہوا کا یومیہ آرکائیو یکجا کرتا ہے (<a href="https://hamarihawa.org/api/day?d=2026-11-28">hamarihawa.org/api/day</a>)، 29 نومبر کو شام 6:52 پر حاصل کی گئیں؛ یہ تقریباً فوری ڈیٹا ہے، جسے پاکستانی وقت کے دن کے حساب سے لاہور کے مرکز سے 250 کلومیٹر کے اندر گنا گیا ہے۔ آگ کا مقام سیٹلائٹ سے کسی بھی قسم کی حرارت کی نشاندہی ہے، جس میں بھٹے اور صنعت بھی شامل ہیں۔ تاخیر سے آنے والے ڈیٹا کے ساتھ تازہ ترین دنوں کے اعداد اب بھی بدل سکتے ہیں۔</li>
+    <li><b>ماڈل:</b> کوپرنیکس CAMS کا PM2.5 اور ECMWF، GFS اور ICON کی موسمی پیش گوئیاں، <a href="https://open-meteo.com/">Open-Meteo</a> کے ذریعے، 29 نومبر کو سہ پہر 4:51 پر حاصل کی گئیں؛ 29 نومبر کو اس وقت کے بعد کے گھنٹوں کے لیے ماڈل کے اعداد پیش گوئی ہیں۔ انہیں ڈھکن کی اونچائی، سہ پہر میں ہوا کے گھلنے کے عدد اور اگلے دس دن والے حصے میں استعمال کیا گیا ہے؛ اس رپورٹ کا باقی ہر عدد مشاہدہ ہے۔</li>
+    <li><b>سرکاری اقدام:</b> ڈان، 23 نومبر 2026 (پنجاب سیف سٹیز اتھارٹی کے اعداد)، اور عرب نیوز، 29 نومبر 2026 (موٹروے کی بندش)۔ ہم نے دونوں خبریں پڑھی ہیں؛ اصل نوٹیفکیشن ہم نے نہیں دیکھے۔</li>
+  </ul>
+  <p class="note">ہر چارٹ اور جدول کے پیچھے کی خام فائلیں، اور انہیں بنانے والے اسکرپٹ، سائٹ کی ریپوزٹری میں <code>scripts/reports/lahore-still-air-nov-2026/</code> کے تحت موجود ہیں۔</p>
+  <div class="rshare"><span>یہ رپورٹ شیئر کریں</span><a class="wa" href="https://wa.me/?text=%D9%84%D8%A7%DB%81%D9%88%D8%B1%20%D9%85%DB%8C%DA%BA%20%D8%B3%D8%B1%D8%AF%DB%8C%D9%88%DA%BA%20%DA%A9%DB%8C%20%D8%A7%DB%8C%DA%A9%20%D8%B1%D8%A7%D8%AA%D8%8C%20%DA%AF%DA%BE%D9%86%D9%B9%DB%81%20%D8%A8%DB%81%20%DA%AF%DA%BE%D9%86%D9%B9%DB%81%20https%3A//hamarihawa.org/report/lahore-still-air-nov-2026/%3Flang%3Dur" target="_blank" rel="noopener">واٹس ایپ</a><a href="https://x.com/intent/post?text=%D9%84%D8%A7%DB%81%D9%88%D8%B1%20%D9%85%DB%8C%DA%BA%20%D8%B3%D8%B1%D8%AF%DB%8C%D9%88%DA%BA%20%DA%A9%DB%8C%20%D8%A7%DB%8C%DA%A9%20%D8%B1%D8%A7%D8%AA%D8%8C%20%DA%AF%DA%BE%D9%86%D9%B9%DB%81%20%D8%A8%DB%81%20%DA%AF%DA%BE%D9%86%D9%B9%DB%81&amp;url=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F%3Flang%3Dur" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F%3Flang%3Dur" target="_blank" rel="noopener">فیس بک</a><button type="button" data-copy="https://hamarihawa.org/report/lahore-still-air-nov-2026/?lang=ur" data-done="لنک کاپی ہو گیا">لنک کاپی کریں</button></div>
+</article>
+<article data-lang="hi" hidden>
+  <p class="kicker">व्याख्या · 30 नवंबर 2026</p>
+  <h1>लाहौर में सर्दियों की एक रात, घंटे-दर-घंटे</h1>
+  <p class="byline">लेखक: <a href="https://hammadtariq.com/" rel="author">हम्माद तारिक़</a></p>
+  <div class="rshare"><span>यह रिपोर्ट शेयर करें</span><a class="wa" href="https://wa.me/?text=%E0%A4%B2%E0%A4%BE%E0%A4%B9%E0%A5%8C%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%8F%E0%A4%95%20%E0%A4%B0%E0%A4%BE%E0%A4%A4%2C%20%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%87-%E0%A4%A6%E0%A4%B0-%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%87%20https%3A//hamarihawa.org/report/lahore-still-air-nov-2026/%3Flang%3Dhi" target="_blank" rel="noopener">व्हाट्सऐप</a><a href="https://x.com/intent/post?text=%E0%A4%B2%E0%A4%BE%E0%A4%B9%E0%A5%8C%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%8F%E0%A4%95%20%E0%A4%B0%E0%A4%BE%E0%A4%A4%2C%20%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%87-%E0%A4%A6%E0%A4%B0-%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%87&amp;url=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F%3Flang%3Dhi" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F%3Flang%3Dhi" target="_blank" rel="noopener">फ़ेसबुक</a><button type="button" data-copy="https://hamarihawa.org/report/lahore-still-air-nov-2026/?lang=hi" data-done="लिंक कॉपी हो गया">लिंक कॉपी करें</button></div>
+  <p class="lede">सर्दियों के दो दिनों में लाहौर की हवा दोपहर ढलते ही, सूरज डूबने से पहले, बिगड़ने लगी। रात भर और सुबह तक वह अपनी सबसे ख़राब हालत पर या उसके क़रीब रही, सुबह 8 बजे के बाद साफ़ होने लगी, और दोपहर बाद सबसे अच्छी रही। फिर वही सिलसिला दोबारा शुरू हो गया।</p>
+  <div class="nightanim" data-alt="लाहौर के दो दिनों का एनिमेशन, हर क़दम पर एक घंटा। एक बिंदीदार रेखा, यानी शहर के ऊपर हवा का ढक्कन, दोपहर बाद लगभग 1,000 मीटर की ऊँचाई पर होती है और सूरज डूबने से अगली सुबह तक छतों के ज़रा ऊपर उतरी रहती है। रात भर PM2.5 का आंकड़ा बढ़ने के साथ उसके नीचे की धुंध गाढ़ी होती जाती है और अगली दोपहर हल्की पड़ जाती है" data-sep=", " data-hours="रात 12 बजे|रात 1 बजे|रात 2 बजे|रात 3 बजे|सुबह 4 बजे|सुबह 5 बजे|सुबह 6 बजे|सुबह 7 बजे|सुबह 8 बजे|सुबह 9 बजे|सुबह 10 बजे|सुबह 11 बजे|दोपहर 12 बजे|दोपहर 1 बजे|दोपहर 2 बजे|दोपहर 3 बजे|शाम 4 बजे|शाम 5 बजे|शाम 6 बजे|शाम 7 बजे|रात 8 बजे|रात 9 बजे|रात 10 बजे|रात 11 बजे" data-days="शुक्रवार 27 नवंबर|शनिवार 28 नवंबर|रविवार 29 नवंबर" data-unit="µg/m³ PM2.5, विश्व स्वास्थ्य संगठन की एक दिन की सुझाई गई सीमा का {x} गुना" data-lid="ढक्कन: लगभग {m} मीटर ऊपर" data-lid-low="ढक्कन: 100 मीटर से नीचे" data-ph-sunset="सूरज ढल रहा है। ज़मीन ठंडी होती है और ढक्कन नीचे आ जाता है।" data-ph-evening="शाम। ट्रैफ़िक और खाना पकने का वक़्त, नीचे उतरे ढक्कन के तले।" data-ph-night="रात। सड़कें ख़ाली हो जाती हैं, पर हवा साफ़ नहीं होती।" data-ph-morning="सुबह। दिन शुरू हो रहा है और हवा अब भी रात की सबसे ख़राब हालत पर या उसके क़रीब है।" data-ph-late="दिन चढ़ रहा है। धूप ढक्कन को ऊपर उठाती है और हवा साफ़ होने लगती है।" data-ph-afternoon="दोपहर बाद। ढक्कन सबसे ऊँचा है: दिन की सबसे अच्छी हवा।" data-play="चलाएँ" data-pause="रोकें"></div>
+  <p class="note">हर क़दम एक घंटा है, शुक्रवार 27 नवंबर शाम 5 बजे से रविवार 29 नवंबर 2026 शाम 5 बजे तक। संख्या उस घंटे में शहर के लिए IQAir का आंकड़ा है। बिंदीदार रेखा एक मौसम मॉडल का अंदाज़ा है कि ढक्कन कहाँ है, यानी हवा की उस परत की छत जिसमें शहर की हवा घुलती-मिलती है। शहर और धुंध सिर्फ़ एक रेखाचित्र हैं, पैमाने के मुताबिक़ नहीं।</p>
+  <p>यह पेज इन्हीं दो दिनों को घंटे-दर-घंटे देखता है, हवा नापने वाले उन 57 मॉनिटरों की मदद से जो IQAir लाहौर के लिए दिखाता है। ये पराली ज़्यादा जलने के दिन नहीं थे: 27 और 28 नवंबर को सैटेलाइटों ने लाहौर के आसपास महीने के किसी भी पिछले दिन से कम आग देखी। आंकड़े हवा में मौजूद बारीक कणों (PM2.5) के हैं, माइक्रोग्राम प्रति घन मीटर में; विश्व स्वास्थ्य संगठन (WHO) की पूरे दिन के लिए सुझाई गई सीमा 15 है।</p>
+  <div class="facts"><div class="fact sketch"><b dir="ltr">2–3</b><span>दोपहर 2 से 3 बजे: दोनों दिन सबसे साफ़ घंटे, 168 और 132 पर; फिर भी विश्व स्वास्थ्य संगठन की एक दिन की सुझाई गई सीमा का लगभग दस गुना</span></div><div class="fact sketch"><b dir="ltr">278, 303</b><span>दोनों दिन सुबह 7 से 9 बजे की हवा, दोपहर के सबसे कम घंटे से लगभग दोगुनी</span></div><div class="fact sketch"><b dir="ltr">+174, +103</b><span>दोनों रातों ने शाम 5 बजे के आंकड़े में अपने सबसे ऊँचे घंटे तक इतना जोड़ा</span></div><div class="fact sketch"><b dir="ltr">146</b><span>27 नवंबर को लाहौर से 250 किमी के भीतर आग के निशान, 1 से 28 नवंबर के किसी भी दिन से कम</span></div></div>
+
+  <h2 id="clock">दिन, घड़ी के हिसाब से</h2>
+  <figure class="rfig"><img src="clock.hi.svg" alt="लाहौर का दो दिनों का हर घंटे का PM2.5 आंकड़ा, घड़ी के हिसाब से शाम 5 बजे से शाम 5 बजे तक। दोनों दिन आंकड़ा दोपहर 2 से 3 बजे सबसे कम है, दोपहर ढलने से बढ़ता है, देर रात से सुबह 8 बजे तक सबसे ऊँचा रहता है और दोपहर होते-होते फिर गिर जाता है। पहली रात यह 280 तक और दूसरी रात 322 तक पहुँचता है" style="width:100%;height:auto"></figure>
+  <p><b>दोपहर बाद: दिन की सबसे अच्छी हवा।</b> दोनों दिन सबसे कम आंकड़े वाला घंटा दोपहर 2 या 3 बजे आया: शनिवार को 168 और रविवार को 132। इन दो दिनों में लाहौर की हवा इससे बेहतर नहीं हुई, और यह भी विश्व स्वास्थ्य संगठन की एक दिन की सुझाई गई सीमा का 9 से 11 गुना था।</p>
+  <p><b>दोपहर ढलने से शाम तक: आंकड़ा चढ़ता है।</b> साल के इस हिस्से में सूरज शाम लगभग 5 बजे डूबता है, पर आंकड़ा उससे पहले ही बढ़ने लगा था। शनिवार को यह दोपहर 3 बजे से ऊपर जाने लगा और शाम 5 बजे तक 51 बढ़ चुका था। शाम भर यह औसतन 14 से 16 प्रति घंटे के हिसाब से चढ़ता रहा: शुक्रवार को शाम 5 बजे के 106 से रात 11 बजे तक 199, और शनिवार को 219 से 302। यही शाम के ट्रैफ़िक और खाना पकने का वक़्त भी है।</p>
+  <p><b>रात: शहर इसी हवा में सोता है।</b> सड़कें ख़ाली होने के बाद भी हवा नहीं सुधरी। शुक्रवार की रात आंकड़ा सुबह 7 बजे तक हर घंटे बढ़ता रहा। शनिवार की रात यह रात 11 बजे तक लगभग 300 पर पहुँच गया और 10 घंटे, यानी सुबह 9 बजे तक, 297 और 322 के बीच रहा; इसका सबसे ऊँचा घंटा रात 2 बजे का था।</p>
+  <p><b>सुबह 7 से 9 बजे: दिन शुरू होता है और हवा रात की सबसे ख़राब हालत पर या उसके क़रीब होती है।</b> शनिवार को सुबह 7 और 8 बजे आंकड़ा 280 और 276 था, और रविवार को 307 और 298। शनिवार को सुबह 7 बजे का घंटा पूरी रात का सबसे ख़राब घंटा था। स्कूल वाले दिन बच्चे इसी वक़्त घर से निकलते हैं। उस वक़्त हवा दोपहर बाद के मुक़ाबले लगभग दोगुनी प्रदूषित थी (शनिवार को 1.7 गुना, रविवार को 2.3 गुना)। ये दोनों सुबहें शनिवार और रविवार की थीं, इसलिए स्कूल और दफ़्तर के किसी पूरे दिन की माप अभी हमारे पास नहीं है।</p>
+  <p><b>सुबह 8 बजे से: हवा साफ़ होने लगती है।</b> सुबह 8 बजे से दोपहर बाद तक आंकड़ा हर घंटे गिरता गया, शनिवार को 39% और रविवार को 56%। फिर वही चढ़ाई दोबारा शुरू हो गई।</p>
+
+  <h2 id="lid">वजह: शहर पर एक ढक्कन</h2>
+  <figure class="rfig"><img src="lid.hi.svg" alt="लाहौर का रेखाचित्र, लगभग दोपहर 3 बजे और आधी रात को। दोपहर में हवा का ढक्कन लगभग 1,000 मीटर ऊपर है और प्रदूषण एक गहरी परत में फैला हुआ है। आधी रात को ढक्कन 100 मीटर से नीचे, छतों के ज़रा ऊपर है और प्रदूषण उसके नीचे सिमटा हुआ है" style="width:100%;height:auto"></figure>
+  <p>चूल्हे पर रखे ढके हुए पतीले की कल्पना कीजिए। दिन में धूप ज़मीन को गर्म करती है, गर्म हवा ऊपर उठती और घुलती-मिलती है, और शहर जो कुछ हवा में छोड़ता है वह एक गहरी परत में फैल जाता है। एक मौसम मॉडल के मुताबिक़ इन दिनों दोपहर 2 से 3 बजे लाहौर पर इस परत की छत लगभग 1,000 मीटर पर थी। सूरज ढलते ही ज़मीन तेज़ी से ठंडी होती है, उससे लगी हवा ऊपर की हवा से ज़्यादा ठंडी हो जाती है और ऊपर उठना बंद कर देती है। मॉडल में यह परत दोपहर 3 से शाम 5 बजे के बीच बैठकर 100 मीटर से नीचे आ जाती है और अगली सुबह लगभग 9 बजे तक वहीं रहती है।</p>
+  <p>शहर सूरज डूबने पर रुक नहीं जाता। ट्रैफ़िक, चूल्हे, हीटर, भट्ठे, कारख़ाने और आग हवा में अपना हिस्सा डालते रहते हैं, पर अब कई गुना पतली परत में, और इन रातों में उसे उड़ा ले जाने वाली हवा भी लगभग नहीं थी: लाहौर हवाई अड्डे पर हवा की औसत रफ़्तार 1.9 और 1.1 किमी प्रति घंटा रही। वही शहर कहीं छोटी जगह को भरता है, और आंकड़े के चढ़ने की वजह यही हो सकती है। मॉनिटरों में उतार-चढ़ाव का वक़्त मोटे तौर पर मॉडल से मेल खाता है: हवा तब सबसे साफ़ होती है जब ढक्कन सबसे ऊँचा हो, दोपहर ढलने पर ढक्कन के उतरने के साथ बिगड़ती है, और सुबह उसके उठने पर साफ़ होने लगती है।</p>
+  <p>यह पूरी व्याख्या नहीं है। रविवार को तड़के आंकड़ा 322 से गिरकर 297 पर आ गया जबकि मॉडल का ढक्कन अपनी जगह से नहीं हिला, और इस डेटा से यह अलग नहीं किया जा सकता कि कितना असर नीचे आए ढक्कन का है और कितना शाम को हवा में ज़्यादा धुआँ छोड़े जाने का। ढक्कन की ऊँचाई एक मौसम मॉडल का अंदाज़ा है। लाहौर पर इसे कोई नहीं नापता, और मॉडल का रात का आंकड़ा उसकी सबसे निचली सीमा पर है, इसलिए हम सिर्फ़ इतना कहते हैं कि यह 100 मीटर से नीचे है।</p>
+
+  <h2 id="fail">जब दोपहर हवा को पूरी तरह साफ़ न कर पाए</h2>
+  <p>दोनों रातों में दूसरी ज़्यादा ख़राब थी, पर उसने ज़्यादा नहीं जोड़ा। शुक्रवार की रात ने शाम 5 बजे के आंकड़े में अपने सबसे ऊँचे घंटे तक 174 जोड़ा। शनिवार की रात ने 103 जोड़ा और फिर भी ज़्यादा ऊँचे, 322 पर, जाकर रुकी, क्योंकि वह लगभग दोगुने स्तर से शुरू हुई थी: शनिवार की दोपहर आंकड़ा सिर्फ़ 168 तक नीचे आया और शाम 5 बजे तक वापस 219 पर था, जबकि शुक्रवार को शाम 5 बजे यह 106 था। हमारा रिकॉर्ड शुक्रवार की शाम 5 बजे से शुरू होता है, इसलिए हम नहीं जानते कि उस दोपहर आंकड़ा कितना नीचे गया था। 28 नवंबर के लिए IQAir का रोज़ का आंकड़ा, 255, 2 नवंबर के बाद सबसे ऊँचा था।</p>
+  <p>यानी लाहौर में सर्दियों का एक दिन दो बातों पर टिका है: रात कितना जोड़ती है, और अगली दोपहर उसे कहाँ तक साफ़ करती है। जब कोई दोपहर हवा को पिछली दोपहर से ऊँचे स्तर पर छोड़ दे तो अगली रात ऊँचे स्तर से शुरू होती है। रविवार की दोपहर हवा ज़्यादा साफ़ हुई और आंकड़ा 132 तक आ गया। हवाई अड्डे की हवा अकेले इस फ़र्क़ को नहीं समझाती: शुक्रवार की दोपहर उसकी औसत रफ़्तार 4.4 किमी प्रति घंटा थी, शनिवार को 4.1 और रविवार को 5.1; तीनों दिन हवा हल्की थी और फ़र्क़ मामूली।</p>
+  <p>ज़रूरी नहीं कि हवा हर रोज़ पहले से ज़्यादा ख़राब हो। नवंबर में IQAir का रोज़ का आंकड़ा कभी लगातार 4 दिन से ज़्यादा नहीं बढ़ा (18 से 21 नवंबर) और फिर गिर गया। हर घंटे की रीडिंग हमारे पास सिर्फ़ इन्हीं दो दिनों की हैं, इसलिए हम नहीं कह सकते कि पहले के वे सिलसिले भी इसी तरह बने थे।</p>
+
+  <h2 id="areas">इलाक़ा-दर-इलाक़ा</h2>
+  <p>यही सूरत पूरे शहर में रही। जिन 55 मॉनिटरों की रीडिंग काफ़ी थीं, उनमें से हर एक पर रात का औसत दोपहर के औसत से ऊपर था, आम तौर पर 1.8 गुना, और दोपहर के सबसे कम घंटे का 2.4 गुना। अलबत्ता स्तर जगह-जगह बहुत अलग था: रात का औसत 104 से 469 तक रहा।</p>
+  <details><summary>अपने पास का मॉनिटर देखें (55 मॉनिटर, 28 और 29 नवंबर की दरमियानी रात)</summary>
+  <div class="table-wrap"><table><caption>PM2.5, µg/m³ में। रात = शाम 7 बजे से सुबह 8 बजे। सुबह 7 से 9 बजे = सुबह 7 और 8 बजे के घंटों का औसत; 5 मॉनिटरों पर इन दो में से सिर्फ़ एक घंटे की रीडिंग थी। दोपहर = 29 नवंबर को सुबह 10 बजे से शाम 5 बजे तक का सबसे कम घंटा। डैश का मतलब है कि रीडिंग नहीं थी। रीडिंग वैसी ही हैं जैसी IQAir ने दिखाईं; कोई एक सेंसर ग़लत भी हो सकता है</caption>
+    <thead><tr><th>मॉनिटर (IQAir का नाम)</th><th>रात का औसत</th><th>सुबह 7 से 9 बजे</th><th>दोपहर का सबसे कम घंटा</th></tr></thead>
+    <tbody>
+      <tr><td dir="ltr">A Block Model Town</td><td>296</td><td>313</td><td>118</td></tr>
+      <tr><td dir="ltr">Allama Iqbal Town B</td><td>456</td><td>421</td><td>151</td></tr>
+      <tr><td dir="ltr">ARC Lahore</td><td>367</td><td>346</td><td>120</td></tr>
+      <tr><td dir="ltr">Arkstation1</td><td>379</td><td>369</td><td>162</td></tr>
+      <tr><td dir="ltr">ARM</td><td>362</td><td>358</td><td>162</td></tr>
+      <tr><td dir="ltr">Askari 10</td><td>154</td><td>148</td><td>58</td></tr>
+      <tr><td dir="ltr">B Block Phase 5 DHA</td><td>222</td><td>233</td><td>84</td></tr>
+      <tr><td dir="ltr">Barki Lahore</td><td>331</td><td>349</td><td>99</td></tr>
+      <tr><td dir="ltr">Barki Road</td><td>275</td><td>328</td><td>137</td></tr>
+      <tr><td dir="ltr">Bedian Thethar Rd</td><td>313</td><td>293</td><td>140</td></tr>
+      <tr><td dir="ltr">Burki Rd Paragon B</td><td>335</td><td>368</td><td>174</td></tr>
+      <tr><td dir="ltr">CERP Office</td><td>469</td><td>461</td><td>187</td></tr>
+      <tr><td dir="ltr">Civil Secretariat</td><td>215</td><td>166</td><td>68</td></tr>
+      <tr><td dir="ltr">DHA Phase 6</td><td>304</td><td>299</td><td>133</td></tr>
+      <tr><td dir="ltr">Diamond Paint Industries Pvt Ltd</td><td>327</td><td>308</td><td>131</td></tr>
+      <tr><td dir="ltr">Egerton Road</td><td>381</td><td>368</td><td>86</td></tr>
+      <tr><td dir="ltr">Ferozepur Rd A</td><td>262</td><td>255</td><td>125</td></tr>
+      <tr><td dir="ltr">Foot Mouth Disease Research Centre</td><td>442</td><td>469</td><td>132</td></tr>
+      <tr><td dir="ltr">Generation Pvt Ltd</td><td>139</td><td>135</td><td>54</td></tr>
+      <tr><td dir="ltr">Ghazi Road Interchange</td><td>283</td><td>298</td><td>125</td></tr>
+      <tr><td dir="ltr">GT Road</td><td>378</td><td>633</td><td>132</td></tr>
+      <tr><td dir="ltr">Gurumangat Rd B</td><td>318</td><td>334</td><td>120</td></tr>
+      <tr><td dir="ltr">HBFC Society DHA Phase 5 Hussainy House</td><td>181</td><td>172</td><td>69</td></tr>
+      <tr><td dir="ltr">HC Askari 10</td><td>313</td><td>300</td><td>114</td></tr>
+      <tr><td dir="ltr">Hiking Mountaineering Club GCU Lahore</td><td>308</td><td>325</td><td>136</td></tr>
+      <tr><td dir="ltr">Honda Gateway</td><td>297</td><td>295</td><td>167</td></tr>
+      <tr><td dir="ltr">Icchra Maqbool Rd</td><td>326</td><td>303</td><td>127</td></tr>
+      <tr><td dir="ltr">IEEE Punjab University Lhr</td><td>381</td><td>391</td><td>123</td></tr>
+      <tr><td dir="ltr">Johar Town A</td><td>303</td><td>306</td><td>127</td></tr>
+      <tr><td dir="ltr">Johar Town B</td><td>297</td><td>294</td><td>140</td></tr>
+      <tr><td dir="ltr">Kickstart Mm Alam</td><td>315</td><td>317</td><td>140</td></tr>
+      <tr><td dir="ltr">LAS Lahore</td><td>300</td><td>327</td><td>131</td></tr>
+      <tr><td dir="ltr">Learning Alliance Intl DHA</td><td>213</td><td>246</td><td>85</td></tr>
+      <tr><td dir="ltr">Model Town A</td><td>280</td><td>296</td><td>110</td></tr>
+      <tr><td dir="ltr">Model Town CD Ground</td><td>209</td><td>210</td><td>75</td></tr>
+      <tr><td dir="ltr">Model Town Link Rd B</td><td>372</td><td>363</td><td>174</td></tr>
+      <tr><td dir="ltr">Near ADA Plot Raiwind Road</td><td>247</td><td>270</td><td>112</td></tr>
+      <tr><td dir="ltr">Pakistan Engineering Services Pvt Ltd</td><td>310</td><td>288</td><td>144</td></tr>
+      <tr><td dir="ltr">Punjab University</td><td>269</td><td>284</td><td>114</td></tr>
+      <tr><td dir="ltr">Revenue Employees Coop Housing Society</td><td>199</td><td>206</td><td>83</td></tr>
+      <tr><td dir="ltr">Safari Park</td><td>439</td><td>447</td><td>210</td></tr>
+      <tr><td dir="ltr">Scarsdale International School</td><td>261</td><td>263</td><td>133</td></tr>
+      <tr><td dir="ltr">Shahdara</td><td>405</td><td>376</td><td>120</td></tr>
+      <tr><td dir="ltr">Syed Maratib Ali Road</td><td>362</td><td>408</td><td>123</td></tr>
+      <tr><td dir="ltr">The University Of Lahore</td><td>339</td><td>359</td><td>179</td></tr>
+      <tr><td dir="ltr">Trinity School Lahore</td><td>218</td><td>224</td><td>105</td></tr>
+      <tr><td dir="ltr">Tufail Road Near Rahat Bakery</td><td>270</td><td>262</td><td>109</td></tr>
+      <tr><td dir="ltr">University Of Central Punjab</td><td>289</td><td>289</td><td>140</td></tr>
+      <tr><td dir="ltr">University Of Management And Technology</td><td>226</td><td>237</td><td>97</td></tr>
+      <tr><td dir="ltr">Upper Mall Road</td><td>324</td><td>359</td><td>137</td></tr>
+      <tr><td dir="ltr">Valancia Town Lahore</td><td>277</td><td>293</td><td>135</td></tr>
+      <tr><td dir="ltr">VTS</td><td>310</td><td>323</td><td>130</td></tr>
+      <tr><td dir="ltr">W R</td><td>234</td><td>212</td><td>111</td></tr>
+      <tr><td dir="ltr">Wagha Border</td><td>104</td><td>73</td><td>45</td></tr>
+      <tr><td dir="ltr">WWF Pakistan</td><td>298</td><td>310</td><td>139</td></tr>
+    </tbody></table></div></details>
+
+  <h2 id="unknown">यह पेज क्या नहीं बताता</h2>
+  <ul>
+    <li><b>कौन-से स्रोत।</b> मॉनिटर कण गिनते हैं। वे यह नहीं बता सकते कि कितना हिस्सा ट्रैफ़िक का है, कितना उद्योग, भट्ठों, कूड़ा जलाने या घरेलू ईंधन का, और कितना उस पुराने धुएँ का जो अभी हवा में मौजूद है।</li>
+    <li><b>सर्दियों की हर रात।</b> ये नवंबर के आख़िर की दो रातें हैं जिनमें हवा लगभग थमी हुई थी; एक शनिवार की सुबह ख़त्म हुई और दूसरी रविवार की सुबह। एक आम दिन कैसा होता है, यह देखने के लिए हम और दिन सहेज रहे हैं; IQAir हर घंटे की रीडिंग सिर्फ़ पिछले 48 घंटों की दिखाता है।</li>
+    <li><b>सुरक्षित क्या है।</b> हम यह बताते हैं कि कौन-से घंटे सबसे कम और कौन-से सबसे ऊँचे थे। सबसे कम घंटा भी विश्व स्वास्थ्य संगठन की सुझाई गई सीमा से कहीं ऊपर था, और हम सेहत की सलाह नहीं देते।</li>
+  </ul>
+
+  <h2 id="evidence">सबूत</h2>
+  <p>इस पेज का बाक़ी हिस्सा इस व्याख्या के पीछे का रिकॉर्ड है: आग की गिनती, हर घंटे और रोज़ के आंकड़े, स्टेशन, मौसम की रिपोर्टें, दूसरे शहर, अगले दस दिन का पूर्वानुमान और डेटा की सीमाएँ। यह इन दिनों को एक आधार रिकॉर्ड के तौर पर भी दर्ज करता है, ताकि साल भर चलने वाले प्रदूषण के स्रोतों पर पंजाब के क़दमों को बाद में इसके सामने परखा जा सके।</p>
+  <div class="callout sketch"><p><b>इस पेज को ख़ुद जाँच लीजिए।</b> यहाँ का हर आंकड़ा <a href="data.json"><code>data.json</code></a> में अपने स्रोत और तरीक़े के साथ है, और कच्ची फ़ाइलें और स्क्रिप्ट भी साथ रखी गई हैं। हवा की रीडिंग वही हैं जो IQAir ने 29 नवंबर को दिखाईं; ये 31 अलग-अलग संस्थाओं और लोगों के चलाए सेंसरों से आती हैं और इनकी गुणवत्ता की अलग से जाँच नहीं हुई। आग की गिनती में सैटेलाइट से पकड़ी गई हर तरह की गर्मी शामिल है; इनमें से ज़्यादातर निशान खेतों पर हैं, और कोहरा और बादल आग को छिपा सकते हैं। हवा, कोहरा और दृश्यता एक ही जगह, लाहौर हवाई अड्डे, की हैं। यह निगरानी का पेज है: यह बताता है कि उपकरण क्या दिखाते हैं, और साफ़ कहता है कि वे क्या नहीं दिखा सकते।</p></div>
+
+  <h2 id="check">किस चीज़ को परखा जा रहा है</h2>
+  <p>स्मॉग के ख़िलाफ़ पंजाब के क़दम दो तरह के हैं। एक का निशाना पराली की आग है, जो धान की कटाई के बाद कुछ हफ़्ते जलती है। दूसरे का निशाना वे स्रोत हैं जो शहरों के भीतर और आसपास साल भर चलते हैं। 23 नवंबर से पहले के हफ़्ते में पंजाब सेफ़ सिटीज़ अथॉरिटी ने प्रांत भर में पर्यावरण नियमों के उल्लंघन के 2,223 मामले रिपोर्ट किए, जिनमें धुआँ छोड़ती 831 गाड़ियाँ, निर्माण सामग्री बिना ढके ले जाती 1,026 गाड़ियाँ, निर्माण स्थलों पर 168 उल्लंघन, बारबेक्यू की दुकानों और चिमनियों से धुएँ के 137 मामले, कूड़ा जलाने के 36 और ईंट-भट्ठों से धुएँ के 23 मामले शामिल थे (डॉन, 23 नवंबर)।</p>
+  <p>नवंबर के बीच से लाहौर के आसपास आग की गिनती तेज़ी से गिरी है। 27 और 28 नवंबर को आसपास महीने के किसी भी पिछले दिन से कम आग थी, इसलिए ये दिन लगभग वही हवा दिखाते हैं जिसे दूसरी तरह के क़दमों को सुधारना है। यह रिपोर्ट इन्हें एक आधार रिकॉर्ड के तौर पर दर्ज करती है, ताकि इस सर्दी और अगली सर्दी के थमी हवा वाले दिनों की इनसे तुलना की जा सके।</p>
+
+  <h2 id="fires">आग कम, और 2 नवंबर के बाद का सबसे ख़राब दिन</h2>
+  <figure class="rfig"><img src="fires-air.hi.svg" alt="1 से 28 नवंबर 2026 के दो चार्ट। पहला दिखाता है कि लाहौर से 250 किमी के भीतर आग के रोज़ के निशान 8 नवंबर के 2,745 से गिरकर 27 नवंबर को 146 रह गए। दूसरा लाहौर के लिए IQAir का रोज़ का PM2.5 आंकड़ा दिखाता है, जो 13 नवंबर को 89 और 28 नवंबर को 255 है" style="width:100%;height:auto"></figure>
+  <p>लाहौर से 250 किमी के भीतर आग के निशानों की गिनती 8 नवंबर को 2,745 की चोटी पर थी और 1 से 20 नवंबर तक इसका औसत 1,155 रोज़ रहा। 21 से 26 नवंबर तक औसत 365 था। 27 और 28 नवंबर को गिनती 146 और 185 रही, यानी 1 से 20 नवंबर के औसत से 86% कम; इनके बाद महीने के सबसे कम दिन की गिनती 282 थी। इन दो दिनों के लगभग 84% निशान खेतों पर थे। शहर से 100 किमी के भीतर 27 तारीख़ को 41 और 28 को 42 निशान थे, जबकि 1 से 20 नवंबर का औसत 348 था। 29 नवंबर की गिनती, जब हमने उसे लिया, 203 थी और दोपहर 1:47 के बाद कुछ दर्ज नहीं था, इसलिए वह दिन अधूरा है और हमने उसे क्रम में नहीं रखा।</p>
+  <p>गिरावट सरहद के दोनों तरफ़ आई। पूरे भारतीय पंजाब में 27 और 28 नवंबर दोनों दिन गिनती 33 रही, जबकि 1 से 20 नवंबर का औसत 544 रोज़ था। पूरे पाकिस्तानी पंजाब में यह 110 और 152 रही, जबकि औसत 682 था।</p>
+  <p>लाहौर की हवा ने इसका साथ नहीं दिया। IQAir का रोज़ का आंकड़ा 24 नवंबर को 146 µg/m³ था, 25 को 185, 26 को 203, 27 को 175 और 28 को 255। 31 अक्टूबर से 28 नवंबर तक के 29 दिनों में सिर्फ़ 2 नवंबर का आंकड़ा इससे ऊँचा था, 283, और बीच के 25 दिनों में से हर एक का आंकड़ा कम था। जिस एक दिन की हम जाँच कर सके, उस दिन IQAir का रोज़ का आंकड़ा पाकिस्तानी समय के सुबह 5 बजे से अगली सुबह 5 बजे तक के घंटों से मिलता था, इसलिए 28 नवंबर के आंकड़े में 28 और 29 नवंबर की दरमियानी रात का ज़्यादातर हिस्सा शामिल है। PM2.5 के लिए विश्व स्वास्थ्य संगठन की 24 घंटे की सुझाई गई सीमा 15 µg/m³ है।</p>
+
+  <h2 id="nights">दो रातें, आंकड़ों में</h2>
+  <figure class="rfig"><img src="lahore.hi.svg" alt="27 नवंबर शाम 5 बजे से 29 नवंबर 2026 शाम 5 बजे तक लाहौर के लिए IQAir के हर घंटे के PM2.5 आंकड़े का बार चार्ट। आंकड़ा 106 से बढ़कर 28 नवंबर सुबह 7 बजे तक 280 हो जाता है, उस दोपहर सिर्फ़ 168 तक गिरता है, 29 नवंबर रात 2 बजे 322 तक चढ़ता है और उस दोपहर 132 तक गिर जाता है" style="width:100%;height:auto"></figure>
+  <div class="table-wrap"><table><caption>लाहौर के लिए IQAir का शहर का आंकड़ा, PM2.5, µg/m³ में, और लाहौर हवाई अड्डे की मौसम रिपोर्टें। यहाँ रात का मतलब शाम 7 बजे से सुबह 8 बजे है</caption>
+    <thead><tr><th></th><th>27 और 28 नवंबर की दरमियानी रात</th><th>28 और 29 नवंबर की दरमियानी रात</th></tr></thead>
+    <tbody>
+    <tr><td>रात से पहले, शाम 5 बजे शहर का आंकड़ा</td><td>106</td><td>219</td></tr>
+    <tr><td>रात भर का औसत</td><td>226</td><td>299</td></tr>
+    <tr><td>सबसे ऊँचा घंटा</td><td>280 (सुबह 7 बजे)</td><td>322 (रात 2 बजे)</td></tr>
+    <tr><td>300 या उससे ऊपर के घंटे</td><td>0</td><td>8</td></tr>
+    <tr><td>हवाई अड्डे पर हवा की औसत रफ़्तार, किमी प्रति घंटा</td><td>1.9</td><td>1.1</td></tr>
+    <tr><td>हवाई अड्डे की वे रिपोर्टें जिनमें हवा बिल्कुल थमी थी</td><td>61%</td><td>75%</td></tr>
+    <tr><td>हवाई अड्डे पर सबसे कम दृश्यता, मीटर</td><td>600</td><td>600</td></tr>
+    </tbody></table></div>
+  <p>27 नवंबर को शाम 5 बजे शहर का आंकड़ा 106 µg/m³ था। यह रात भर बिना रुके बढ़ता रहा और 28 तारीख़ को सुबह 7 बजे के घंटे में 280 तक पहुँच गया, यानी 14 घंटों में 174 की बढ़त।</p>
+  <p>अगले दिन ने इसे साफ़ नहीं किया। शनिवार 28 नवंबर का सबसे कम घंटा दोपहर 2 बजे का था, 168, और शाम 5 बजे तक आंकड़ा वापस 219 पर था, जो एक दिन पहले इसी घंटे के स्तर का लगभग दोगुना है। दूसरी रात यहीं से शुरू हुई। रात 9 बजे से सुबह 8 बजे तक, लगातार 12 घंटे, हर घंटा पिछली रात के सबसे ख़राब घंटे से ऊपर रहा। 29 तारीख़ को रात 2 बजे आंकड़ा 322 तक पहुँचा, जो 33 घंटे पहले के स्तर का 3.1 गुना है, और रात का औसत 226 के मुक़ाबले 299 रहा, यानी 32% ज़्यादा।</p>
+  <p>रविवार 29 नवंबर को हवा शनिवार से ज़्यादा साफ़ हुई: सबसे कम घंटा दोपहर 3 बजे का था, 132, और शाम 5 बजे आंकड़ा 146 था।</p>
+
+  <h2 id="stations">पूरे शहर में</h2>
+  <p>29 नवंबर को IQAir के लाहौर वाले पेज पर 57 स्टेशन दर्ज थे, और इनमें से 56 की रीडिंग दोनों रातों की तुलना के लिए काफ़ी थीं। 54 पर दूसरी रात आंकड़ा ऊँचा रहा, और बढ़त आम तौर पर 31% थी। जिन दो पर ऐसा नहीं हुआ उनमें एक शहर के पूर्वी किनारे पर वाघा बॉर्डर पर था और दूसरा अस्करी 10 में। पंजाब की पर्यावरण संरक्षण एजेंसी के 9 स्टेशनों में से 8 पर आंकड़ा ऊँचा रहा। कुल 57 स्टेशनों में से 25 पर पहली रात कम से कम एक घंटा 300 µg/m³ या उससे ऊपर रहा, और दूसरी रात 41 पर।</p>
+  <p>IQAir दो ऐसी गैसों के शहर के आंकड़े भी दिखाता है जो ज़्यादातर ईंधन जलने से बनती हैं। नाइट्रोजन डाइऑक्साइड दोनों शाम लगभग बराबर रही: 27 तारीख़ को शाम 7 से रात 11 बजे तक इसका औसत 86 µg/m³ था और 28 को 79, जबकि 28 की दोपहर यह 24 था। कार्बन मोनोऑक्साइड दूसरी शाम पहली के मुक़ाबले 2.3 गुना रही और इसका सबसे ऊँचा घंटा रात 11 बजे का था। दोनों गैसें एक ही बात नहीं बतातीं, IQAir का पेज यह नहीं बताता कि हर आंकड़ा कितने उपकरणों पर टिका है, और कार्बन मोनोऑक्साइड का आंकड़ा घंटे-घंटे उछलता है, इसलिए हम इनसे कोई नतीजा नहीं निकालते।</p>
+
+  <h2 id="weather">मौसम</h2>
+  <p>15 नवंबर से अब तक की 14 रातों में से किसी में भी लाहौर हवाई अड्डे पर बारिश रिपोर्ट नहीं हुई। उसकी रिपोर्टों में इन दो रातों की एक ही बात ऐसी है जो पिछली 12 रातों में से किसी में नहीं: कोहरा, जो 28 और 29 नवंबर दोनों को सुबह 7 और 7:30 बजे रिपोर्ट हुआ और दृश्यता 600 मीटर तक गिर गई। पिछली रातों से फ़र्क़ थोड़ा है, क्योंकि उनमें सबसे कम दृश्यता 800 मीटर थी जिसे हल्का कोहरा लिखा गया, और पहली रात कोहरा आंकड़े के चढ़ने के आख़िर में आया, उससे पहले नहीं। 29 तारीख़ को तड़के मोटरवे पुलिस ने घने कोहरे की वजह से एम4 का फ़ैसलाबाद और पिंडी भट्टियाँ के बीच का हिस्सा बंद कर दिया (अरब न्यूज़, 29 नवंबर)।</p>
+  <p>रात में हवा का थमना कोई नई बात नहीं थी। इन 14 रातों में से हर रात हवाई अड्डे पर हवा की औसत रफ़्तार 5 किमी प्रति घंटा से कम रही, 0.3 और 4.2 के बीच। इस रिपोर्ट की दो रातें, 1.9 और 1.1 किमी प्रति घंटा के साथ, इन दो हफ़्तों की आम रातों जैसी थीं। रात की किसी एक रिपोर्ट में सबसे तेज़ हवा 11 किमी प्रति घंटा थी।</p>
+  <p>दोपहरों में फ़र्क़ ज़्यादा था। दोपहर 12 बजे से शाम 5 बजे तक हवा की औसत रफ़्तार 28 नवंबर को 4.1 किमी प्रति घंटा और 27 को 4.4 थी; 13 दिनों की तीन सबसे हल्की हवा वाली दोपहरों में से दो यही थीं। एक मौसम मॉडल का अंदाज़ा कि दोपहर की हवा कितनी अच्छी तरह घुलती और चलती है, यानी घुलने वाली परत की गहराई गुणा हवा की रफ़्तार, 27 और 28 नवंबर को 745 और 865 m²/s था, जबकि 22 से 24 नवंबर तक यह 2,763 से 3,660 रहा। यह मॉडल का आंकड़ा है, माप नहीं।</p>
+  <div class="table-wrap"><table><caption>लाहौर, दिन-दर-दिन: 250 किमी के भीतर आग के निशान, दोपहर 12 बजे से शाम 5 बजे तक हवाई अड्डे पर हवा की औसत रफ़्तार, और IQAir का रोज़ का PM2.5 आंकड़ा</caption>
+    <thead><tr><th>तारीख़</th><th>250 किमी के भीतर आग के निशान</th><th>दोपहर की हवा, किमी प्रति घंटा</th><th>PM2.5, µg/m³</th></tr></thead>
+    <tbody>
+    <tr><td>16 नवंबर</td><td>1,324</td><td>9.4</td><td>139</td></tr>
+    <tr><td>17 नवंबर</td><td>686</td><td>10.8</td><td>127</td></tr>
+    <tr><td>18 नवंबर</td><td>924</td><td>7.4</td><td>162</td></tr>
+    <tr><td>19 नवंबर</td><td>709</td><td>5.4</td><td>172</td></tr>
+    <tr><td>20 नवंबर</td><td>654</td><td>5.7</td><td>199</td></tr>
+    <tr><td>21 नवंबर</td><td>334</td><td>2.7</td><td>226</td></tr>
+    <tr><td>22 नवंबर</td><td>455</td><td>7.6</td><td>199</td></tr>
+    <tr><td>23 नवंबर</td><td>439</td><td>8.2</td><td>166</td></tr>
+    <tr><td>24 नवंबर</td><td>342</td><td>6.1</td><td>146</td></tr>
+    <tr><td>25 नवंबर</td><td>338</td><td>5.9</td><td>185</td></tr>
+    <tr><td>26 नवंबर</td><td>282</td><td>6.4</td><td>203</td></tr>
+    <tr><td>27 नवंबर</td><td>146</td><td>4.4</td><td>175</td></tr>
+    <tr><td>28 नवंबर</td><td>185</td><td>4.1</td><td>255</td></tr>
+    </tbody></table></div>
+  <p>इन 13 दिनों में हवा का रोज़ का आंकड़ा उन दिनों ऊँचा रहा जब दोपहर की हवा कम थी (सहसंबंध -0.75)। जिन तीन दिनों (21, 27 और 28 नवंबर) में दोपहर की हवा की औसत रफ़्तार 5 किमी प्रति घंटा से कम थी उनका औसत 219 µg/m³ रहा; जिन पाँच दिनों में यह 7 किमी प्रति घंटा या उससे ज़्यादा थी उनका औसत 159 था। आग की गिनती गिरने के साथ भी हवा का आंकड़ा बढ़ा (सहसंबंध -0.57), यानी ज़्यादा आग से जो होना चाहिए, उसका ठीक उलटा। 16 नवंबर को, जब 250 किमी के भीतर आग के 1,324 निशान थे और दोपहर की हवा 9.4 किमी प्रति घंटा थी, आंकड़ा 139 था। 21 नवंबर को, 334 निशानों और 2.7 किमी प्रति घंटा हवा के साथ, यह 226 था।</p>
+  <p>तेरह दिन छोटी अवधि है, और सहसंबंध कारण का सबूत नहीं होता। जिन दोपहरों में हवा तेज़ थी उन्हीं दिनों आग भी ज़्यादा थी (सहसंबंध 0.61), इसलिए इस डेटा में दोनों को अलग नहीं किया जा सकता, और इतने कम दिनों के साथ दोनों सहसंबंध एक-दूसरे से साफ़ तौर पर अलग भी नहीं हैं। धुएँ को पहुँचने में एक दिन या ज़्यादा भी लग सकता है, और जिस आग से वह उठा उसके बुझने के बाद भी वह थमी हवा में ठहरा रह सकता है। इसलिए ये आंकड़े यह नहीं दिखाते कि आग का असर ख़त्म हो गया था। ये इतना दिखाते हैं कि जिन दो दिनों में आसपास सबसे कम आग थी, उनमें लाहौर का एक दिन महीने के आम दिनों जैसा था और अगला महीने का दूसरा सबसे ख़राब दिन।</p>
+
+  <h2 id="cities">दूसरे शहर</h2>
+  <div class="table-wrap"><table><caption>IQAir के शहरों के आंकड़े, PM2.5, µg/m³ में, पाकिस्तानी समय के अनुसार शाम 7 बजे से सुबह 8 बजे तक का औसत</caption>
+    <thead><tr><th>शहर</th><th>दर्ज स्टेशन</th><th>27 और 28 नवंबर की दरमियानी रात</th><th>28 और 29 नवंबर की दरमियानी रात</th><th>बदलाव</th></tr></thead>
+    <tbody>
+    <tr><td>लाहौर</td><td>57</td><td>226</td><td>299</td><td dir="ltr">+32%</td></tr>
+    <tr><td>फ़ैसलाबाद</td><td>10</td><td>176</td><td>252</td><td dir="ltr">+43%</td></tr>
+    <tr><td>मुल्तान</td><td>10</td><td>185</td><td>191</td><td dir="ltr">+3%</td></tr>
+    <tr><td>रावलपिंडी</td><td>17</td><td>135</td><td>148</td><td dir="ltr">+9%</td></tr>
+    <tr><td>इस्लामाबाद</td><td>24</td><td>137</td><td>132</td><td dir="ltr">−3%</td></tr>
+    <tr><td>गुजरांवाला</td><td>9</td><td>299</td><td>255</td><td dir="ltr">−15%</td></tr>
+    <tr><td>सियालकोट</td><td>6</td><td>254</td><td>179</td><td dir="ltr">−29%</td></tr>
+    <tr><td>अमृतसर</td><td>1</td><td>206</td><td>199</td><td dir="ltr">−3%</td></tr>
+    <tr><td>दिल्ली</td><td>31</td><td>208</td><td>190</td><td dir="ltr">−8%</td></tr>
+    </tbody></table></div>
+  <p>बढ़त हर जगह नहीं हुई। फ़ैसलाबाद में बढ़त लाहौर से ज़्यादा थी, मुल्तान, रावलपिंडी और इस्लामाबाद में ख़ास फ़र्क़ नहीं पड़ा, और गुजरांवाला और सियालकोट में आंकड़ा गिरा। सियालकोट के हवाई अड्डे ने दोनों रातों की हर रिपोर्ट में हवा थमी बताई और हर रात के पिछले हिस्से में कोहरा, जिसमें दृश्यता 150 मीटर तक गिर गई, और फिर भी वहाँ हवा का आंकड़ा 254 से गिरकर 179 पर आ गया। यानी थमी हवा और कोहरे वाली रात हर जगह ज़्यादा ख़राब रात नहीं थी; क्या छोड़ा जा रहा है और हवा कहाँ से आई है, यह शहर-शहर अलग है, और इस डेटा से इन्हें अलग नहीं किया जा सकता। अमृतसर का आंकड़ा एक ही सरकारी फ़ीड है; उसे और दिल्ली को सिर्फ़ संदर्भ के लिए दिखाया गया है।</p>
+
+  <h2 id="next">अगले दस दिन के बारे में मॉडल क्या दिखाते हैं</h2>
+  <p>शहर के पेज पर <a href="/air/lahore/#breathe-hi">“चैन की साँस कब मिलेगी” वाला पूर्वानुमान</a> वह अगला दिन ढूँढता है जब लाहौर की हवा साफ़ तौर पर हल्की होनी चाहिए। 29 नवंबर की दोपहर उसने दस दिन में ऐसा कोई दिन नहीं दिखाया। तालिका में मॉडलों के वे आंकड़े हैं जो उस दिन शाम 4:51 पर लिए गए, और हमने उन्हें इस पूर्वानुमान के नियमों के सामने रखा है।</p>
+  <div class="table-wrap"><table><caption>लाहौर के लिए मॉडलों के पूर्वानुमान, 29 नवंबर को शाम 4:51 पर लिए गए। PM2.5 कोपरनिकस CAMS का पूर्वानुमान है, उसके अपने पिछले सात दिन के औसत के मुक़ाबले; डैश का मतलब है कि मॉडल उस दिन तक नहीं पहुँचता</caption>
+    <thead><tr><th>दिन</th><th>PM2.5, पिछले हफ़्ते के मुक़ाबले (CAMS)</th><th>बारिश, मिमी: ECMWF</th><th>GFS</th><th>ICON</th><th>सबसे तेज़ हवा, किमी प्रति घंटा (मॉडलों की माध्यिका)</th><th>दोपहर में हवा का घुलना, m²/s (GFS)</th></tr></thead>
+    <tbody>
+    <tr><td>29 नवंबर</td><td dir="ltr">+41%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>5.7</td><td>1,556</td></tr>
+    <tr><td>30 नवंबर</td><td dir="ltr">+30%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>5.5</td><td>1,537</td></tr>
+    <tr><td>1 दिसंबर</td><td dir="ltr">+9%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>6.6</td><td>2,067</td></tr>
+    <tr><td>2 दिसंबर</td><td dir="ltr">+32%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>4.3</td><td>1,328</td></tr>
+    <tr><td>3 दिसंबर</td><td dir="ltr">+58%</td><td>0.0</td><td>0.0</td><td>0.0</td><td>4.1</td><td>1,179</td></tr>
+    <tr><td>4 दिसंबर</td><td dir="ltr">–</td><td>1.5</td><td>0.0</td><td>0.0</td><td>7.4</td><td>1,757</td></tr>
+    <tr><td>5 दिसंबर</td><td dir="ltr">–</td><td>1.2</td><td>0.0</td><td>4.5</td><td>8.5</td><td>1,571</td></tr>
+    <tr><td>6 दिसंबर</td><td dir="ltr">–</td><td>0.8</td><td>0.0</td><td>–</td><td>8.8</td><td>4,084</td></tr>
+    <tr><td>7 दिसंबर</td><td dir="ltr">–</td><td>0.0</td><td>0.0</td><td>–</td><td>9.3</td><td>4,912</td></tr>
+    <tr><td>8 दिसंबर</td><td dir="ltr">–</td><td>1.2</td><td>0.0</td><td>–</td><td>8.6</td><td>5,272</td></tr>
+    </tbody></table></div>
+  <p>यह पूर्वानुमान किसी दिन को तब राहत कहता है जब वायु गुणवत्ता का मॉडल उसे मॉडल के अपने पिछले हफ़्ते से कम से कम 30% नीचे रखे। जिन पाँच दिनों तक, यानी 3 दिसंबर तक, वह पहुँचता है, उनमें मॉडल ने उलटे हर दिन को अपने पिछले हफ़्ते से ऊपर रखा, 9% से 58% तक। उसके आगे पूर्वानुमान सिर्फ़ मौसम पर चलता है और उसे तीन में से एक चीज़ चाहिए: मौसम मॉडलों के बहुमत में 2 मिमी या ज़्यादा बारिश, दिन की सबसे तेज़ हवा 20 किमी प्रति घंटा या उससे ज़्यादा, या दोपहर में हवा के घुलने का आंकड़ा कम से कम 6,000 m²/s और पिछले हफ़्ते का डेढ़ गुना। एक मॉडल ने 5 दिसंबर को 4.5 मिमी बारिश दिखाई; बाक़ी दो में से एक ने 1.2 मिमी और दूसरे ने बिल्कुल नहीं। दस दिनों में से किसी दिन भी किसी मॉडल ने 15.3 किमी प्रति घंटा से तेज़ हवा नहीं दिखाई। दोपहर में हवा के घुलने का आंकड़ा 8 दिसंबर तक बढ़कर 5,272 m²/s हुआ, जो तय सीमा से कम है।</p>
+  <p>यह पूर्वानुमान है, और वायु गुणवत्ता के मॉडल की अपनी सीमाएँ हैं। 23 और 24 नवंबर के लिए वह 57 और 76 µg/m³ देता है, जबकि IQAir के रोज़ के आंकड़े 166 और 146 थे; यह गिरावट पिछले हफ़्ते के उस औसत को नीचे ले आती है जिसके मुक़ाबले आने वाले दिनों को परखा जाता है। हमने यह पूर्वानुमान सहेज लिया है और इसकी तुलना उन आंकड़ों से करेंगे जो IQAir इन्हीं दिनों के लिए दिखाएगा।</p>
+
+  <h2 id="baseline">आधार रिकॉर्ड</h2>
+  <ul>
+    <li><b>थमी हवा वाली दोपहरें।</b> 16 से 28 नवंबर के जिन तीन दिनों में हवाई अड्डे पर दोपहर की हवा की औसत रफ़्तार 5 किमी प्रति घंटा से कम रही, उनमें लाहौर के लिए IQAir के रोज़ के आंकड़े का औसत 219 µg/m³ था।</li>
+    <li><b>रात भर का जमा होना।</b> जब आसपास आग कम थी और हवा लगभग थमी हुई, शहर का आंकड़ा पहली रात 14 घंटों में 174 µg/m³ बढ़ा, और दूसरी रात दोपहर के सबसे कम घंटे से 12 घंटों में 154।</li>
+    <li><b>सुधार किसे माना जाएगा।</b> ऐसे ही मौसम वाले दिनों में इनसे कम आंकड़े: दोपहर की हवा 5 किमी प्रति घंटा से कम, बारिश नहीं, और 250 किमी के भीतर आग कम। ऐसा एक दिन कुछ ख़ास साबित नहीं करता, क्योंकि जो मौसम हवाई अड्डे पर एक जैसा दिखे वह ऊपर की हवा में अलग हो सकता है; इस सर्दी और अगली सर्दी में ऐसे दिनों का सिलसिला ही सबूत माना जा सकेगा। थमी हवा वाले आगे के दिन हम इस रिकॉर्ड में जोड़ते जाएँगे।</li>
+  </ul>
+
+  <h2 id="limits">डेटा क्या बता सकता है और क्या नहीं</h2>
+  <ul>
+    <li><b>क्या नापा गया।</b> लाहौर के आसपास आग की रोज़ की गिनती में महीने के दो सबसे कम आंकड़े। 29 दिनों में दूसरा सबसे ऊँचा रोज़ का PM2.5 आंकड़ा। 33 घंटों में 106 से 322 µg/m³ तक बढ़त, जो 56 में से 54 स्टेशनों पर देखी गई। बारिश नहीं, और रातें इन दो हफ़्तों की बाक़ी रातों जितनी ही थमी हवा वाली।</li>
+    <li><b>इससे किसकी संभावना कम होती है।</b> इसकी कि 27 और 28 नवंबर का प्रदूषण लाहौर के पास आग में किसी ताज़ा उछाल से हुआ।</li>
+    <li><b>यह क्या नहीं दिखा सकता।</b> प्रदूषण का कितना हिस्सा किस स्रोत से आया: ट्रैफ़िक, उद्योग, भट्ठे, कूड़ा जलाना, घरेलू ईंधन, हवा में ठहरा हुआ पुराना धुआँ, या कहीं और से आया प्रदूषण। न यह कि बढ़त में कितना हिस्सा ख़ुद नमी का था: कुछ सस्ते सेंसर बहुत नम हवा में ज़्यादा आंकड़ा दिखाते हैं, और हमने यह नहीं जाँचा कि कौन-से स्टेशन ऐसा करते हैं। हवाई अड्डे पर हवा पहली रात भी लगभग उतनी ही नम थी जितनी दूसरी रात (तापमान औसतन ओसांक से 3.5°C और 3.4°C ऊपर)।</li>
+    <li><b>कोहरा और आग की गिनती।</b> सैटेलाइट कोहरे या बादल के पार आग नहीं देख सकते। लाहौर हवाई अड्डे पर कोहरा सुबह 7 बजे रिपोर्ट हुआ, जबकि हमारी फ़ाइलों में पहचानें आधी रात के बाद और दोपहर 12 से शाम 4 बजे के बीच की हैं, पर घनी धुंध भी छोटी आग को छिपा सकती है, इसलिए किसी भी दिन असली संख्या गिनती से ज़्यादा हो सकती है।</li>
+    <li><b>दो रातें।</b> यह एक ही घटना है। यह इस बात की माप नहीं कि कोई सरकारी क़दम काम कर रहा है या नहीं; यह वह स्तर दर्ज करता है जिसके सामने इसे बाद में परखा जा सकता है।</li>
+  </ul>
+
+  <h2 id="method">तरीक़ा और स्रोत</h2>
+  <ul>
+    <li><b>हवा की गुणवत्ता:</b> IQAir का लाहौर शहर का पेज, उस पर दर्ज 57 स्टेशनों के पेज और आठ दूसरे शहरों के पेज, History, हर घंटे और रोज़ के, जो 29 नवंबर को पाकिस्तानी समय के अनुसार शाम 6:37 पर पढ़े गए; 27 नवंबर के शाम 5 और 6 बजे के घंटे लगभग शाम 4:55 पर की गई एक पढ़त से हैं, और जो 18 घंटे दोनों पढ़तों में साझा हैं वे हूबहू एक जैसे थे। IQAir लगभग 48 घंटों का हर घंटे का रिकॉर्ड रखता है। आंकड़े PM2.5 की मात्रा के हैं, उस एयर क्वालिटी इंडेक्स के नहीं जो ख़बरों में बताया जाता है। शहर का आंकड़ा एक घंटे में रीडिंग देने वाले स्टेशनों की माध्यिका है (<a href="https://www.iqair.com/support-articles/air-quality/data-computation">IQAir data computation</a>)। हर घंटा अपने शुरू होने के वक़्त से लिखा गया है। किसी स्टेशन की दोनों रातों में तुलना तब की गई है जब हर रात की 14 हर घंटे की रीडिंग में से कम से कम 11 मौजूद हों।</li>
+    <li><b>हवा, कोहरा और दृश्यता:</b> लाहौर, फ़ैसलाबाद, मुल्तान, सियालकोट और अमृतसर के हवाई अड्डों की मौसम रिपोर्टें (METAR), <a href="https://mesonet.agron.iastate.edu/">Iowa Environmental Mesonet</a> के आर्काइव से, 15 से 29 नवंबर तक; हमारी फ़ाइल की पहली रिपोर्ट 15 तारीख़ की सुबह 5 बजे की है। रात के आंकड़ों में शाम 7 बजे से सुबह 9 बजे से ठीक पहले तक की हर रिपोर्ट शामिल है (9 बजे की रिपोर्ट शामिल नहीं), और थमी हुई हवा को शून्य गिना गया है; दोपहर के आंकड़े दोपहर 12 बजे से शाम 5 बजे तक के हैं। नॉट को किमी प्रति घंटा में बदला गया है।</li>
+    <li><b>आग:</b> नासा FIRMS की VIIRS और MODIS पहचानें, जिन्हें हमारी हवा का रोज़ का आर्काइव एक साथ जोड़ता है (<a href="https://hamarihawa.org/api/day?d=2026-11-28">hamarihawa.org/api/day</a>), 29 नवंबर को शाम 6:52 पर ली गईं; यह लगभग तुरंत का डेटा है, जिसे पाकिस्तानी समय के दिन के हिसाब से लाहौर के केंद्र से 250 किमी के भीतर गिना गया है। आग का निशान सैटेलाइट से किसी भी तरह की गर्मी की पहचान है, जिसमें भट्ठे और उद्योग भी शामिल हैं। देर से आने वाले डेटा के साथ सबसे ताज़ा दिनों के आंकड़े अब भी बदल सकते हैं।</li>
+    <li><b>मॉडल:</b> कोपरनिकस CAMS का PM2.5 और ECMWF, GFS और ICON के मौसम पूर्वानुमान, <a href="https://open-meteo.com/">Open-Meteo</a> के ज़रिए, 29 नवंबर को शाम 4:51 पर लिए गए; 29 नवंबर को उस वक़्त के बाद के घंटों के लिए मॉडल के आंकड़े पूर्वानुमान हैं। इन्हें ढक्कन की ऊँचाई, दोपहर में हवा के घुलने के आंकड़े और अगले दस दिन वाले हिस्से में इस्तेमाल किया गया है; इस रिपोर्ट का बाक़ी हर आंकड़ा असल में दर्ज की गई माप है।</li>
+    <li><b>सरकारी कार्रवाई:</b> डॉन, 23 नवंबर 2026 (पंजाब सेफ़ सिटीज़ अथॉरिटी के आंकड़े), और अरब न्यूज़, 29 नवंबर 2026 (मोटरवे का बंद होना)। हमने दोनों ख़बरें पढ़ी हैं; असली अधिसूचनाएँ हमने नहीं देखीं।</li>
+  </ul>
+  <p class="note">हर चार्ट और तालिका के पीछे की कच्ची फ़ाइलें, और उन्हें बनाने वाली स्क्रिप्ट, साइट की रिपॉज़िटरी में <code>scripts/reports/lahore-still-air-nov-2026/</code> के तहत मौजूद हैं।</p>
+  <div class="rshare"><span>यह रिपोर्ट शेयर करें</span><a class="wa" href="https://wa.me/?text=%E0%A4%B2%E0%A4%BE%E0%A4%B9%E0%A5%8C%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%8F%E0%A4%95%20%E0%A4%B0%E0%A4%BE%E0%A4%A4%2C%20%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%87-%E0%A4%A6%E0%A4%B0-%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%87%20https%3A//hamarihawa.org/report/lahore-still-air-nov-2026/%3Flang%3Dhi" target="_blank" rel="noopener">व्हाट्सऐप</a><a href="https://x.com/intent/post?text=%E0%A4%B2%E0%A4%BE%E0%A4%B9%E0%A5%8C%E0%A4%B0%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%8F%E0%A4%95%20%E0%A4%B0%E0%A4%BE%E0%A4%A4%2C%20%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%87-%E0%A4%A6%E0%A4%B0-%E0%A4%98%E0%A4%82%E0%A4%9F%E0%A5%87&amp;url=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F%3Flang%3Dhi" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhamarihawa.org%2Freport%2Flahore-still-air-nov-2026%2F%3Flang%3Dhi" target="_blank" rel="noopener">फ़ेसबुक</a><button type="button" data-copy="https://hamarihawa.org/report/lahore-still-air-nov-2026/?lang=hi" data-done="लिंक कॉपी हो गया">लिंक कॉपी करें</button></div>
+</article>
+</main>
+<!-- site-footer:start -->
+<footer class="site-foot" id="site-footer">
+  <div class="sf-wrap">
+    <div class="sf-brand"><p class="sf-name">HamariHawa</p><p data-en="Live fire and air map of Pakistan and North India, from NASA satellite data." data-ur="پاکستان اور شمالی ہندوستان میں آگ اور ہوا کا تازہ نقشہ، ناسا کے سیٹلائٹ ڈیٹا سے۔" data-hi="पाकिस्तान और उत्तर भारत में आग और हवा का लाइव नक्शा, नासा के उपग्रह डेटा से।">Live fire and air map of Pakistan and North India, from NASA satellite data.</p><p><a href="https://hammadtariq.com/" rel="author" data-en="Made by Hammad Tariq" data-ur="بنانے والے: حماد طارق" data-hi="बनाने वाले: हम्माद तारिक़">Made by Hammad Tariq</a></p></div>
+    <nav class="sf-col" aria-label="Explore"><p class="sf-h" data-en="Explore" data-ur="دیکھیں" data-hi="देखें">Explore</p><ul><li><a href="/" data-en="Live map" data-ur="تازہ نقشہ" data-hi="लाइव नक्शा">Live map</a></li><li><a href="/air/" data-en="City air" data-ur="شہروں کی ہوا" data-hi="शहरों की हवा">City air</a></li><li><a href="/rankings/" data-en="Rankings" data-ur="درجہ بندی" data-hi="रैंकिंग">Rankings</a></li><li><a href="/sites/" data-en="Pollution sites" data-ur="آلودگی کے مقامات" data-hi="प्रदूषण के ठिकाने">Pollution sites</a></li><li><a href="/trends/" data-en="Fire trends" data-ur="آگ کا رجحان" data-hi="आग का रुझान">Fire trends</a></li><li><a href="/reports/" data-en="Reports" data-ur="رپورٹس" data-hi="रिपोर्ट">Reports</a></li><li><a href="/fires/" data-en="Daily fires" data-ur="روزانہ آگ" data-hi="रोज़ की आग">Daily fires</a></li></ul></nav>
+    <nav class="sf-col" aria-label="Data and method"><p class="sf-h" data-en="Data and method" data-ur="ڈیٹا اور طریقۂ کار" data-hi="डेटा और तरीका">Data and method</p><ul><li><a href="/data/" data-en="Use the data" data-ur="ڈیٹا استعمال کریں" data-hi="डेटा इस्तेमाल करें">Use the data</a></li><li><a href="/updates/" data-en="What&#x27;s new" data-ur="نیا کیا ہے" data-hi="नया क्या है">What&#x27;s new</a></li><li><a href="/about/" data-en="About and method" data-ur="تعارف اور طریقۂ کار" data-hi="परिचय और तरीका">About and method</a></li><li><a href="https://github.com/hammadtq/hamarihawa" data-en="Source code on GitHub" data-ur="سورس کوڈ GitHub پر" data-hi="सोर्स कोड GitHub पर">Source code on GitHub</a></li></ul></nav>
+    <nav class="sf-col" aria-label="Follow"><p class="sf-h" data-en="Follow" data-ur="ہمیں فالو کریں" data-hi="हमें फ़ॉलो करें">Follow</p><ul><li><a href="https://x.com/hamarihawa" rel="me" data-en="X" data-ur="X" data-hi="X">X</a></li><li><a href="https://www.youtube.com/@hamarihawa" rel="me" data-en="YouTube" data-ur="YouTube" data-hi="YouTube">YouTube</a></li><li><a href="https://www.facebook.com/hamarihawa" rel="me" data-en="Facebook" data-ur="Facebook" data-hi="Facebook">Facebook</a></li><li><a href="https://www.linkedin.com/company/hamarihawa/" rel="me" data-en="LinkedIn" data-ur="LinkedIn" data-hi="LinkedIn">LinkedIn</a></li></ul></nav>
+  </div>
+</footer>
+<!-- site-footer:end -->
+
+<script src="https://cdn.jsdelivr.net/npm/roughjs@4.6.6/bundled/rough.js"></script>
+<script>
+(() => {
+  let lang = "en";
+  try { lang = localStorage.getItem("hh-lang") || "en"; } catch {}
+  const qLang = new URLSearchParams(location.search).get("lang");
+  if (qLang) lang = qLang;
+  if (!["en", "ur", "hi"].includes(lang)) lang = "en";
+  function apply() {
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+    document.querySelectorAll("article[data-lang]").forEach((a) => { a.hidden = a.dataset.lang !== lang; });
+    document.querySelectorAll(".lang button").forEach((b) => b.classList.toggle("on", b.dataset.lang === lang));
+    document.querySelectorAll("[data-en]").forEach((el) => { el.textContent = el.dataset[lang] || el.dataset.en; });
+    sketch();
+    dispatchEvent(new CustomEvent("hh:lang", { detail: lang }));
+  }
+  function sketch() {
+    if (!window.rough) return;
+    document.querySelectorAll("article:not([hidden]) .sketch").forEach((el) => {
+      const w = el.clientWidth, h = el.clientHeight;
+      el.querySelector("svg.rough")?.remove();
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("class", "rough"); svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+      svg.appendChild(rough.svg(svg).rectangle(1.5, 1.5, w - 3, h - 3, { roughness: 1, bowing: 0.8, stroke: "#2b2b2b", strokeWidth: 1.1, seed: 5 }));
+      el.appendChild(svg);
+    });
+  }
+  document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
+    lang = b.dataset.lang;
+    try { localStorage.setItem("hh-lang", lang); } catch {}
+    apply();
+  }));
+  addEventListener("resize", sketch);
+  if (!window.rough) document.documentElement.classList.add("no-rough");
+  apply();
+})();
+</script>
+<script src="/city-search.js?v=2" defer></script>
+<script src="/report/lahore-still-air-nov-2026/night.js" defer></script>
+</body>
+</html>
