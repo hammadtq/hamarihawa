@@ -51,7 +51,7 @@
       ol: { dust: (s) => `${s}, strong dry wind may raise dust`, build: (s) => `${s}, still air, so pollution likely builds up`, flat: (s) => `${s}, about the same`, maybe: (s, c) => `${s}, ${c} may bring lighter air` },
       olCause: { rain: "rain", wind: "strong wind", mix: "breezy afternoons" }, olKey: "outlook from the weather",
       icon: { rain: "rain", wind: "strong wind", mix: "breezy, well mixed", still: "still air", dust: "dusty wind" },
-      share: "Share picture", wa: "WhatsApp", copy: "Copy link", copied: "Link copied", saved: "Picture saved",
+      share: "Share picture", wa: "WhatsApp", fb: "Facebook", copy: "Copy link", copied: "Link copied", saved: "Picture saved",
       q: (N) => `When can ${N} breathe again?`,
       src: "Air quality: PM2.5 from the Copernicus CAMS model via Open-Meteo, compared with its own past 7 days (it reads low in winter, so this shows the change, not the level). Weather: ECMWF, GFS and ICON models via Open-Meteo; mixing layer from GFS.",
       imgSrc: "Air quality (PM2.5): CAMS forecast vs its past 7 days. Weather: ECMWF, GFS, ICON.",
@@ -73,7 +73,7 @@
       ol: { dust: (s) => `${s} تیز خشک ہوا سے گرد اڑنے کا امکان`, build: (s) => `${s} تھمی ہوا، آلودگی بڑھنے کا امکان`, flat: (s) => `${s} تقریباً ویسا ہی`, maybe: (s, c) => `${s} ${c} سے ہوا کچھ ہلکی ہو سکتی ہے` },
       olCause: { rain: "بارش", wind: "تیز ہوا", mix: "ہوا دار دوپہر" }, olKey: "موسم کی بنیاد پر اندازہ",
       icon: { rain: "بارش", wind: "تیز ہوا", mix: "ہوا دار دوپہر", still: "تھمی ہوا", dust: "گرد آلود ہوا" },
-      share: "تصویر شیئر کریں", wa: "واٹس ایپ", copy: "لنک کاپی کریں", copied: "لنک کاپی ہو گیا", saved: "تصویر محفوظ ہو گئی",
+      share: "تصویر شیئر کریں", wa: "واٹس ایپ", fb: "فیس بک", copy: "لنک کاپی کریں", copied: "لنک کاپی ہو گیا", saved: "تصویر محفوظ ہو گئی",
       q: (N) => `${N} میں سکھ کا سانس کب ملے گا؟`,
       src: "فضائی معیار: PM2.5، کوپرنیکس CAMS ماڈل، اوپن میٹیو کے ذریعے، اپنے ہی پچھلے 7 دنوں سے موازنہ (سردیوں میں یہ کم بتاتا ہے، اس لیے یہاں سطح نہیں، تبدیلی دکھائی گئی ہے)۔ موسم: ECMWF، GFS اور ICON ماڈل، اوپن میٹیو کے ذریعے؛ ہوا کی ملاوٹ کی تہہ GFS سے۔",
       imgSrc: "فضائی معیار (PM2.5): CAMS پیش گوئی، پچھلے 7 دنوں کے مقابلے میں۔ موسم: ECMWF، GFS، ICON۔",
@@ -95,7 +95,7 @@
       ol: { dust: (s) => `${s} तेज़ सूखी हवा से धूल उड़ने की आशंका`, build: (s) => `${s} थमी हवा, प्रदूषण बढ़ने की आशंका`, flat: (s) => `${s} लगभग वैसा ही`, maybe: (s, c) => `${s} ${c} से हवा कुछ हल्की हो सकती है` },
       olCause: { rain: "बारिश", wind: "तेज़ हवा", mix: "हवादार दोपहर" }, olKey: "मौसम के आधार पर अंदाज़ा",
       icon: { rain: "बारिश", wind: "तेज़ हवा", mix: "हवादार दोपहर", still: "थमी हवा", dust: "धूल भरी हवा" },
-      share: "तस्वीर शेयर करें", wa: "व्हाट्सऐप", copy: "लिंक कॉपी करें", copied: "लिंक कॉपी हो गया", saved: "तस्वीर सेव हो गई",
+      share: "तस्वीर शेयर करें", wa: "व्हाट्सऐप", fb: "फ़ेसबुक", copy: "लिंक कॉपी करें", copied: "लिंक कॉपी हो गया", saved: "तस्वीर सेव हो गई",
       q: (N) => `${N} में चैन की साँस कब मिलेगी?`,
       src: "वायु गुणवत्ता: PM2.5, कोपरनिकस CAMS मॉडल, ओपन-मेटियो से, अपने ही पिछले 7 दिनों से तुलना (सर्दियों में यह कम बताता है, इसलिए यहाँ स्तर नहीं, बदलाव दिखाया गया है)। मौसम: ECMWF, GFS और ICON मॉडल, ओपन-मेटियो से; मिक्सिंग लेयर GFS से।",
       imgSrc: "वायु गुणवत्ता (PM2.5): CAMS अनुमान, पिछले 7 दिनों के मुक़ाबले। मौसम: ECMWF, GFS, ICON।",
@@ -288,8 +288,9 @@
       `<p class="cp-br-key">${stUsed.map((s) => `<span><i style="background:${COLOR[s]}"></i>${t.legend[s]}</span>`).join("")}` +
       `<span><i class="base"></i>${t.legend.base}</span>${nAir < DAYS ? `<span><i class="wxk"></i>${t.olKey}</span>` : ""}${used.map((x) => `<span>${svg(x, 13)} ${t.icon[x]}</span>`).join("")}</p>` +
       `<div class="cp-share"><button type="button" class="wa" data-br-share>${t.share}</button>` +
-      `<a href="https://wa.me/?text=${encodeURIComponent(`${shareTxt} ${url}`)}" target="_blank" rel="noopener">${t.wa}</a>` +
-      `<button type="button" data-copy="${esc(url)}" data-done="${esc(t.copied)}">${t.copy}</button></div>` +
+      `<a href="https://wa.me/?text=${encodeURIComponent(`${shareTxt} ${url}`)}" target="_blank" rel="noopener" data-br-m="whatsapp">${t.wa}</a>` +
+      `<a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener" data-br-m="facebook">${t.fb}</a>` +
+      `<button type="button" data-copy="${esc(url)}" data-done="${esc(t.copied)}" data-br-m="copy_link">${t.copy}</button></div>` +
       `<p class="cp-br-src">${t.src}</p>`;
     // The teaser on the report card, in the same language's article.
     const tease = el.closest("article")?.querySelector("[data-breathe-tease]");
@@ -300,6 +301,13 @@
     }
     el._shareUrl = url;
     el.querySelector("[data-br-share]").addEventListener("click", (e) => sharePic(e.currentTarget, el, f, ans, shareTxt));
+    // WhatsApp, Facebook and Copy link are counted on the click; the picture is counted in sharePic, once it has gone out.
+    el.querySelector(".cp-share").addEventListener("click", (e) => { const m = e.target.closest("[data-br-m]"); if (m) track(el, m.dataset.brM); });
+  }
+
+  // Google Analytics "share" event: method says which button, item_id the city. gtag only sends on the real site (shell.html).
+  function track(el, method) {
+    try { window.gtag?.("event", "share", { method, content_type: "breathe_widget", item_id: el.dataset.city || "", language: el.dataset.lang || "en" }); } catch {}
   }
 
   // ---------- The picture ----------
@@ -366,11 +374,12 @@
     if (!blob) return;
     const file = new File([blob], `breathe-${el.dataset.city || "city"}.png`, { type: "image/png" });
     try {
-      if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], text: `${text} ${el._shareUrl}` }); return; }
+      if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], text: `${text} ${el._shareUrl}` }); track(el, "picture_share"); return; }
     } catch (e) { if (e?.name === "AbortError") return; }
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob); a.download = file.name; document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    track(el, "picture_download");
     const old = btn.textContent; btn.textContent = t.saved; setTimeout(() => (btn.textContent = old), 2500);
   }
   // The weather icons as images for the canvas.
