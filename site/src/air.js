@@ -160,8 +160,8 @@ const AIR_STYLE = `<style>
 const LEAFLET_CSS = '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n';
 const LEAFLET_JS = '<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>\n';
 const NEAR_JS = '<script src="/near-map.js?v=9"></script>\n';
-const SHARE_JS = '<script src="/share-map.js?v=6"></script>\n';
-const CITY_JS = '<script src="/city-page.js?v=2"></script>\n';
+const SHARE_JS = '<script src="/share-map.js?v=7"></script>\n';
+const CITY_JS = '<script src="/city-page.js?v=3"></script>\n';
 
 // Local time of a UTC instant (ms) for a city's country: "25 October, 18:40 PKT".
 function at(ms, cc, l) {
@@ -292,7 +292,7 @@ function cityPage(c, data, wind, extra = {}) {
   // Its link preview is this city's own map (scripts/build-og-live.py, served by worker.js).
   return render({ path: `/air/${c.id}/`, title: T.en.title(N), desc: T.en.desc(N, descTxt), body, jsonld,
     ogImage: ogUrl(c.id), ogAlt: `${N}: the last 24 hours of fires within 250 km and the wind`,
-    head: STYLE + AIR_STYLE + CITY_STYLE + LEAFLET_CSS, scripts: '<script src="/city-air.js?v=6" defer></script>\n<script src="/breathe.js?v=7" defer></script>\n' + LEAFLET_JS + NEAR_JS + SHARE_JS + CITY_JS });
+    head: STYLE + AIR_STYLE + CITY_STYLE + LEAFLET_CSS, scripts: '<script src="/city-air.js?v=6" defer></script>\n<script src="/breathe.js?v=8" defer></script>\n' + LEAFLET_JS + NEAR_JS + SHARE_JS + CITY_JS });
 }
 
 function indexPage(data, wind) {

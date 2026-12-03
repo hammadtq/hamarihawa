@@ -846,11 +846,15 @@
     $("#shareWa").href = `https://wa.me/?text=${encodeURIComponent(text + " " + url)}`;
     $("#shareX").href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
   }
+  // Google Analytics "share" event, one per share; gtag only sends on the real site.
+  const track = (method, content_type, item_id) => { try { window.gtag?.("event", "share", { method, content_type, item_id, site_lang: document.documentElement.lang || "en" }); } catch {} };
+  $("#shareWa").addEventListener("click", () => track("whatsapp", "home_nudge", "/"));
+  $("#shareX").addEventListener("click", () => track("x", "home_nudge", "/"));
   $("#shareNative").addEventListener("click", async () => {
     const text = t("shareText", { n: nf(state.data?.stats.spots || 0) });
     try {
-      if (navigator.share) await navigator.share({ title: "Hamari Hawa", text, url: location.origin + "/" });
-      else { await navigator.clipboard.writeText(`${text} ${location.origin}/`); $("#shareNative").textContent = "✓"; }
+      if (navigator.share) { await navigator.share({ title: "Hamari Hawa", text, url: location.origin + "/" }); track("native_share", "home_nudge", "/"); }
+      else { await navigator.clipboard.writeText(`${text} ${location.origin}/`); $("#shareNative").textContent = "✓"; track("copy_link", "home_nudge", "/"); }
     } catch { /* cancelled */ }
   });
 

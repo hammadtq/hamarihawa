@@ -369,6 +369,9 @@
     fmt = b.dataset.f;
     open();
   }));
+  // Google Analytics "share" event, one per share; item_id is the card's size. gtag only sends on the real site.
+  const track = (method, content_type, item_id) => { try { window.gtag?.("event", "share", { method, content_type, item_id, site_lang: document.documentElement.lang || "en" }); } catch {} };
+  for (const [id, m] of [["cardWa", "whatsapp"], ["cardX", "x"], ["cardFb", "facebook"]]) $("#" + id).addEventListener("click", () => track(m, "today_card", fmt));
   $("#cardDownload").addEventListener("click", () => {
     if (!blob) return;
     const a = document.createElement("a");
@@ -376,14 +379,16 @@
     a.download = fileName();
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    track("picture_download", "today_card", fmt);
   });
   $("#cardShare").addEventListener("click", async () => {
     try {
       await navigator.share({ files: [new File([blob], fileName(), { type: "image/png" })], text: $("#shareCaption").value });
+      track("picture_share", "today_card", fmt);
     } catch { /* cancelled */ }
   });
   $("#cardCopy").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText($("#shareCaption").value); $("#cardCopy").textContent = t("copied"); }
+    try { await navigator.clipboard.writeText($("#shareCaption").value); $("#cardCopy").textContent = t("copied"); track("copy_caption", "today_card", fmt); }
     catch { $("#shareCaption").select(); }
     setTimeout(() => { $("#cardCopy").textContent = t("copyCaption"); }, 2000);
   });

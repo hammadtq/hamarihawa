@@ -307,7 +307,7 @@
 
   // Google Analytics "share" event: method says which button, item_id the city. gtag only sends on the real site (shell.html).
   function track(el, method) {
-    try { window.gtag?.("event", "share", { method, content_type: "breathe_widget", item_id: el.dataset.city || "", language: el.dataset.lang || "en" }); } catch {}
+    try { window.gtag?.("event", "share", { method, content_type: "breathe_widget", item_id: el.dataset.city || "", site_lang: el.dataset.lang || "en" }); } catch {}
   }
 
   // ---------- The picture ----------

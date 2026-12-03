@@ -80,6 +80,13 @@
   html[lang="ur"] .rfig figcaption, html[lang="ur"] .fact span, html[lang="ur"] .doc caption { font-family: var(--urdu); line-height: 2; }
 </style>
 <script>
+// Google Analytics "share" event for the share rows; gtag only sends on the real site.
+document.addEventListener("click", (e) => {
+  const b = e.target.closest && e.target.closest(".rshare a, .rshare button");
+  if (!b) return;
+  const method = b.dataset.copy != null ? "copy_link" : /wa[.]me/.test(b.href) ? "whatsapp" : /facebook[.]com/.test(b.href) ? "facebook" : /(x|twitter)[.]com/.test(b.href) ? "x" : "other";
+  try { window.gtag && gtag("event", "share", { method: method, content_type: "report", item_id: location.pathname.split("/")[2] || "", site_lang: document.documentElement.lang || "en" }); } catch (err) {}
+});
 document.addEventListener("click", async (e) => {
   const b = e.target.closest && e.target.closest("[data-copy]");
   if (!b) return;

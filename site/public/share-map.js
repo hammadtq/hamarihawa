@@ -24,6 +24,10 @@
   const t = (k) => T[lang()][k];
   const isMain = () => !!(window.HH && window.HH.map);
   let current = null, blob = null;
+  // Google Analytics "share" event, one per share; gtag only sends on the real site (shell.html).
+  const track = (method, content_type, item_id) => { try { window.gtag?.("event", "share", { method, content_type, item_id, site_lang: document.documentElement.lang || "en" }); } catch {} };
+  const METHOD = { wa: "whatsapp", x: "x", fb: "facebook", li: "linkedin", tg: "telegram" };
+  const sent = (method) => track(method, "map_card", location.pathname);
 
   // ---------- The link: our page, and on the live map the view itself ----------
   // ?s= changes every hour, as the link-preview images do (src/og.js): WhatsApp and the others keep the
@@ -157,20 +161,22 @@
     document.body.append(d);
     d.addEventListener("click", (e) => {
       if (e.target === d || e.target.closest("[data-sm-close]")) return d.close();
-      const a = e.target.closest("[data-sm-act]")?.dataset.smAct;
+      const a = e.target.closest("[data-sm-act]")?.dataset.smAct, ln = e.target.closest("[data-sm-link]")?.dataset.smLink;
+      if (ln) sent(METHOD[ln]);
       if (a === "dl" && blob) {
         const x = document.createElement("a");
         x.href = URL.createObjectURL(blob); x.download = `hamarihawa-map-${new Date().toISOString().slice(0, 10)}.jpg`; x.click();
         setTimeout(() => URL.revokeObjectURL(x.href), 5000);
+        sent("picture_download");
       }
       if (a === "copy") {
         const b = e.target.closest("button");
-        navigator.clipboard?.writeText(link()).then(() => { b.textContent = t("copied"); setTimeout(() => { b.textContent = t("copy"); }, 2000); }).catch(() => {});
+        navigator.clipboard?.writeText(link()).then(() => { sent("copy_link"); b.textContent = t("copied"); setTimeout(() => { b.textContent = t("copy"); }, 2000); }).catch(() => {});
       }
       if (a === "share") {
         const file = blob && new File([blob], "hamarihawa-map.jpg", { type: "image/jpeg" });
         const withFile = file && navigator.canShare?.({ files: [file] });
-        navigator.share(withFile ? { files: [file], text: caption() } : { title: headline(), text: headline(), url: link() }).catch(() => {});
+        navigator.share(withFile ? { files: [file], text: caption() } : { title: headline(), text: headline(), url: link() }).then(() => sent(withFile ? "picture_share" : "native_share")).catch(() => {});
       }
     });
     return d;

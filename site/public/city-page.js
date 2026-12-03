@@ -109,6 +109,17 @@
     });
   }
 
+  // ---------- Share events ----------
+  // Google Analytics "share" event for the page's share rows (WhatsApp, X, Copy link). The breathe-again
+  // widget's row sends its own (breathe.js). gtag only sends on the real site (shell.html).
+  const track = (method, content_type, item_id) => { try { window.gtag?.("event", "share", { method, content_type, item_id, site_lang: document.documentElement.lang || "en" }); } catch {} };
+  const shareMethod = (b) => b.dataset.copy != null ? "copy_link" : /wa\.me|whatsapp/.test(b.href) ? "whatsapp" : /facebook\.com/.test(b.href) ? "facebook" : /x\.com|twitter\.com/.test(b.href) ? "x" : "other";
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest?.(".cp-share a, .cp-share button");
+    if (!b || b.closest("[data-breathe]") || b.matches("[data-br-m], [data-br-share]")) return;
+    track(shareMethod(b), "city_page", location.pathname.split("/")[2] || "");
+  });
+
   // ---------- Copy link ----------
   document.addEventListener("click", async (e) => {
     const b = e.target.closest?.("[data-copy]");
