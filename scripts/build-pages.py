@@ -313,6 +313,10 @@ def trends_page():
 
 
 REPORTS = [  # newest first: (path, date, title, summary per language)
+    ("/report/lahore-shutdowns-generators/", "2026-12-19", "When Lahore loses power, what do generators emit?", {
+        "en": "A model of what diesel generators could emit during power cuts in Gulberg, Lahore. If 50 uncontrolled 250 kVA generators each ran one hour a day, generic US EPA factors imply about 10 kg of exhaust particles a day and 915 kg over 90 days, from 180,000 litres of diesel. We counted no engines and measured no exhaust. LESCO's schedules, hourly air readings and what LESCO could publish to test it.",
+        "ur": "لاہور کے علاقے گلبرگ میں بجلی کی بندش کے دوران ڈیزل جنریٹر کیا خارج کر سکتے ہیں، اس کا ایک ماڈل۔ اگر بغیر کنٹرول کے 250 kVA کے 50 جنریٹر روزانہ ایک ایک گھنٹہ چلیں تو US EPA کے عمومی عوامل کے مطابق 180,000 لیٹر ڈیزل سے روزانہ تقریباً 10 کلوگرام اور 90 دن میں 915 کلوگرام دھوئیں کے ذرات بنتے ہیں۔ ہم نے نہ انجن گنے اور نہ دھواں ناپا۔ ساتھ میں لیسکو کے شیڈول، ہوا کی گھنٹہ وار ریڈنگز، اور یہ کہ لیسکو اسے پرکھنے کے لیے کیا شائع کر سکتا ہے۔",
+        "hi": "लाहौर के गुलबर्ग में बिजली कटौती के दौरान डीज़ल जनरेटर क्या छोड़ सकते हैं, इसका एक मॉडल। अगर बिना नियंत्रण वाले 250 kVA के 50 जनरेटर हर एक रोज़ एक घंटा चलें, तो US EPA के सामान्य फ़ैक्टरों से रोज़ क़रीब 10 kg और 90 दिन में 915 kg धुएँ के कण बनते हैं, 180,000 लीटर डीज़ल से। हमने न इंजन गिने, न धुआँ नापा। साथ में LESCO के शेड्यूल, हवा की घंटेवार रीडिंग और यह कि LESCO इसे परखने के लिए क्या छाप सकती है।"}),
     ("/report/lahore-still-air-nov-2026/", "2026-11-30", "A winter night in Lahore, hour by hour", {
         "en": "Two days in Lahore by the clock, with an hour-by-hour animation. The air was cleanest at 2 to 3 pm (168 and 132 µg/m³ of PM2.5), got worse from late afternoon, and stayed at or near its worst through the night and until 8 am (up to 322), on the days with the month's fewest fires nearby. A weather model puts the lid of air over the city at about 1,000 m in mid-afternoon and under 100 m at night.",
         "ur": "لاہور کے دو دن گھڑی کے حساب سے، گھنٹہ بہ گھنٹہ متحرک خاکے کے ساتھ۔ فضا دوپہر 2 سے 3 بجے سب سے صاف رہی (PM2.5 کے 168 اور 132 µg/m³)، سہ پہر ڈھلنے سے بگڑنے لگی، اور رات بھر اور صبح 8 بجے تک اپنی بدترین حالت پر یا اس کے قریب رہی (322 تک)؛ یہ وہ دن تھے جب آس پاس مہینے کی سب سے کم آگ تھی۔ ایک موسمی ماڈل کے مطابق شہر پر ہوا کا ڈھکن دوپہر کے بعد تقریباً 1,000 میٹر پر اور رات کو 100 میٹر سے نیچے ہوتا ہے۔",
@@ -592,6 +596,7 @@ SITEMAP = [  # (path, source files whose last commit dates the page, changefreq,
     ("/", ["site/public/index.html", "site/public/app.js", "site/public/i18n.js"], "hourly", "1.0", True),
     ("/sites/", ["site/public/sites/index.html", "site/public/sites/sites.js", "site/public/sources/sites.json"], "daily", "0.9", True),
     ("/trends/", ["scripts/pages/trends-en.html", "site/public/trends/trends.js"], "daily", "0.8", True),
+    ("/report/lahore-shutdowns-generators/", ["scripts/reports/lahore-shutdowns-generators/article.en.html", "site/public/report/lahore-shutdowns-generators/data.json"], "monthly", "0.8", True),
     ("/report/lahore-still-air-nov-2026/", ["scripts/reports/lahore-still-air-nov-2026/article.en.html", "site/public/report/lahore-still-air-nov-2026/data.json"], "monthly", "0.8", True),
     ("/report/ravi-drains/", ["scripts/reports/ravi-drains/article.en.html", "site/public/report/ravi-drains/data.json"], "monthly", "0.8", True),
     ("/report/landfill-methane/", ["scripts/reports/landfill-methane/article.en.html", "site/public/report/landfill-methane/data.json"], "monthly", "0.8", True),

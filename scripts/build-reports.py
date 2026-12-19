@@ -120,7 +120,8 @@ def build(slug):
               "isPartOf": {"@id": f"{bp.SITE}/#website"}, "abstract": meta["abstract"],
               "isBasedOn": {"@type": "Dataset", "name": f"Evidence for \"{meta['title']}\"", "url": f"{url}data.json",
                             "license": "https://creativecommons.org/licenses/by/4.0/"}}
-    out = bp.page(path, meta["title"], meta["description"], arts, jsonld, extra_head=CSS, wide=True,
+    styles = "".join(f'<link rel="stylesheet" href="{path}{html.escape(f)}">\n' for f in meta.get("styles", []))
+    out = bp.page(path, meta["title"], meta["description"], arts, jsonld, extra_head=CSS + styles, wide=True,
                   og_alt=meta["description"],
                   scripts="".join(f'<script src="{path}{html.escape(f)}" defer></script>\n' for f in meta.get("scripts", [])),
                   **({"og_image": meta["og_image"]} if meta.get("og_image") else {}))

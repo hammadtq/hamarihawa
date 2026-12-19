@@ -1,0 +1,433 @@
+{
+  "scope": "Planned entries across LESCO. No inference about actual interruption or generator use.",
+  "dates": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-31",
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-05",
+    "2026-11-07",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "missing_dates": [
+    "2026-10-30",
+    "2026-11-04",
+    "2026-11-06",
+    "2026-11-08",
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-27",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-11",
+    "2026-12-12"
+  ],
+  "total_rows": 7179,
+  "status": {
+    "listed": 6989,
+    "cancelled": 165,
+    "not availed": 2,
+    "group cancellation": 23
+  },
+  "windows": {
+    "0900-1400": 6517,
+    "0900-1300": 13,
+    "1000-1500": 413,
+    "0900-1200": 9,
+    "1300-1800": 18,
+    "0900-1100": 5,
+    "1000-1400": 14
+  },
+  "common_window_pct": 93.2,
+  "divisions": {
+    "GULBERG": {
+      "listed": 90,
+      "repeated": 62,
+      "pct": 69,
+      "feeder_dates": 185
+    },
+    "DEFENCE DIV": {
+      "listed": 26,
+      "repeated": 15,
+      "pct": 58,
+      "feeder_dates": 54
+    },
+    "DEFENCE EAST": {
+      "listed": 123,
+      "repeated": 26,
+      "pct": 21,
+      "feeder_dates": 165
+    }
+  },
+  "definition": "Circle plus feeder code within the printed division, counted once per distinct date. Only listed feeders enter the denominator.",
+  "named_feeders": [
+    {
+      "date": "2026-11-19",
+      "sr": "145",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Commercial Dominated",
+      "code": "17513",
+      "feeder": "M.M.Alam Road",
+      "grid": "132 KV Rehman Park",
+      "start": "0900",
+      "end": "1400",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 19-11-2026.pdf",
+      "page": "7",
+      "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2019-11-2026.pdf#page=7"
+    },
+    {
+      "date": "2026-11-26",
+      "sr": "161",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Domestic Urban",
+      "code": "17522",
+      "feeder": "Gurumangat Road",
+      "grid": "132 KV Rehman Park",
+      "start": "0900",
+      "end": "1400",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 26-11-2026.pdf",
+      "page": "7",
+      "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2026-11-2026.pdf#page=7"
+    },
+    {
+      "date": "2026-11-28",
+      "sr": "28",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Commercial Dominated",
+      "code": "17513",
+      "feeder": "M.M.Alam Road",
+      "grid": "132 KV Rehman Park",
+      "start": "0900",
+      "end": "1100",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 28-11-2026.pdf",
+      "page": "2",
+      "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2028-11-2026.pdf#page=2"
+    },
+    {
+      "date": "2026-12-13",
+      "sr": "85",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Commercial Dominated",
+      "code": "17513",
+      "feeder": "M.M.Alam Road",
+      "grid": "132KV Rehman Park",
+      "start": "0900",
+      "end": "1400",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 13-14 AND 15-12-2026.pdf",
+      "page": "5",
+      "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2013-14%20AND%2015-12-2026.pdf#page=5"
+    },
+    {
+      "date": "2026-12-13",
+      "sr": "89",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Domestic Urban",
+      "code": "17522",
+      "feeder": "Gurumangat Road",
+      "grid": "132KV Rehman Park",
+      "start": "0900",
+      "end": "1400",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 13-14 AND 15-12-2026.pdf",
+      "page": "6",
+      "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2013-14%20AND%2015-12-2026.pdf#page=6"
+    }
+  ],
+  "source_files": [
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2001-02%20AND%2003-12-2026.pdf",
+      "sha256": "5e2b290e7b306bce88389fe900d7d6dca7e0beb8d49dbb41f3fde72be10ed9d4",
+      "selected_dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2001-11-2026.pdf",
+      "sha256": "92c0ba793a9d672a4f9e7eae672472f5838ffb7f7dc985575a23ea40f48c094d",
+      "selected_dates": [
+        "2026-11-01"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2001-12-2026.pdf",
+      "sha256": "72f97ad455aa0071ed1222b0c21c0c79b44bd3476885b4d4ecd30ef136c1aa37",
+      "selected_dates": []
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2002-11-2026.pdf",
+      "sha256": "0cf4f293e6a8f159c0c97fb094d45a35018478a52bc420f8525cda679b5874ea",
+      "selected_dates": [
+        "2026-11-02"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2003-11-2026.pdf",
+      "sha256": "f7e78748441b431ce297070e25f9ee39957825e83dce7567524d449550a59ceb",
+      "selected_dates": [
+        "2026-11-03"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2005-11-2026.pdf",
+      "sha256": "92115b9c335ce4caefb219d82cea20773bb69131c3fb9f51a8353c136e121c18",
+      "selected_dates": [
+        "2026-11-05"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2007-08%20AND%2009-12-2026.pdf",
+      "sha256": "7ab8c6b44f61f308d436fd2cde8ce066b3c1897dcb76c2c621092a63c6b297e0",
+      "selected_dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2007-11-2026.pdf",
+      "sha256": "c31e477d3219d9f81f4dafb403a6e390b9c89b1fc3332b25aa1bfcf234e2e596",
+      "selected_dates": [
+        "2026-11-07"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2008-09%20AND%2010-12-2026.pdf",
+      "sha256": "21c1867e63b2c28a5f2c846163f1634998a975cb19454968f0d8c1334d5e67c3",
+      "selected_dates": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2009-11-2026.pdf",
+      "sha256": "74f3c848a400b56e111c638cd80e5ca5569a500c2f0d5124060f72208d30769e",
+      "selected_dates": [
+        "2026-11-09"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2010-11-2026.pdf",
+      "sha256": "e0b9b1477911a5312feb08986b09f211048b9c7ebb190f57d39cb683e9ff8fe7",
+      "selected_dates": [
+        "2026-11-10"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2011-11-2026.pdf",
+      "sha256": "663c6b54ff4597da8204becbdba70572201cfea44f32f88b7b414506df5adf3d",
+      "selected_dates": [
+        "2026-11-11"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2012-11-2026.pdf",
+      "sha256": "34a8a840f8f22f948efbea52c23105f5fe4fe9d6f2486b75750b0e172afd6263",
+      "selected_dates": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2013-14%20AND%2015-12-2026.pdf",
+      "sha256": "fa0ad9e0e6cdadeaef6e873e60f8749561730c7f5d69d481de31026276e3bad1",
+      "selected_dates": [
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2014-15%20AND%2016-11-2026.pdf",
+      "sha256": "fafa4d8ac1b5f1994514a2f1220da51fe319438a9f67106e1d3e83cc854a3d4e",
+      "selected_dates": [
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2015-16%20AND%2017-12-2026.pdf",
+      "sha256": "b6ecb695075f9aad73721274aa01a622d7b4d134bbe743da70dbf324a9f1fa82",
+      "selected_dates": [
+        "2026-12-16"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2017-11-2026.pdf",
+      "sha256": "7c0fac229e21f230c975c4ca01b4c1deef03c0cf2eec2aae291e8d0f7163bcc4",
+      "selected_dates": [
+        "2026-11-17"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2018-11-2026.pdf",
+      "sha256": "6fe1d17e3c6e0cef70d26f5c6bee7771586b08ab973cf6f04eead824a6318f36",
+      "selected_dates": [
+        "2026-11-18"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2019-11-2026.pdf",
+      "sha256": "c99e32b11ce5469cbbfcc9aeae7b74d5b193392a9595f5d171c1ccd966319bf2",
+      "selected_dates": [
+        "2026-11-19"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2021-22%20AND%2023-11-2026.pdf",
+      "sha256": "abe9b5a6f018f159f55be2e7b9083aa996e0250853ef7618618deab6a72be007",
+      "selected_dates": [
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2024-11-2026.pdf",
+      "sha256": "846d2b0e98c8e0596414465d93cace32ad0c226f4a9053aac686fc973b051807",
+      "selected_dates": [
+        "2026-11-24"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2025-11-2026.pdf",
+      "sha256": "3a3217c36cfd4b15697d3407f617bef60c8649608f3f31300ea4a11f049151b1",
+      "selected_dates": [
+        "2026-11-25"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2026-10-2026.pdf",
+      "sha256": "e133f5e409cbb5a232d547da27bfe0d9741a13266a08cf5b949010d8aa30db86",
+      "selected_dates": [
+        "2026-10-26"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2026-11-2026.pdf",
+      "sha256": "af566952fab90f7c40f680d88caaab293332b3a3cd4d2eb59b34f5500948b6b6",
+      "selected_dates": [
+        "2026-11-26"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2027-10-2026.pdf",
+      "sha256": "3475564746d8f36348d19ee7bf2e377aa871fe6e85a5f44eba8a48788fa7944a",
+      "selected_dates": [
+        "2026-10-27"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2028-10-2026.pdf",
+      "sha256": "544bfec6417935945aa9bc9bc08dd1604f4184b6016e011b2378040fa77cb80f",
+      "selected_dates": [
+        "2026-10-28"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2028-11-2026.pdf",
+      "sha256": "9b646d3b07a7e0f805910ab32c70cd4943241942f886e29c8303a7285c0e932d",
+      "selected_dates": [
+        "2026-11-28"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2029-10-2026.pdf",
+      "sha256": "55e0aacd8ba63ae3f653a127fbab182fba3f876ed27a3a4a5d48ba619ede77ef",
+      "selected_dates": [
+        "2026-10-29"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2029-11-2026.pdf",
+      "sha256": "dc4d812878908f04dda5abed1c6dc087affe72b0602ead3524650cb13298b904",
+      "selected_dates": [
+        "2026-11-29"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2030-11-2026.pdf",
+      "sha256": "01602c5f507296a314c17fd2e7bb12136155b4f2a0c5e93a714f3a2c0019a15e",
+      "selected_dates": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2031-10-2026.pdf",
+      "sha256": "129724a28a290bc4fe56dd19c54707d74fb88de403d3bd11af7b9901b98a1348",
+      "selected_dates": [
+        "2026-10-31"
+      ]
+    }
+  ],
+  "standby_litres_per_hour_by_load_pct": {
+    "25": 18.3,
+    "50": 29.1,
+    "75": 40.3,
+    "100": 52.4
+  },
+  "five_hours_at_75_pct_litres": 201.5,
+  "fuel_source": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1614-",
+  "generic_uncontrolled_diesel": {
+    "source": "https://www.epa.gov/sites/default/files/2020-10/documents/c03s03.pdf#page=6",
+    "table": "AP-42 Table 3.3-1, rating D, not model-specific or ambient concentrations",
+    "assumed_kg_per_litre": 0.85,
+    "btu_per_lb": 19300,
+    "lb_per_million_btu": {
+      "PM10": 0.31,
+      "NOx": 4.41
+    },
+    "kg_per_100_litres": {
+      "PM10": 0.508555,
+      "NOx": 7.234605
+    }
+  }
+}

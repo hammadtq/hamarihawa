@@ -1,0 +1,203 @@
+<section class="part">
+  <p class="kicker">Model and evidence · 19 December 2026</p>
+  <h1>When Lahore loses power, what do generators emit?</h1>
+  <p class="byline">By <a href="https://hammadtariq.com/" rel="author">Hammad Tariq</a></p>
+  <p class="lede">On a clear, sunny day in Gulberg you can hear the power go out. The generators start, one building after another. From an office between Guru Mangat Road and M.M. Alam Road, we hear them come on four to six times a day, in every season.</p>
+  <p><b>What goes into the air if those cuts add up to an hour?</b> We modelled 50 diesel generators running for one hour each. We chose the count, load and running time. We have no local engine logs or exhaust measurements.</p>
+  <div class="exhaust">
+    <span>Modelled exhaust in one hour<strong>10.2 kg</strong>of particles (PM10)</span>
+    <span>From the same 50 generators<strong>145 kg</strong>of nitrogen oxides (NOx)</span>
+  </div>
+  <p>These estimates use US EPA factors for engines without emissions controls. How much reaches people on the street depends on where the exhaust goes and how quickly it disperses.</p>
+  <figure class="rfig sketch hour">
+    <figcaption><b>How five short cuts could make an hour</b><br>Example day in Gulberg · 12 minutes on diesel each time</figcaption>
+    <div class="cuts" aria-label="Five separate 12-minute runs add up to 60 minutes"><span>12 min</span><span>12 min</span><span>12 min</span><span>12 min</span><span>12 min</span></div>
+    <div class="brace">60 minutes running per generator</div>
+    <div class="fleet"><div><!-- engines --><strong>50 × 250 kVA</strong><small>75% load · 150 kW and 40 L/hour each</small></div>
+    <span class="equals" aria-hidden="true">=</span>
+    <div><!-- drums --><strong>2,000 litres of diesel</strong><small>Ten 200-litre drums in one hour</small></div></div>
+  </figure>
+  <p class="note">Each icon is one generator or one drum. We chose 50 generators and a 250 kVA standby rating as an example. If all 50 run together at 75% load, they supply <b>7.5 MW</b>. One observer heard four to six starts a day. Several engines can start during the same cut.</p>
+  <p><b>One hour a day for 90 days</b> would put about <b>915 kg of particles</b> and <b>13 tonnes of nitrogen oxides</b> into the air. What could a single hour look like on a Gulberg air monitor?</p>
+  <div class="callout sketch"><p><b>Check this report.</b> The <a href="data.json">evidence file</a> separates assumptions from records and links every source document. Download the <a href="lesco-rows.csv">schedule rows</a>, the <a href="scenarios.csv">model tables</a> or the <a href="lesco-files.sha256">checksums of the 31 LESCO files</a>.</p></div>
+  <p class="note">Dawn reported on this analysis on 19 December 2026: <a href="https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400">Lahore once again ranks as world’s most polluted major city as AQI crosses 400</a>.</p>
+  <p class="online jump"><a href="#circle">Gulberg at 8:43 pm</a> · <a href="#aqi">AQI model</a> · <a href="#winter">A winter on diesel</a> · <a href="#cost">Who pays?</a> · <a href="#try">Try your own numbers</a> · <a href="#records">The official record</a> · <a href="#air">The air readings</a> · <a href="#action">What LESCO could publish</a></p>
+</section>
+<section class="part aircase">
+  <h2 id="circle">What could another hour on diesel add to Gulberg’s air?</h2>
+  <p>At 8:43 pm on 16 December, <a href="https://www.airgradient.com/map/pakistan/lahore/locations/gulberg-iii-9079949">The Urban Unit’s Gulberg III sensor</a> showed <b>148.9 µg/m³ of PM2.5</b>. That is one reading of fine particles from all sources at one point. We don’t know which generators were already running.</p>
+  <figure class="rfig sketch bubble">
+    <figcaption><b>Gulberg III, Lahore</b> · 16 December 2026 · 8:43 pm PKT<br><span data-k="bubble-title">What if 50 more generators ran for an hour?</span></figcaption>
+    <div class="bubble-grid">
+      <svg viewBox="0 0 320 320" role="img" data-k="circle-alt" aria-label="The centre shows the measured reading. The orange ring adds 12.7% to its area in this example.">
+        <circle data-k="extra" cx="160" cy="160" r="123.12" fill="#e95423"/>
+        <circle data-k="observed" cx="160" cy="160" r="116" fill="#224d63"/>
+        <g fill="white" text-anchor="middle">
+          <text x="160" y="123" font-size="16">Recorded PM2.5</text>
+          <text x="160" y="179" font-size="55" font-weight="700">148.9</text>
+          <text x="160" y="210" font-size="18">µg/m³</text>
+        </g>
+      </svg>
+      <div aria-live="polite" class="bubble-key">
+        <b>Extra particles in the model</b>
+        <strong data-k="delta">+18.8 µg/m³</strong>
+        <span data-k="relative">12.7% above the reading</span>
+        <b>Reading plus the extra source</b>
+        <strong data-k="combined">167.7 µg/m³</strong>
+        <span data-k="at-end">Illustration after 60 minutes</span>
+      </div>
+    </div>
+    <p class="aqiline" aria-live="polite"><b>Modelled US PM2.5 AQI</b> <strong data-k="aqi-values">224 → 239</strong><span>Assumed start → first-hour average</span></p>
+    <p class="note" data-k="air-inputs">50 additional generators · 250 kVA each · 75% load · 40 L/hour each. Test area 1.5 km × 1.5 km, mixing depth 45 m, wind 2.21 m/s.</p>
+    <p class="note"><b>Model only.</b> Blue shows one sensor reading. Orange shows the extra PM2.5 we calculated from assumed engine use. The indices use the US scale for comparison. No AQI change was measured.</p>
+    <div class="online bubble-controls">
+      <label>Extra generators<select><option>0</option><option>10</option><option>25</option><option selected>50</option><option>100</option></select></label>
+      <label>Minutes running<select><option>5</option><option>12</option><option>30</option><option selected>60</option></select></label>
+      <label>Square side (km)<select><option>1</option><option selected>1.5</option><option>2</option><option>3</option></select></label>
+      <label>Mixing depth (m)<select><option selected>45</option><option>100</option><option>200</option></select></label>
+      <label>Wind (m/s)<select><option>1</option><option selected>2.21</option><option>4</option></select></label>
+      <button type="button" data-k="restore-air">Reset example</button>
+    </div>
+    <p class="note credit-air">The Urban Unit via AirGradient · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · NOAA GFS via Open-Meteo · HamariHawa model</p>
+  </figure>
+  <p class="online">Check the <a href="gulberg-iii-20261216.json">timestamped reading</a> and the <a href="gfs-20261216.json">weather model values</a>.</p>
+  <h3>Why the ring changes size</h3>
+  <p>Imagine a square of streets 1.5 km on each side with wind carrying exhaust out as fresh exhaust comes in. We spread the emissions evenly through that air. Fifty extra sets emit about 10.2 kg of particles in an hour. In the example, wind carries some away even while the engines run.</p>
+  <p>At the <a href="https://open-meteo.com/en/docs/gfs-api">GFS model’s</a> 8 pm wind speed of 2.21 m/s and mixing depth of 45 metres, the extra concentration reaches about 12.4 µg/m³ after 12 minutes and 18.8 after an hour. With 100 metres of mixing depth it reaches only 8.5 after an hour.</p>
+  <p class="note"><b>How to read it.</b> We hold the sensor value fixed for comparison. The outer edge shows the reference plus the modelled concentration at shutdown. For AQI we average the first hour, including clearance after shorter runs. We chose the square for illustration. It is separate from our Gulberg II map. Wind at street level may differ. As in the inventory comparison, we assume all model particles are fine. We leave out settling, chemical reactions and differences between streets.</p>
+  <p class="note">For a square of side L and depth H, source rate Q in µg/s and wind u in m/s, the added concentration after t seconds is Q × (1 − e<sup>−ut/L</sup>) ÷ (u × L × H). See <a href="data.json">data.json</a> for the inputs and results.</p>
+</section>
+<section class="part index-page">
+  <h2 id="aqi">What would that mean on the AQI scale?</h2>
+  <p>A second reading at <a href="gulberg-iii-2047.json">8:47 pm</a> on 16 December showed 150.5 µg/m³ at the same sensor. We used that number as a starting point for a model. We have no evidence of an outage or extra engines starting at that time.</p>
+  <figure class="rfig sketch aqigraph">
+    <figcaption><b>HamariHawa model · Gulberg III, Lahore</b><br><strong>One hour on diesel, in AQI points</strong></figcaption>
+    <p><b>Assumptions we chose</b> &nbsp; 50 extra generators rated at 250 kVA each run together for an hour in a 1.5 km square. At 75% load, each burns about 40 litres.</p>
+    <div class="aqicase">
+      <b>Using the 8:47 pm sensor reading as a fixed starting point</b>
+      <div class="aqipair"><span>226<small>Starting equivalent</small></span><i>→</i><span>241<small>Modelled hour</small></span></div>
+      <p>PM2.5 starts at 150.5 µg/m³. The model adds 15.4 µg/m³ on average over the first hour, or about <b>15 AQI points</b>.</p>
+    </div>
+    <div class="aqicase">
+      <b>What if the starting AQI were 300?</b>
+      <div class="aqipair"><span>300<small>Hypothetical start</small></span><i>→</i><span>331<small>Modelled hour</small></span></div>
+      <p>Start instead at 225.4 µg/m³. The same extra particles add about <b>31 AQI points</b> because the scale rises faster above 300.</p>
+    </div>
+    <p class="note"><b>These are calculations.</b> We did not measure an AQI increase or count generators. We apply US 24-hour PM2.5 breakpoints to an illustrative hour. IQAir did not report these changes.</p>
+    <p class="note credit-air">16 Dec 2026 · The Urban Unit via AirGradient (CC BY-SA 4.0) · US EPA · NOAA GFS via Open-Meteo · Wind 2.21 m/s · Mixing depth 45 m</p>
+  </figure>
+  <p class="online">This graphic uses the original one-hour scenario. The <a href="#circle">interactive circle</a> recalculates the index when you change its inputs.</p>
+  <h3>Why the hourly result is smaller than the outer ring</h3>
+  <p>The circle shows the concentration at the end of a run. Exhaust builds up gradually. In the one-hour example, the extra concentration reaches 18.8 µg/m³ at the end and averages 15.4 over the hour. We use that average because <a href="https://www.iqair.com/support/knowledge-base/what-does-iqairs-aqi-indicate">IQAir uses hourly averages</a>.</p>
+  <div class="table-wrap"><table><caption>Calculated PM2.5 index equivalents for the same additional hour of running. The last column is an endpoint comparison only.</caption>
+    <thead><tr><th>Reference</th><th>Start</th><th>First hour average</th><th>At minute 60</th></tr></thead>
+    <tbody><tr><td>8:43 pm sensor</td><td>224</td><td>239</td><td>243</td></tr><tr><td>8:47 pm sensor</td><td>226</td><td>241</td><td>244</td></tr><tr><td>Assumed AQI 300</td><td>300</td><td>331</td><td>338</td></tr></tbody>
+  </table></div>
+  <p class="note">We hold each starting value constant separately. The four minutes between readings tell us nothing about generator activity. We add the modelled PM2.5 first, then convert using <a href="https://aqs.epa.gov/aqsweb/documents/codetables/aqi_breakpoints.html">US EPA breakpoints</a>. The sensor’s averaging period is unknown. Other pollutants can also determine <a href="https://www.iqair.com/support/knowledge-base/iqair-implements-2024-update-to-u-s-epa-air-quality-index-aqi">IQAir’s displayed index</a>.</p>
+</section>
+<section class="part">
+  <h2 id="winter">What an hour a day adds up to</h2>
+  <p>Suppose those same 50 engines run for one hour each day. By the end of the first week they have burnt 14,000 litres. By the end of a 90-day winter they have burnt <b>180,000 litres</b> and sent about <b>915 kg of particles</b> and <b>13 tonnes of nitrogen oxides</b> out of their exhausts.</p>
+  <figure class="rfig sketch tanks">
+    <figcaption class="diesel-bill">
+      <span>Modelled diesel bill over 90 days<strong>Rs 5.74 crore</strong></span>
+      <span><b>180,000 litres × <a href="https://ogra.org.pk/download/19260?lang=en">Rs 319 per litre</a></b><br>900 drums of 200 litres. One column per day.</span>
+    </figcaption>
+    <!-- winter -->
+    <div class="saving"><b>Cut the downtime in half</b><br>Half an hour back on the grid each day would save 450 of those drums in 90 days, along with about 458 kg of exhaust particles and 6.5 tonnes of nitrogen oxides.</div>
+  </figure>
+  <div class="table-wrap"><table><caption>Running totals for 50 generators at 40 litres an hour each. One hour daily at the OGRA ex-depot rate of Rs 319/L on 16 December.</caption>
+  <thead><tr><th>Period</th><th>Diesel</th><th>Fuel bill (Rs)</th><th>Particles</th><th>Nitrogen oxides</th></tr></thead>
+  <tbody><!-- totals --></tbody></table></div>
+  <p class="note">These are cumulative exhaust emissions. Particles can disperse or settle. All bills hold the price fixed. At the unrounded 40.3 L/hour, 90 days would cost Rs 5.79 crore.</p>
+  <div class="callout sketch" id="cost"><p><b>Who pays for the diesel?</b> One generator in this example burns 1,200 litres in 30 days. That’s <b>Rs 382,800</b>. A plaza may recover the expense through tenants’ service charges. A shop or restaurant may then raise prices, absorb the cost or do some of both. A customer can help pay for backup power without ever seeing diesel on a receipt.</p>
+  <p>To find out how much reaches customers, compare fuel receipts, service charges and prices before and after a repair. The model estimates the fuel bill only. A business would still pay for grid electricity during the hours restored.</p></div>
+</section>
+<section class="part">
+  <h2 id="try">What if each cut lasts an hour?</h2>
+  <p>Four to six starts can mean very different things. At five minutes each, they add up to 20–30 minutes a day. If <b>each</b> lasts an hour and all 50 engines run through every cut, they burn <b>8,000–12,000 litres a day</b>. That would be 720,000 to 1,080,000 litres in 90 days. A start count alone cannot tell us which case is closer.</p>
+  <figure class="rfig range"><figcaption><b>Diesel over 90 days at four to six starts a day</b><br>Bars end at six starts. The darker part shows four.</figcaption><!-- ranges --></figure>
+  <p>One way to check the estimate is to ask for receipts. At our middle rate a single building would need 1,200 litres a month for one generator. If its tank logs show 300 litres, its fuel use is a quarter of our example.</p>
+  <h3>How much would your street burn?</h3>
+  <div class="scenario sketch online">
+    <p><b>Try the calculation.</b> Count only engines that actually run. If two buildings share one, count it once.</p>
+    <div class="fields">
+      <label>Generators running<input type="number" min="1" max="10000" value="50"></label>
+      <label>Litres per hour per set<input type="number" min="0.1" max="500" step="0.1" value="40"></label>
+      <label>Starts per set each day<input type="number" min="1" max="100" value="5"></label>
+      <label>Minutes per start<input type="number" min="1" max="1440" value="12"></label>
+      <label>Days in use<input type="number" min="1" max="365" value="90"></label>
+      <label>Diesel (Rs/litre)<input type="number" min="0.01" max="10000" step="0.01" value="319"></label>
+    </div>
+    <div class="presets"><button type="button" data-case="1,60,1">One hour</button><button type="button" data-case="5,60,90">Five one-hour cuts a day</button><button type="button" data-case="1,300,1">One five-hour cut</button><button type="button" data-case="reset">Reset</button></div>
+    <output aria-live="polite" data-k="result"></output>
+    <p class="note">We use OGRA’s 16 December ex-depot price of Rs 319 per litre. Actual fuel invoices may differ. The bill covers diesel only. The share passed to customers is unknown. <button type="button" data-k="export">Save this scenario as JSON</button></p>
+  </div>
+  <p>A plaza may have one large generator, a shop a smaller one, and another shop a battery. Here we hold fuel use per generator steady and change the count.</p>
+  <div class="table-wrap"><table><caption>One hour of continuous running, with each set burning 40 litres. Exhaust estimates use the same uncontrolled diesel factors in every row.</caption><thead><tr><th>Sets</th><th>Diesel</th><th>Particles</th><th>Nitrogen oxides</th></tr></thead><tbody><!-- sizes --></tbody></table></div>
+  <h3>Why use 50 generators?</h3>
+  <p>We drew a rectangle around Mini Market and the northern end of M.M. Alam Road in Gulberg II. In <a href="https://www.openstreetmap.org/#map=15/31.5242/74.3498">OpenStreetMap</a> we found 229 features of interest, including 82 offices or commercial buildings, 63 places to eat and 13 features tagged as malls or retail buildings. A restaurant and the building it sits in can both appear. The map also misses premises.</p>
+  <p>Fifty is a round number to test in a commercial area of this size. We cannot infer ownership from a map. Different streets can lose power at different times. For the winter total it is enough for each engine to run an hour a day, even if their hours never overlap. For the one-hour street example they must all run together.</p>
+  <h3>Is 250 kVA standard in Gulberg?</h3>
+  <p>We found no local survey establishing a typical size. We chose the <a href="https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1614-">Caterpillar DE250E0</a> because its fuel use is documented. Its 250 kVA standby rating gives 200 kW at a power factor of 0.8. At 75% load it delivers 150 kW and burns 40.3 litres an hour, rounded to 40 here. At half load it burns 29.1 litres an hour, or 130,950 litres for all 50 over the same winter.</p>
+</section>
+<section class="part">
+  <h2 id="records">What LESCO put on the schedule</h2>
+  <p>A feeder carries electricity from a grid station to a group of customers. When LESCO plans work, it lists the feeder and a time window. A fault, a brief trip or a loss of supply inside a building can start a generator without leaving an entry on that list.</p>
+  <p>We checked schedules for 40 of the 52 days from 26 October through 16 December 2026. Across LESCO’s service area, <b>6,517 of 6,989 entries</b> (93.2%) specified 9 am to 2 pm. That five-hour window is long enough for our example group to burn 10,000 litres if all 50 engines run throughout.</p>
+  <h3>Two feeders named for the roads near our office</h3>
+  <div class="table-wrap"><table><caption>Rehman Park grid station, Liberty subdivision. Select a time to open the page in LESCO’s schedule. A dash means no listing found.</caption>
+  <thead><tr><th>2026</th><th>M.M. Alam Road<br>17513</th><th>Gurumangat Road<br>17522</th></tr></thead><tbody><!-- windows --></tbody></table></div>
+  <p>Across these lists, the M.M. Alam Road feeder appears on three dates, for 12 scheduled hours in all. Gurumangat Road appears on two, for ten hours. Both appear on <b>13 December</b>, in rows 85 and 89, with the same maintenance and tree-trimming note. LESCO could confirm what happened by releasing the switching records for those two lines.</p>
+  <div class="callout sketch"><p><b>Three dates in the schedules. Four to six starts in an ordinary day?</b> One counts planned jobs on a named line. The other is what one person hears around an office. We don’t yet know which buildings those feeders serve, which jobs went ahead, or whether several sounds came from one interruption. Subtracting one count from the other would tell us nothing about the number of unplanned cuts.</p></div>
+  <h3>How often did the same feeder come up again?</h3>
+  <figure class="rfig division"><figcaption>Share of listed feeders appearing on at least two different dates</figcaption><!-- divisions --></figure>
+  <p>Gulberg’s share was higher than either Defence division’s. Defence and Defence East also differ substantially from one another. We know only about feeders that appeared at least once. A repeated listing might reflect stages of the same job. To compare reliability for residents, we would need all feeders, the numbers of customers they supply and the interruptions those customers experienced.</p>
+  <p>In January, <a href="https://www.dawn.com/news/1967161">Dawn documented complaints of outages</a> even as LESCO said it had ended load-shedding outside high-loss areas. A utility can stop rationing electricity while customers still experience other interruptions. What matters to a generator is whether grid power reaches the building.</p>
+</section>
+<section class="part">
+  <h2 id="air">What the air monitors saw on M.M. Alam Road</h2>
+  <p>On Saturday 28 November, LESCO listed five Gulberg feeders from 9 am to 11 am, including M.M. Alam Road and Pace Tower. We saved that morning’s readings the next day for <a href="https://hamarihawa.org/report/lahore-still-air-nov-2026/">A winter night in Lahore</a>. That let us line up the two records by the clock.</p>
+  <figure class="rfig airplot"><figcaption><b>During the scheduled window, particle readings fell</b><br>PM2.5 in micrograms per cubic metre (µg/m³). The shaded hours were on the schedule.</figcaption><!-- hourly --></figure>
+  <p>At Kickstart M.M. Alam the hourly reading fell from 300 at 9 am to 273 at 10 am and 242 in the hour starting at 11 am. Lahore’s city figure also fell, from 253 to 238 to 213.3. At Guru Mangat Road the readings were 340, 239 and 209. That station has no reading for the hour before the window.</p>
+  <p>The next morning, with no M.M. Alam Road entry, Kickstart also fell, from 293 at 9 am to 230 at 11 am. These two mornings cannot tell us which engines were running. Their other differences include traffic and Saturday versus Sunday activity.</p>
+  <div class="callout sketch"><p><b>Why can readings fall while engines are running?</b> The same exhaust can spread through more air as the morning warms. The weather model put the mixing layer over Lahore at 190 metres at 9 am and 525 metres at 11 am on the 28th. A monitor could show an improvement even if the street would have cleared faster without the extra exhaust. This explains a reading, not the cause of a power failure.</p></div>
+  <h3>Did days with more scheduled work have dirtier air?</h3>
+  <figure class="rfig scatter"><figcaption><b>One dot per date with both records</b> · 31 October to 28 November 2026</figcaption><!-- scatter --></figure>
+  <p>There was almost no straight-line relationship across the 23 dates (Pearson’s r = −0.04, where zero means no linear relationship). On 2 November only one Gulberg feeder appeared and Lahore’s PM2.5 was 283.2. On 22 November 37 appeared and PM2.5 was 199.3.</p>
+  <p class="note">We compared planned work in one division with a whole city’s daily figure. The comparison misses short unplanned cuts and local exhaust. It cannot rule out a street-level effect or tell us how much pollution generators cause. The <a href="paired-days.csv">23 paired observations</a> are available to check.</p>
+</section>
+<section class="part">
+  <h2 id="scale">Where is backup power in Lahore’s emissions inventory?</h2>
+  <p>Punjab’s Urban Unit <a href="https://urbanunit.gov.pk/Download/publications/Files/8/2025/Environmental%20Industrial%20Mapping_21032025.pdf#page=39">mapped 7,475 industrial sites</a> across four districts of Lahore Division. It reported that 99% of the generators in its industrial survey used diesel. Offices and shopping streets need their own count.</p>
+  <p>In its <a href="https://urbanunit.gov.pk/Download/publications/Files/8/2023/Emission%20Inventory%20of%20Lahore%202023.pdf#page=41">2023 inventory, table 3</a>, the Urban Unit reports 1,120 tons of PM2.5 for Lahore and one ton for the commercial sector, using 2021 inputs. Its discussion of diesel groups generators with other uses. How much fuel did the inventory assign to backup electricity?</p>
+  <figure class="rfig scale"><figcaption><b>A check on the scale of the assumptions</b> · Particle mass in kilograms</figcaption>
+    <div>Our 50 assumed generators over 90 days <b>915 kg</b></div><div class="track"><i style="width:91.54%"></i></div>
+    <div>Commercial sector in the inventory <b>1,000 kg</b></div><div class="track"><i style="width:100%"></i></div>
+  </figure>
+  <p class="note">The two bars cover different periods and populations. The comparison assumes all the model particles fall within PM2.5, as the US EPA’s size assumption implies. We read “tons” as metric tonnes. The six printed sectors sum to 1,119, one below the published total. These numbers cannot establish a percentage of Lahore’s smog or an inventory error.</p>
+  <p>At the assumed rate it takes about 98 running hours per set for the 50 engines to emit a tonne between them. That is close enough to ask for two checks. Are there really that many large, frequently used, uncontrolled engines? And how does the inventory account for fuel bought for generators on commercial streets?</p>
+  <h3>What comes out of the exhaust?</h3>
+  <div class="table-wrap"><table class="guide"><caption>Three numbers that answer different questions</caption><thead><tr><th>Measure</th><th>What it tells us</th><th>What would improve it</th></tr></thead><tbody>
+  <tr><td><b>Diesel, litres</b></td><td data-l="What it tells us">Fuel burnt while buildings supply their own electricity.</td><td data-l="What would improve it">Tank readings and run meters, checked against deliveries.</td></tr>
+  <tr><td><b>Particles and NOx, kg</b></td><td data-l="What it tells us">Mass leaving the exhaust. NOx means nitrogen oxides, gases that can help form additional particles.</td><td data-l="What would improve it">Engine age, load, controls and exhaust tests during actual use.</td></tr>
+  <tr><td><b>PM2.5, µg/m³</b></td><td data-l="What it tells us">Fine particles in the air at a monitor, from all sources together.</td><td data-l="What would improve it">Matched readings near and away from the engines, with wind and traffic recorded.</td></tr>
+  </tbody></table></div>
+  <p>Our emissions calculation uses the <a href="https://www.epa.gov/sites/default/files/2020-10/documents/c03s03.pdf#page=6">US EPA’s AP-42 table 3.3-1</a> for uncontrolled diesels. It labels the particle factor PM10 and assumes particles are at most one micron across. The EPA rates both factors D, below average. Actual engines could emit much less or more. The Caterpillar sheet supplies only a fuel benchmark.</p>
+</section>
+<section class="part">
+  <h2 id="action">A reliability test LESCO could run in Gulberg</h2>
+  <p>Start with the two Rehman Park feeders. Publish every interruption for a month, including the short ones. After repairs, do it again. Repeat the test outside winter. A useful scorecard would tell residents how many times their power failed, how long it stayed off and whether those numbers came down.</p>
+  <figure class="rfig sketch saved"><figcaption><b>How much exhaust could a more reliable grid prevent?</b><br>Particles and diesel use avoided over 90 days by cutting runtime for 50 generators</figcaption><!-- savings --></figure>
+  <p>Restoring <b>15 minutes a day</b> could cut generator emissions by <b>229 kg of particles and 3.3 tonnes of nitrogen oxides</b> over 90 days. Businesses would also avoid Rs 1.44 crore in diesel purchases, before paying for grid power. Fewer starts with the same total runtime leave fuel use unchanged in our model. LESCO should report both <b>interruptions and minutes off</b>.</p>
+  <ol>
+    <li><b>LESCO.</b> Release feeder code, start and restoration time in Pakistan time, reason, planned or unplanned status, and customers affected. Include cancelled work, momentary trips and dates with no interruptions. Show which equipment was repaired and when.</li>
+    <li><b>Building managers and traders.</b> Log mains loss, transfer to backup, engine stop, fuel and battery use. Group by feeder without publishing private addresses. If the grid stayed on when a generator started, investigate the building’s own supply.</li>
+    <li><b>Punjab EPA and the Urban Unit.</b> Publish fuel assumptions and inspection results separately for commercial backup power. Pair street monitors with an upwind comparison site, comparing similar hours with and without confirmed starts. Track traffic and wind during each test.</li>
+  </ol>
+  <div class="callout sketch"><p><b>What would change our conclusion?</b> If switching logs show repeated trips and engine meters follow them, LESCO can target repairs and report how much running time disappeared. If most starts occur with mains power available, the remedy may lie inside buildings. Either result is useful on an ordinary sunny day.</p></div>
+  <h2 id="method">Method and sources</h2>
+  <p class="note"><b>Power.</b> We checked 31 <a href="https://www.lesco.gov.pk/LoadSheddingShutdownSchedule">LESCO schedule PDFs</a> against the <a href="lesco-files.sha256">file hashes</a>. Four dates appear twice. We used one copy per date. Of 7,179 numbered rows, 165 say cancelled and two say “not availed”. The <a href="https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2028-11-2026.pdf#page=3">28 November summary</a> cancels the Model Town job, excluding another 23. We counted rows as printed despite gaps on 5 November and repeated numbers on 13 December. Repeat listings use distinct dates per circle and code within a division. Missing dates stay unknown.</p>
+  <p class="note"><b>Fuel and exhaust.</b> Litres = running sets × litres per hour × starts per day × minutes per start × days ÷ 60. Assume diesel weighs 0.85 kg/L. The EPA gives 19,300 Btu/lb and 0.31 lb of PM10 or 4.41 lb of NOx per million Btu. That gives 5.09 g and 72.35 g per litre respectively. Calculations use unrounded factors.</p>
+  <p class="note"><b>Air and mapping.</b> IQAir city and station figures and GFS mixing heights come from our <a href="https://hamarihawa.org/report/lahore-still-air-nov-2026/data.json">November archive</a>. Hours start at the time shown. The daily comparison uses IQAir’s displayed date, which appeared to run 5 am to 5 am on the day checked. Map data © OpenStreetMap contributors, ODbL. The <a href="data.json">evidence file</a> gives the boundaries, matching rules, source links, readings and assumptions.</p>
+</section>

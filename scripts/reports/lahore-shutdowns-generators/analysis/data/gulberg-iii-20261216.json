@@ -1,0 +1,14 @@
+{
+  "station": "Gulberg III",
+  "operator": "The Urban Unit",
+  "network": "AirGradient",
+  "sensor_type": "Small Sensor",
+  "source": "https://www.airgradient.com/map/pakistan/lahore/locations/gulberg-iii-9079949",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "timestamp_utc": "2026-12-16T15:43:40.000Z",
+  "timestamp_pkt": "2026-12-16T20:43:40+05:00",
+  "retrieved_pkt": "2026-12-16T20:44+05:00",
+  "pm25_ug_m3": 148.9,
+  "page_sha256": "61336dd58486bcf7d3725499ae68461b97cd480908d39c437c8831efda405865",
+  "excerpt": "<span class=\"v2-place-reading__measure\"><!--[-->PM<sub>2.5</sub>:<!--]--></span><span class=\"v2-place-reading__value\">148.9</span><span class=\"v2-place-reading__unit\">µg/m³</span></strong><!----><span class=\"ag-v2-world-timestamp\"><!--[--><span>Latest reading</span><span aria-hidden=\"true\">·</span><!--]--><button type=\"button\" aria-label=\"Latest reading: Just now\" aria-describedby=\"v-0-1-0\" aria-expanded=\"false\" aria-controls=\"v-0-1-0\"><time datetime=\"2026-12-16T15:43:40.000Z\">Just now</time>"
+}

@@ -1,0 +1,32 @@
+{
+ "title": "When Lahore loses power, what do generators emit?",
+ "slug": "lahore-shutdowns-generators",
+ "path": "/report/lahore-shutdowns-generators/",
+ "description": "How much particle pollution and nitrogen oxide pollution could diesel generators emit during power cuts in Gulberg? A model alongside LESCO schedules and hourly air readings.",
+ "date_published": "2026-12-19",
+ "abstract": "An office in Gulberg reports hearing generators start four to six times a day in all seasons. The duration and number in use are unknown. If 50 uncontrolled diesels each burn 40 litres per hour and run for one hour a day, generic US EPA factors imply about 10 kg of exhaust particles per day and 915 kg over 90 days. On 23 overlapping dates, planned Gulberg feeder counts had little linear association with citywide PM2.5. Observed air readings cannot isolate generator exhaust. Feeder switching times, generator logs and local monitoring could test the scenario.",
+ "inLanguage": [
+  "en",
+  "ur",
+  "hi"
+ ],
+ "translations": {
+  "ur": {
+   "title": "لاہور میں بجلی جاتی ہے تو جنریٹر فضا میں کیا چھوڑتے ہیں؟",
+   "description": "گلبرگ میں بجلی کی بندش کے دوران ڈیزل جنریٹر ذرات اور نائٹروجن آکسائیڈز کی کتنی آلودگی خارج کر سکتے ہیں؟ ایک ماڈل، لیسکو کے شیڈول اور ہوا کی گھنٹہ وار ریڈنگز کے ساتھ۔",
+   "abstract": "گلبرگ کے ایک دفتر کے مطابق وہاں ہر موسم میں دن میں چار سے چھ بار جنریٹر چلتے سنائی دیتے ہیں۔ وہ کتنی دیر چلتے ہیں اور کتنے استعمال میں ہیں، یہ معلوم نہیں۔ اگر اخراج پر قابو کے آلات کے بغیر 50 ڈیزل انجن ہر ایک 40 لیٹر فی گھنٹہ جلائیں اور روزانہ ایک گھنٹہ چلیں تو US EPA کے عمومی عوامل کے مطابق روزانہ تقریباً 10 کلوگرام اور 90 دن میں 915 کلوگرام دھوئیں کے ذرات بنتے ہیں۔ جن 23 تاریخوں کے دونوں ریکارڈ موجود ہیں ان میں گلبرگ کے طے شدہ فیڈروں کی تعداد کا پورے شہر کے PM2.5 سے خطی تعلق بہت کم تھا۔ ہوا کی ناپی گئی ریڈنگز سے جنریٹروں کے دھوئیں کو الگ نہیں کیا جا سکتا۔ فیڈروں کے سوئچنگ کے اوقات، جنریٹروں کے ریکارڈ اور مقامی نگرانی سے اس منظرنامے کو پرکھا جا سکتا ہے۔"
+  },
+  "hi": {
+   "title": "जब लाहौर की बिजली जाती है, तो जनरेटर हवा में क्या छोड़ते हैं?",
+   "description": "गुलबर्ग में बिजली कटौती के दौरान डीज़ल जनरेटर कणों और नाइट्रोजन ऑक्साइड का कितना प्रदूषण छोड़ सकते हैं? एक मॉडल, LESCO के शेड्यूल और हवा की घंटेवार रीडिंग के साथ।",
+   "abstract": "गुलबर्ग के एक दफ़्तर के मुताबिक़ वहाँ हर मौसम में दिन में चार से छह बार जनरेटर चालू होते सुनाई देते हैं। वे कितनी देर चलते हैं और कितने इस्तेमाल में हैं, यह मालूम नहीं। अगर बिना नियंत्रण वाले 50 डीज़ल जनरेटर हर एक 40 लीटर प्रति घंटा जलाएँ और रोज़ एक घंटा चलें, तो US EPA के सामान्य फ़ैक्टरों से रोज़ क़रीब 10 kg और 90 दिन में 915 kg धुएँ के कण बनते हैं। जिन 23 तारीख़ों के दोनों रिकॉर्ड थे, उन पर गुलबर्ग के तयशुदा फ़ीडरों की गिनती का पूरे शहर के PM2.5 से रैखिक संबंध बहुत कम था। हवा की देखी गई रीडिंग जनरेटरों के धुएँ को अलग नहीं कर सकतीं। फ़ीडरों के स्विचिंग के समय, जनरेटरों के लॉग और स्थानीय निगरानी से इस परिदृश्य को परखा जा सकता है।"
+  }
+ },
+ "scripts": [
+  "report.js"
+ ],
+ "styles": [
+  "report.css"
+ ],
+ "og_image": "/report/lahore-shutdowns-generators/share.jpg"
+}

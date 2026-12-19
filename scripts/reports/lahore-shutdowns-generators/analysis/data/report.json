@@ -1,0 +1,1943 @@
+{
+ "report": "When Lahore loses power, what do generators emit?",
+ "status": "unpublished English draft",
+ "version": "2026-12-16f",
+ "note": "All scenarios are hypothetical. IQAir data remain subject to original terms. No measured generator count, runtime or source contribution.",
+ "inputs": [
+  "Gulberg-sources.pdf",
+  "lesco-rows.csv",
+  "lesco-files.sha256",
+  "https://hamarihawa.org/report/lahore-still-air-nov-2026/data.json",
+  "https://hamarihawa.org/report/lahore-smog-sources/data.json"
+ ],
+ "evidence": [
+  {
+   "id": "starts",
+   "status": "firsthand",
+   "claim": "Starts heard in all seasons near one office between Guru Mangat Road and M.M. Alam Road",
+   "value": {
+    "starts_per_day": [
+     4,
+     6
+    ],
+    "average_duration_minutes": null,
+    "engines_running": null
+   },
+   "source": "Author's account, 16 December 2026",
+   "method": "Recollection without a dated log. Starts need not be distinct grid failures."
+  },
+  {
+   "id": "fuel",
+   "status": "specification",
+   "claim": "Standby diesel litres per hour, Cat DE250E0, 250 kVA, 50 Hz",
+   "value": {
+    "25": 18.3,
+    "50": 29.1,
+    "75": 40.3,
+    "100": 52.4
+   },
+   "source": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1614-",
+   "method": "Standby column by percent load, LEHE1614-04 p.1. Used only to choose a round fuel rate."
+  },
+  {
+   "id": "generator_rating",
+   "status": "scenario",
+   "claim": "Assumed standby rating and power if all 50 sets run together",
+   "value": {
+    "sets": 50,
+    "standby_kva_per_set": 250,
+    "rated_power_factor": 0.8,
+    "standby_kw_per_set": 200,
+    "load_pct": 75,
+    "assumed_kw_per_set": 150,
+    "simultaneous_mw": 7.5,
+    "rounded_litres_per_hour_per_set": 40
+   },
+   "source": [
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1614-",
+    "https://urbanunit.gov.pk/Download/publications/Files/8/2025/Environmental%20Industrial%20Mapping_21032025.pdf#page=38"
+   ],
+   "method": "Cat DE250E0 standby example. 250 kVA × 0.8 × 75% = 150 kW per set. 50 × 150 kW = 7.5 MW. Round 40.3 L/h to 40. The Urban Unit industrial survey does not establish typical Gulberg commercial generator sizes.",
+   "measured": false
+  },
+  {
+   "id": "factors",
+   "status": "reference",
+   "claim": "Uncontrolled diesel engines up to 600 hp. Generic PM10 and NOx factors, rating D.",
+   "value": {
+    "source": "https://www.epa.gov/sites/default/files/2020-10/documents/c03s03.pdf#page=6",
+    "table": "AP-42 Table 3.3-1, rating D, not model-specific or ambient concentrations",
+    "assumed_kg_per_litre": 0.85,
+    "btu_per_lb": 19300,
+    "lb_per_million_btu": {
+     "PM10": 0.31,
+     "NOx": 4.41
+    },
+    "kg_per_100_litres": {
+     "PM10": 0.508555,
+     "NOx": 7.234605
+    }
+   },
+   "source": "https://www.epa.gov/sites/default/files/2020-10/documents/c03s03.pdf#page=6",
+   "method": "kg per litre = assumed density (kg/L) × 19,300 Btu/lb × factor (lb per million Btu) / 1e6. Pound conversions cancel. Footnote b assumes all PM is at most 1 micron. No local PM2.5 fraction measured."
+  },
+  {
+   "id": "diesel_price",
+   "status": "official_price",
+   "claim": "Pakistan high-speed diesel ex-depot price effective 16 December 2026",
+   "value": {
+    "pkr_per_litre": 319,
+    "effective_date": "2026-12-16"
+   },
+   "source": [
+    "https://ogra.org.pk/download/19260?lang=en",
+    "https://www.dawn.com/news/2051441/govt-cuts-diesel-rate-by-rs4-per-litre-petrol-price-unchanged"
+   ],
+   "method": "OGRA release of 15 Dec, p. 1, HSD row. Used as a benchmark only. Use one fixed price for all periods. Gross diesel expenditure excludes generator upkeep and replacement grid power. Actual purchases and customer charges are unknown."
+  },
+  {
+   "id": "one_hour",
+   "status": "scenario",
+   "claim": "One continuous hour for different group sizes",
+   "value": [
+    {
+     "sets": 1,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 60,
+     "active_days": 1,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 1.0,
+     "diesel_litres": 40.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 12760.0,
+     "PM10_kg": 0.203422,
+     "NOx_kg": 2.893842
+    },
+    {
+     "sets": 10,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 60,
+     "active_days": 1,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 1.0,
+     "diesel_litres": 400.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 127600.0,
+     "PM10_kg": 2.03422,
+     "NOx_kg": 28.93842
+    },
+    {
+     "sets": 25,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 60,
+     "active_days": 1,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 1.0,
+     "diesel_litres": 1000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 319000.0,
+     "PM10_kg": 5.08555,
+     "NOx_kg": 72.34605
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 60,
+     "active_days": 1,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 1.0,
+     "diesel_litres": 2000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 638000.0,
+     "PM10_kg": 10.1711,
+     "NOx_kg": 144.6921
+    },
+    {
+     "sets": 100,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 60,
+     "active_days": 1,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 1.0,
+     "diesel_litres": 4000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 1276000.0,
+     "PM10_kg": 20.3422,
+     "NOx_kg": 289.3842
+    }
+   ],
+   "source": [
+    "starts",
+    "fuel",
+    "generator_rating",
+    "factors",
+    "diesel_price"
+   ],
+   "method": "L = engines × L/h × starts per day × minutes per run × active days / 60. Multiply by PKR/L for diesel spend and by kg/L for each pollutant. Constant fuel rate. No additional startup effect or atmospheric model.",
+   "place": "Illustrative Gulberg II group, Lahore",
+   "measured": false
+  },
+  {
+   "id": "accumulation",
+   "status": "scenario",
+   "claim": "Five 12-minute runs per active day, 50 sets",
+   "value": [
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 1,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 1.0,
+     "diesel_litres": 2000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 638000.0,
+     "PM10_kg": 10.1711,
+     "NOx_kg": 144.6921
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 7,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 7.0,
+     "diesel_litres": 14000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 4466000.0,
+     "PM10_kg": 71.1977,
+     "NOx_kg": 1012.8447
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 30,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 30.0,
+     "diesel_litres": 60000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 19140000.0,
+     "PM10_kg": 305.133,
+     "NOx_kg": 4340.763
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 60,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 60.0,
+     "diesel_litres": 120000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 38280000.0,
+     "PM10_kg": 610.266,
+     "NOx_kg": 8681.526
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 90.0,
+     "diesel_litres": 180000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 57420000.0,
+     "PM10_kg": 915.399,
+     "NOx_kg": 13022.289
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 365,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 365.0,
+     "diesel_litres": 730000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 232870000.0,
+     "PM10_kg": 3712.4515,
+     "NOx_kg": 52812.6165
+    }
+   ],
+   "source": [
+    "starts",
+    "fuel",
+    "generator_rating",
+    "factors",
+    "diesel_price"
+   ],
+   "method": "L = engines × L/h × starts per day × minutes per run × active days / 60. Multiply by PKR/L for diesel spend and by kg/L for each pollutant. Constant fuel rate. No additional startup effect or atmospheric model.",
+   "place": "Illustrative Gulberg II group, Lahore",
+   "measured": false
+  },
+  {
+   "id": "fuel_precision",
+   "status": "scenario",
+   "claim": "Using the original 75% standby fuel rate for all 90 days",
+   "value": [
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40.3,
+     "hours_per_set": 90.0,
+     "diesel_litres": 181350.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 57850650.0,
+     "PM10_kg": 922.264492,
+     "NOx_kg": 13119.956167
+    }
+   ],
+   "source": [
+    "starts",
+    "fuel",
+    "generator_rating",
+    "factors",
+    "diesel_price"
+   ],
+   "method": "L = engines × L/h × starts per day × minutes per run × active days / 60. Multiply by PKR/L for diesel spend and by kg/L for each pollutant. Constant fuel rate. No additional startup effect or atmospheric model.",
+   "place": "Illustrative Gulberg II group, Lahore",
+   "measured": false
+  },
+  {
+   "id": "one_business",
+   "status": "scenario",
+   "claim": "One generator over a 30-day month. The fraction passed to customers is unknown.",
+   "value": [
+    {
+     "sets": 1,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 30,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 30.0,
+     "diesel_litres": 1200.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 382800.0,
+     "PM10_kg": 6.10266,
+     "NOx_kg": 86.81526
+    }
+   ],
+   "source": [
+    "starts",
+    "fuel",
+    "generator_rating",
+    "factors",
+    "diesel_price"
+   ],
+   "method": "L = engines × L/h × starts per day × minutes per run × active days / 60. Multiply by PKR/L for diesel spend and by kg/L for each pollutant. Constant fuel rate. No additional startup effect or atmospheric model.",
+   "place": "Illustrative Gulberg II group, Lahore",
+   "measured": false
+  },
+  {
+   "id": "duration",
+   "status": "scenario",
+   "claim": "Alternative start frequencies and durations across 90 active days",
+   "value": [
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 4,
+     "minutes_per_start": 5,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 30.0,
+     "diesel_litres": 60000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 19140000.0,
+     "PM10_kg": 305.133,
+     "NOx_kg": 4340.763
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 5,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 37.5,
+     "diesel_litres": 75000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 23925000.0,
+     "PM10_kg": 381.41625,
+     "NOx_kg": 5425.95375
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 6,
+     "minutes_per_start": 5,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 45.0,
+     "diesel_litres": 90000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 28710000.0,
+     "PM10_kg": 457.6995,
+     "NOx_kg": 6511.1445
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 4,
+     "minutes_per_start": 12,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 72.0,
+     "diesel_litres": 144000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 45936000.0,
+     "PM10_kg": 732.3192,
+     "NOx_kg": 10417.8312
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 90.0,
+     "diesel_litres": 180000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 57420000.0,
+     "PM10_kg": 915.399,
+     "NOx_kg": 13022.289
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 6,
+     "minutes_per_start": 12,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 108.0,
+     "diesel_litres": 216000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 68904000.0,
+     "PM10_kg": 1098.4788,
+     "NOx_kg": 15626.7468
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 4,
+     "minutes_per_start": 15,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 90.0,
+     "diesel_litres": 180000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 57420000.0,
+     "PM10_kg": 915.399,
+     "NOx_kg": 13022.289
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 15,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 112.5,
+     "diesel_litres": 225000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 71775000.0,
+     "PM10_kg": 1144.24875,
+     "NOx_kg": 16277.86125
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 6,
+     "minutes_per_start": 15,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 135.0,
+     "diesel_litres": 270000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 86130000.0,
+     "PM10_kg": 1373.0985,
+     "NOx_kg": 19533.4335
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 4,
+     "minutes_per_start": 60,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 360.0,
+     "diesel_litres": 720000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 229680000.0,
+     "PM10_kg": 3661.596,
+     "NOx_kg": 52089.156
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 60,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 450.0,
+     "diesel_litres": 900000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 287100000.0,
+     "PM10_kg": 4576.995,
+     "NOx_kg": 65111.445
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 6,
+     "minutes_per_start": 60,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 540.0,
+     "diesel_litres": 1080000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 344520000.0,
+     "PM10_kg": 5492.394,
+     "NOx_kg": 78133.734
+    }
+   ],
+   "source": [
+    "starts",
+    "fuel",
+    "generator_rating",
+    "factors",
+    "diesel_price"
+   ],
+   "method": "L = engines × L/h × starts per day × minutes per run × active days / 60. Multiply by PKR/L for diesel spend and by kg/L for each pollutant. Constant fuel rate. No additional startup effect or atmospheric model.",
+   "place": "Illustrative Gulberg II group, Lahore",
+   "measured": false
+  },
+  {
+   "id": "alternatives",
+   "status": "scenario",
+   "claim": "Shorter runtime, fewer sets, lighter load and a long scheduled window",
+   "value": [
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 30,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 45.0,
+     "diesel_litres": 90000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 28710000.0,
+     "PM10_kg": 457.6995,
+     "NOx_kg": 6511.1445
+    },
+    {
+     "sets": 10,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 90.0,
+     "diesel_litres": 36000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 11484000.0,
+     "PM10_kg": 183.0798,
+     "NOx_kg": 2604.4578
+    },
+    {
+     "sets": 25,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 90.0,
+     "diesel_litres": 90000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 28710000.0,
+     "PM10_kg": 457.6995,
+     "NOx_kg": 6511.1445
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 5,
+     "minutes_per_start": 12,
+     "active_days": 90,
+     "litres_per_hour_per_set": 29.1,
+     "hours_per_set": 90.0,
+     "diesel_litres": 130950.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 41773050.0,
+     "PM10_kg": 665.952772,
+     "NOx_kg": 9473.715248
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 300,
+     "active_days": 1,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 5.0,
+     "diesel_litres": 10000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 3190000.0,
+     "PM10_kg": 50.8555,
+     "NOx_kg": 723.4605
+    }
+   ],
+   "source": [
+    "starts",
+    "fuel",
+    "generator_rating",
+    "factors",
+    "diesel_price"
+   ],
+   "method": "L = engines × L/h × starts per day × minutes per run × active days / 60. Multiply by PKR/L for diesel spend and by kg/L for each pollutant. Constant fuel rate. No additional startup effect or atmospheric model.",
+   "place": "Illustrative Gulberg II group, Lahore",
+   "measured": false
+  },
+  {
+   "id": "inventory",
+   "status": "inventory",
+   "claim": "Lahore emissions inventory, reported tons, treated as metric, based on 2021 inputs. Commercial covers several fuel uses.",
+   "value": {
+    "PM2.5": {
+     "commercial": 1,
+     "transport": 397,
+     "all": 1120
+    },
+    "NOx": {
+     "commercial": 142,
+     "all": 6330
+    }
+   },
+   "source": "https://urbanunit.gov.pk/Download/publications/Files/8/2023/Emission%20Inventory%20of%20Lahore%202023.pdf#page=41",
+   "method": "Table 3, printed totals. Gas oil discussion on following page. PDF p. 56 dates the inputs. The six PM2.5 figures sum to 1,119 versus a printed 1,120. Whole-ton figures limit precision."
+  },
+  {
+   "id": "inventory_check",
+   "status": "scenario",
+   "claim": "Runtime at which model PM would equal the printed commercial tonne if all model PM falls below 2.5 microns",
+   "value": {
+    "hours_per_set": 98.31778273736371,
+    "sets": 50
+   },
+   "source": [
+    "one_hour",
+    "inventory"
+   ],
+   "method": "1000 kg divided by scenario kg/h. Scale check only. No estimate of missing mass or source share."
+  },
+  {
+   "id": "industry",
+   "status": "survey",
+   "claim": "Industrial mapping in Lahore Division",
+   "value": {
+    "sites": 7475,
+    "districts": 4,
+    "diesel_pct_of_generators": 99
+   },
+   "source": "https://urbanunit.gov.pk/Download/publications/Files/8/2025/Environmental%20Industrial%20Mapping_21032025.pdf#page=39",
+   "method": "Urban Unit, industrial mapping summary and figure 25. Industrial sites only."
+  },
+  {
+   "id": "map",
+   "status": "map",
+   "claim": "Selected map features inside the author's Gulberg II rectangle",
+   "value": {
+    "box": {
+     "south": 31.5185,
+     "north": 31.53,
+     "west": 74.342,
+     "east": 74.3575
+    },
+    "as_of": "2026-12-16T11:55:50Z",
+    "features": 229,
+    "by_kind": {
+     "malls and plazas": 13,
+     "restaurants and cafes": 63,
+     "shops": 36,
+     "other named buildings": 15,
+     "offices and commercial buildings": 82,
+     "banks": 10,
+     "hotels and guest houses": 6,
+     "schools and colleges": 3,
+     "hospitals and clinics": 1
+    }
+   },
+   "source": "OpenStreetMap contributors, ODbL, via Overpass, 16 Dec 2026. https://www.openstreetmap.org/",
+   "method": "Selected tags in osm-gulberg2-box.json. Match lower-case name and coordinates rounded to 3 decimals, using feature ID if unnamed. Occupants and buildings can overlap. No generator count."
+  },
+  {
+   "id": "lesco_dates",
+   "status": "schedule",
+   "claim": "LESCO approved lists, dates",
+   "value": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-31",
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-05",
+    "2026-11-07",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "source": [
+    "lesco-rows.csv",
+    "lesco-files.sha256"
+   ],
+   "method": "26 Oct to 16 Dec 2026. One version per date. Exclude cancelled, not availed and Model Town group cancellation on Nov 28 from retained entries. All service areas unless filtered. Source URLs and SHA-256 in lesco_source_files."
+  },
+  {
+   "id": "lesco_missing_dates",
+   "status": "schedule",
+   "claim": "LESCO approved lists, missing dates",
+   "value": [
+    "2026-10-30",
+    "2026-11-04",
+    "2026-11-06",
+    "2026-11-08",
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-27",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "source": [
+    "lesco-rows.csv",
+    "lesco-files.sha256"
+   ],
+   "method": "26 Oct to 16 Dec 2026. One version per date. Exclude cancelled, not availed and Model Town group cancellation on Nov 28 from retained entries. All service areas unless filtered. Source URLs and SHA-256 in lesco_source_files."
+  },
+  {
+   "id": "lesco_status",
+   "status": "schedule",
+   "claim": "LESCO approved lists, status",
+   "value": {
+    "listed": 6989,
+    "cancelled": 165,
+    "not availed": 2,
+    "group cancellation": 23
+   },
+   "source": [
+    "lesco-rows.csv",
+    "lesco-files.sha256"
+   ],
+   "method": "26 Oct to 16 Dec 2026. One version per date. Exclude cancelled, not availed and Model Town group cancellation on Nov 28 from retained entries. All service areas unless filtered. Source URLs and SHA-256 in lesco_source_files."
+  },
+  {
+   "id": "lesco_windows",
+   "status": "schedule",
+   "claim": "LESCO approved lists, windows",
+   "value": {
+    "0900-1400": 6517,
+    "0900-1300": 13,
+    "1000-1500": 413,
+    "0900-1200": 9,
+    "1300-1800": 18,
+    "0900-1100": 5,
+    "1000-1400": 14
+   },
+   "source": [
+    "lesco-rows.csv",
+    "lesco-files.sha256"
+   ],
+   "method": "26 Oct to 16 Dec 2026. One version per date. Exclude cancelled, not availed and Model Town group cancellation on Nov 28 from retained entries. All service areas unless filtered. Source URLs and SHA-256 in lesco_source_files."
+  },
+  {
+   "id": "lesco_divisions",
+   "status": "schedule",
+   "claim": "LESCO approved lists, divisions",
+   "value": {
+    "GULBERG": {
+     "listed": 90,
+     "repeated": 62,
+     "pct": 69,
+     "feeder_dates": 185
+    },
+    "DEFENCE DIV": {
+     "listed": 26,
+     "repeated": 15,
+     "pct": 58,
+     "feeder_dates": 54
+    },
+    "DEFENCE EAST": {
+     "listed": 123,
+     "repeated": 26,
+     "pct": 21,
+     "feeder_dates": 165
+    }
+   },
+   "source": [
+    "lesco-rows.csv",
+    "lesco-files.sha256"
+   ],
+   "method": "Circle plus feeder code within the printed division, counted once per distinct date. Only listed feeders enter the denominator."
+  },
+  {
+   "id": "lesco_named_feeders",
+   "status": "schedule",
+   "claim": "LESCO approved lists, named feeders",
+   "value": [
+    {
+     "date": "2026-11-19",
+     "sr": "145",
+     "cir": "5",
+     "division": "GULBERG",
+     "subdivision": "LIBERTY",
+     "category": "Commercial Dominated",
+     "code": "17513",
+     "feeder": "M.M.Alam Road",
+     "grid": "132 KV Rehman Park",
+     "start": "0900",
+     "end": "1400",
+     "status": "listed",
+     "file": "APPROVED SHUT DOWN ON 19-11-2026.pdf",
+     "page": "7",
+     "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2019-11-2026.pdf#page=7"
+    },
+    {
+     "date": "2026-11-26",
+     "sr": "161",
+     "cir": "5",
+     "division": "GULBERG",
+     "subdivision": "LIBERTY",
+     "category": "Domestic Urban",
+     "code": "17522",
+     "feeder": "Gurumangat Road",
+     "grid": "132 KV Rehman Park",
+     "start": "0900",
+     "end": "1400",
+     "status": "listed",
+     "file": "APPROVED SHUT DOWN ON 26-11-2026.pdf",
+     "page": "7",
+     "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2026-11-2026.pdf#page=7"
+    },
+    {
+     "date": "2026-11-28",
+     "sr": "28",
+     "cir": "5",
+     "division": "GULBERG",
+     "subdivision": "LIBERTY",
+     "category": "Commercial Dominated",
+     "code": "17513",
+     "feeder": "M.M.Alam Road",
+     "grid": "132 KV Rehman Park",
+     "start": "0900",
+     "end": "1100",
+     "status": "listed",
+     "file": "APPROVED SHUT DOWN ON 28-11-2026.pdf",
+     "page": "2",
+     "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2028-11-2026.pdf#page=2"
+    },
+    {
+     "date": "2026-12-13",
+     "sr": "85",
+     "cir": "5",
+     "division": "GULBERG",
+     "subdivision": "LIBERTY",
+     "category": "Commercial Dominated",
+     "code": "17513",
+     "feeder": "M.M.Alam Road",
+     "grid": "132KV Rehman Park",
+     "start": "0900",
+     "end": "1400",
+     "status": "listed",
+     "file": "APPROVED SHUT DOWN ON 13-14 AND 15-12-2026.pdf",
+     "page": "5",
+     "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2013-14%20AND%2015-12-2026.pdf#page=5"
+    },
+    {
+     "date": "2026-12-13",
+     "sr": "89",
+     "cir": "5",
+     "division": "GULBERG",
+     "subdivision": "LIBERTY",
+     "category": "Domestic Urban",
+     "code": "17522",
+     "feeder": "Gurumangat Road",
+     "grid": "132KV Rehman Park",
+     "start": "0900",
+     "end": "1400",
+     "status": "listed",
+     "file": "APPROVED SHUT DOWN ON 13-14 AND 15-12-2026.pdf",
+     "page": "6",
+     "source": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2013-14%20AND%2015-12-2026.pdf#page=6"
+    }
+   ],
+   "source": [
+    "lesco-rows.csv",
+    "lesco-files.sha256"
+   ],
+   "method": "26 Oct to 16 Dec 2026. One version per date. Exclude cancelled, not availed and Model Town group cancellation on Nov 28 from retained entries. All service areas unless filtered. Source URLs and SHA-256 in lesco_source_files."
+  },
+  {
+   "id": "lesco_source_files",
+   "status": "schedule",
+   "claim": "LESCO approved lists, source files",
+   "value": [
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2001-02%20AND%2003-12-2026.pdf",
+     "sha256": "5e2b290e7b306bce88389fe900d7d6dca7e0beb8d49dbb41f3fde72be10ed9d4",
+     "selected_dates": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2001-11-2026.pdf",
+     "sha256": "92c0ba793a9d672a4f9e7eae672472f5838ffb7f7dc985575a23ea40f48c094d",
+     "selected_dates": [
+      "2026-11-01"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2001-12-2026.pdf",
+     "sha256": "72f97ad455aa0071ed1222b0c21c0c79b44bd3476885b4d4ecd30ef136c1aa37",
+     "selected_dates": []
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2002-11-2026.pdf",
+     "sha256": "0cf4f293e6a8f159c0c97fb094d45a35018478a52bc420f8525cda679b5874ea",
+     "selected_dates": [
+      "2026-11-02"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2003-11-2026.pdf",
+     "sha256": "f7e78748441b431ce297070e25f9ee39957825e83dce7567524d449550a59ceb",
+     "selected_dates": [
+      "2026-11-03"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2005-11-2026.pdf",
+     "sha256": "92115b9c335ce4caefb219d82cea20773bb69131c3fb9f51a8353c136e121c18",
+     "selected_dates": [
+      "2026-11-05"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2007-08%20AND%2009-12-2026.pdf",
+     "sha256": "7ab8c6b44f61f308d436fd2cde8ce066b3c1897dcb76c2c621092a63c6b297e0",
+     "selected_dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2007-11-2026.pdf",
+     "sha256": "c31e477d3219d9f81f4dafb403a6e390b9c89b1fc3332b25aa1bfcf234e2e596",
+     "selected_dates": [
+      "2026-11-07"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2008-09%20AND%2010-12-2026.pdf",
+     "sha256": "21c1867e63b2c28a5f2c846163f1634998a975cb19454968f0d8c1334d5e67c3",
+     "selected_dates": [
+      "2026-12-10"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2009-11-2026.pdf",
+     "sha256": "74f3c848a400b56e111c638cd80e5ca5569a500c2f0d5124060f72208d30769e",
+     "selected_dates": [
+      "2026-11-09"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2010-11-2026.pdf",
+     "sha256": "e0b9b1477911a5312feb08986b09f211048b9c7ebb190f57d39cb683e9ff8fe7",
+     "selected_dates": [
+      "2026-11-10"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2011-11-2026.pdf",
+     "sha256": "663c6b54ff4597da8204becbdba70572201cfea44f32f88b7b414506df5adf3d",
+     "selected_dates": [
+      "2026-11-11"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2012-11-2026.pdf",
+     "sha256": "34a8a840f8f22f948efbea52c23105f5fe4fe9d6f2486b75750b0e172afd6263",
+     "selected_dates": [
+      "2026-11-12"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2013-14%20AND%2015-12-2026.pdf",
+     "sha256": "fa0ad9e0e6cdadeaef6e873e60f8749561730c7f5d69d481de31026276e3bad1",
+     "selected_dates": [
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2014-15%20AND%2016-11-2026.pdf",
+     "sha256": "fafa4d8ac1b5f1994514a2f1220da51fe319438a9f67106e1d3e83cc854a3d4e",
+     "selected_dates": [
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2015-16%20AND%2017-12-2026.pdf",
+     "sha256": "b6ecb695075f9aad73721274aa01a622d7b4d134bbe743da70dbf324a9f1fa82",
+     "selected_dates": [
+      "2026-12-16"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2017-11-2026.pdf",
+     "sha256": "7c0fac229e21f230c975c4ca01b4c1deef03c0cf2eec2aae291e8d0f7163bcc4",
+     "selected_dates": [
+      "2026-11-17"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2018-11-2026.pdf",
+     "sha256": "6fe1d17e3c6e0cef70d26f5c6bee7771586b08ab973cf6f04eead824a6318f36",
+     "selected_dates": [
+      "2026-11-18"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2019-11-2026.pdf",
+     "sha256": "c99e32b11ce5469cbbfcc9aeae7b74d5b193392a9595f5d171c1ccd966319bf2",
+     "selected_dates": [
+      "2026-11-19"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2021-22%20AND%2023-11-2026.pdf",
+     "sha256": "abe9b5a6f018f159f55be2e7b9083aa996e0250853ef7618618deab6a72be007",
+     "selected_dates": [
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2024-11-2026.pdf",
+     "sha256": "846d2b0e98c8e0596414465d93cace32ad0c226f4a9053aac686fc973b051807",
+     "selected_dates": [
+      "2026-11-24"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2025-11-2026.pdf",
+     "sha256": "3a3217c36cfd4b15697d3407f617bef60c8649608f3f31300ea4a11f049151b1",
+     "selected_dates": [
+      "2026-11-25"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2026-10-2026.pdf",
+     "sha256": "e133f5e409cbb5a232d547da27bfe0d9741a13266a08cf5b949010d8aa30db86",
+     "selected_dates": [
+      "2026-10-26"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2026-11-2026.pdf",
+     "sha256": "af566952fab90f7c40f680d88caaab293332b3a3cd4d2eb59b34f5500948b6b6",
+     "selected_dates": [
+      "2026-11-26"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2027-10-2026.pdf",
+     "sha256": "3475564746d8f36348d19ee7bf2e377aa871fe6e85a5f44eba8a48788fa7944a",
+     "selected_dates": [
+      "2026-10-27"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2028-10-2026.pdf",
+     "sha256": "544bfec6417935945aa9bc9bc08dd1604f4184b6016e011b2378040fa77cb80f",
+     "selected_dates": [
+      "2026-10-28"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2028-11-2026.pdf",
+     "sha256": "9b646d3b07a7e0f805910ab32c70cd4943241942f886e29c8303a7285c0e932d",
+     "selected_dates": [
+      "2026-11-28"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2029-10-2026.pdf",
+     "sha256": "55e0aacd8ba63ae3f653a127fbab182fba3f876ed27a3a4a5d48ba619ede77ef",
+     "selected_dates": [
+      "2026-10-29"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2029-11-2026.pdf",
+     "sha256": "dc4d812878908f04dda5abed1c6dc087affe72b0602ead3524650cb13298b904",
+     "selected_dates": [
+      "2026-11-29"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2030-11-2026.pdf",
+     "sha256": "01602c5f507296a314c17fd2e7bb12136155b4f2a0c5e93a714f3a2c0019a15e",
+     "selected_dates": [
+      "2026-11-30"
+     ]
+    },
+    {
+     "url": "https://www.lesco.gov.pk/Notice_files/SDLS/APPROVED%20SHUT%20DOWN%20ON%2031-10-2026.pdf",
+     "sha256": "129724a28a290bc4fe56dd19c54707d74fb88de403d3bd11af7b9901b98a1348",
+     "selected_dates": [
+      "2026-10-31"
+     ]
+    }
+   ],
+   "source": [
+    "lesco-rows.csv",
+    "lesco-files.sha256"
+   ],
+   "method": "26 Oct to 16 Dec 2026. One version per date. Exclude cancelled, not availed and Model Town group cancellation on Nov 28 from retained entries. All service areas unless filtered. Source URLs and SHA-256 in lesco_source_files."
+  },
+  {
+   "id": "lesco_summary",
+   "status": "schedule",
+   "claim": "All service areas, scheduled entries only",
+   "value": {
+    "numbered": 7179,
+    "calendar_days": 52,
+    "days_found": 40,
+    "common_window_percent": 93.2,
+    "gulberg_distinct_feeders_by_day": {
+     "2026-10-26": 1,
+     "2026-10-27": 4,
+     "2026-10-28": 3,
+     "2026-10-29": 1,
+     "2026-10-31": 0,
+     "2026-11-01": 0,
+     "2026-11-02": 1,
+     "2026-11-03": 2,
+     "2026-11-05": 2,
+     "2026-11-07": 0,
+     "2026-11-09": 3,
+     "2026-11-10": 5,
+     "2026-11-11": 4,
+     "2026-11-12": 2,
+     "2026-11-14": 8,
+     "2026-11-15": 16,
+     "2026-11-16": 0,
+     "2026-11-17": 2,
+     "2026-11-18": 1,
+     "2026-11-19": 3,
+     "2026-11-21": 0,
+     "2026-11-22": 37,
+     "2026-11-23": 8,
+     "2026-11-24": 2,
+     "2026-11-25": 1,
+     "2026-11-26": 3,
+     "2026-11-28": 5,
+     "2026-11-29": 1,
+     "2026-11-30": 1,
+     "2026-12-01": 0,
+     "2026-12-02": 2,
+     "2026-12-03": 1,
+     "2026-12-07": 3,
+     "2026-12-08": 16,
+     "2026-12-09": 5,
+     "2026-12-10": 2,
+     "2026-12-13": 24,
+     "2026-12-14": 1,
+     "2026-12-15": 14,
+     "2026-12-16": 1
+    },
+    "nov28_gulberg": [
+     {
+      "date": "2026-11-28",
+      "sr": "28",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Commercial Dominated",
+      "code": "17513",
+      "feeder": "M.M.Alam Road",
+      "grid": "132 KV Rehman Park",
+      "start": "0900",
+      "end": "1100",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 28-11-2026.pdf",
+      "page": "2"
+     },
+     {
+      "date": "2026-11-28",
+      "sr": "29",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Commercial Independent",
+      "code": "17533",
+      "feeder": "Pace Tower",
+      "grid": "132 KV Rehman Park",
+      "start": "0900",
+      "end": "1100",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 28-11-2026.pdf",
+      "page": "2"
+     },
+     {
+      "date": "2026-11-28",
+      "sr": "30",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "GULBERG",
+      "category": "Commercial Independent",
+      "code": "17534",
+      "feeder": "Imperieum Hospitallity",
+      "grid": "132 KV Rehman Park",
+      "start": "0900",
+      "end": "1100",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 28-11-2026.pdf",
+      "page": "2"
+     },
+     {
+      "date": "2026-11-28",
+      "sr": "31",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Commercial Independent",
+      "code": "17536",
+      "feeder": "XINHUA MALL",
+      "grid": "132 KV Rehman Park",
+      "start": "0900",
+      "end": "1100",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 28-11-2026.pdf",
+      "page": "2"
+     },
+     {
+      "date": "2026-11-28",
+      "sr": "32",
+      "cir": "5",
+      "division": "GULBERG",
+      "subdivision": "LIBERTY",
+      "category": "Commercial Independent",
+      "code": "17535",
+      "feeder": "VINTAGE PRINTER",
+      "grid": "132 KV Rehman Park",
+      "start": "0900",
+      "end": "1100",
+      "status": "listed",
+      "file": "APPROVED SHUT DOWN ON 28-11-2026.pdf",
+      "page": "2"
+     }
+    ]
+   },
+   "source": "lesco-rows.csv",
+   "method": "Count entries and, separately, unique listed circle/code pairs within Gulberg per day."
+  },
+  {
+   "id": "season",
+   "status": "reanalysis",
+   "claim": "ERA5 boundary-layer height and 10 m wind at central Lahore, monthly means 2019-2025",
+   "value": {
+    "1": 224,
+    "2": 298,
+    "3": 408,
+    "4": 688,
+    "5": 858,
+    "6": 825,
+    "7": 529,
+    "8": 477,
+    "9": 451,
+    "10": 399,
+    "11": 262,
+    "12": 191
+   },
+   "source": "https://hamarihawa.org/report/lahore-smog-sources/data.json",
+   "method": "ERA5 via Open-Meteo archive API (models=era5), hourly, 31.55 N 74.34 E. Mean boundary-layer height in metres by calendar month, all hours."
+  },
+  {
+   "id": "paired_days",
+   "status": "association",
+   "claim": "Gulberg daily planned feeder counts against Lahore daily PM2.5",
+   "value": {
+    "n": 23,
+    "pearson_r": -0.04321999155085422,
+    "points": [
+     {
+      "date": "2026-10-31",
+      "listed": 0,
+      "pm25_ug_m3": 188.4
+     },
+     {
+      "date": "2026-11-01",
+      "listed": 0,
+      "pm25_ug_m3": 220.6
+     },
+     {
+      "date": "2026-11-02",
+      "listed": 1,
+      "pm25_ug_m3": 283.2
+     },
+     {
+      "date": "2026-11-03",
+      "listed": 2,
+      "pm25_ug_m3": 194
+     },
+     {
+      "date": "2026-11-05",
+      "listed": 2,
+      "pm25_ug_m3": 201
+     },
+     {
+      "date": "2026-11-07",
+      "listed": 0,
+      "pm25_ug_m3": 133.1
+     },
+     {
+      "date": "2026-11-09",
+      "listed": 3,
+      "pm25_ug_m3": 211.1
+     },
+     {
+      "date": "2026-11-10",
+      "listed": 5,
+      "pm25_ug_m3": 206.2
+     },
+     {
+      "date": "2026-11-11",
+      "listed": 4,
+      "pm25_ug_m3": 227.9
+     },
+     {
+      "date": "2026-11-12",
+      "listed": 2,
+      "pm25_ug_m3": 201.7
+     },
+     {
+      "date": "2026-11-14",
+      "listed": 8,
+      "pm25_ug_m3": 143.4
+     },
+     {
+      "date": "2026-11-15",
+      "listed": 16,
+      "pm25_ug_m3": 142.8
+     },
+     {
+      "date": "2026-11-16",
+      "listed": 0,
+      "pm25_ug_m3": 139.1
+     },
+     {
+      "date": "2026-11-17",
+      "listed": 2,
+      "pm25_ug_m3": 127.4
+     },
+     {
+      "date": "2026-11-18",
+      "listed": 1,
+      "pm25_ug_m3": 161.7
+     },
+     {
+      "date": "2026-11-19",
+      "listed": 3,
+      "pm25_ug_m3": 171.6
+     },
+     {
+      "date": "2026-11-21",
+      "listed": 0,
+      "pm25_ug_m3": 226.4
+     },
+     {
+      "date": "2026-11-22",
+      "listed": 37,
+      "pm25_ug_m3": 199.3
+     },
+     {
+      "date": "2026-11-23",
+      "listed": 8,
+      "pm25_ug_m3": 166
+     },
+     {
+      "date": "2026-11-24",
+      "listed": 2,
+      "pm25_ug_m3": 146.1
+     },
+     {
+      "date": "2026-11-25",
+      "listed": 1,
+      "pm25_ug_m3": 184.5
+     },
+     {
+      "date": "2026-11-26",
+      "listed": 3,
+      "pm25_ug_m3": 202.7
+     },
+     {
+      "date": "2026-11-28",
+      "listed": 5,
+      "pm25_ug_m3": 255.3
+     }
+    ]
+   },
+   "source": [
+    "lesco_summary",
+    "https://hamarihawa.org/report/lahore-still-air-nov-2026/data.json"
+   ],
+   "method": "Same date, intersection only. Pearson correlation. Zero only when a list exists but Gulberg has no retained entry. IQAir day appears to run 05:00–05:00 PKT on the date checked. No weather adjustment or inference of causation."
+  },
+  {
+   "id": "hourly",
+   "status": "observation_and_model",
+   "claim": "Hourly PM2.5 (µg/m³) alongside GFS mixing height (m)",
+   "value": {
+    "operators": {
+     "kickstart-mm-alam": "Kickstart Coworking Spaces",
+     "gurumangat-rd-b-lhe": "Pakistan Air Quality Initiative",
+     "gulberg-iii-lahore": "Punjab Environmental Protection Agency"
+    },
+    "hours": [
+     {
+      "time_pkt": "2026-11-28 07:00",
+      "lahore": 279.9,
+      "mixing_height_m": 15,
+      "kickstart-mm-alam": 319,
+      "gurumangat-rd-b-lhe": null,
+      "gulberg-iii-lahore": 135
+     },
+     {
+      "time_pkt": "2026-11-28 08:00",
+      "lahore": 275.9,
+      "mixing_height_m": 55,
+      "kickstart-mm-alam": 307,
+      "gurumangat-rd-b-lhe": null,
+      "gulberg-iii-lahore": 157.5
+     },
+     {
+      "time_pkt": "2026-11-28 09:00",
+      "lahore": 253,
+      "mixing_height_m": 190,
+      "kickstart-mm-alam": 300,
+      "gurumangat-rd-b-lhe": 340,
+      "gulberg-iii-lahore": 161.8
+     },
+     {
+      "time_pkt": "2026-11-28 10:00",
+      "lahore": 238,
+      "mixing_height_m": 345,
+      "kickstart-mm-alam": 273,
+      "gurumangat-rd-b-lhe": 239,
+      "gulberg-iii-lahore": 156.6
+     },
+     {
+      "time_pkt": "2026-11-28 11:00",
+      "lahore": 213.3,
+      "mixing_height_m": 525,
+      "kickstart-mm-alam": 242,
+      "gurumangat-rd-b-lhe": 209,
+      "gulberg-iii-lahore": 152.2
+     },
+     {
+      "time_pkt": "2026-11-28 12:00",
+      "lahore": 183,
+      "mixing_height_m": 740,
+      "kickstart-mm-alam": 204,
+      "gurumangat-rd-b-lhe": null,
+      "gulberg-iii-lahore": 129.1
+     },
+     {
+      "time_pkt": "2026-11-28 13:00",
+      "lahore": 172.7,
+      "mixing_height_m": 910,
+      "kickstart-mm-alam": 191,
+      "gurumangat-rd-b-lhe": 162,
+      "gulberg-iii-lahore": 123.8
+     },
+     {
+      "time_pkt": "2026-11-28 14:00",
+      "lahore": 168,
+      "mixing_height_m": 1005,
+      "kickstart-mm-alam": 185,
+      "gurumangat-rd-b-lhe": 152,
+      "gulberg-iii-lahore": 118
+     },
+     {
+      "time_pkt": "2026-11-29 07:00",
+      "lahore": 307,
+      "mixing_height_m": 20,
+      "kickstart-mm-alam": 318,
+      "gurumangat-rd-b-lhe": 357,
+      "gulberg-iii-lahore": 216.4
+     },
+     {
+      "time_pkt": "2026-11-29 08:00",
+      "lahore": 298,
+      "mixing_height_m": 70,
+      "kickstart-mm-alam": 316,
+      "gurumangat-rd-b-lhe": 310,
+      "gulberg-iii-lahore": 237
+     },
+     {
+      "time_pkt": "2026-11-29 09:00",
+      "lahore": 274.5,
+      "mixing_height_m": 190,
+      "kickstart-mm-alam": 293,
+      "gurumangat-rd-b-lhe": 300,
+      "gulberg-iii-lahore": 237
+     },
+     {
+      "time_pkt": "2026-11-29 10:00",
+      "lahore": 246,
+      "mixing_height_m": 340,
+      "kickstart-mm-alam": 247,
+      "gurumangat-rd-b-lhe": 251,
+      "gulberg-iii-lahore": 192.4
+     },
+     {
+      "time_pkt": "2026-11-29 11:00",
+      "lahore": 213.5,
+      "mixing_height_m": 540,
+      "kickstart-mm-alam": 230,
+      "gurumangat-rd-b-lhe": 218,
+      "gulberg-iii-lahore": 167.7
+     },
+     {
+      "time_pkt": "2026-11-29 12:00",
+      "lahore": 180,
+      "mixing_height_m": 735,
+      "kickstart-mm-alam": 179,
+      "gurumangat-rd-b-lhe": 168,
+      "gulberg-iii-lahore": 149.8
+     },
+     {
+      "time_pkt": "2026-11-29 13:00",
+      "lahore": 149.5,
+      "mixing_height_m": 900,
+      "kickstart-mm-alam": 171,
+      "gurumangat-rd-b-lhe": null,
+      "gulberg-iii-lahore": 143.3
+     },
+     {
+      "time_pkt": "2026-11-29 14:00",
+      "lahore": 143,
+      "mixing_height_m": 985,
+      "kickstart-mm-alam": null,
+      "gurumangat-rd-b-lhe": null,
+      "gulberg-iii-lahore": null
+     }
+    ]
+   },
+   "source": [
+    "https://hamarihawa.org/report/lahore-still-air-nov-2026/data.json",
+    "scripts/reports/lahore-still-air-nov-2026/analysis/data/iqair-2026-11-29T1837PKT.json"
+   ],
+   "method": "Hours by start in Pakistan time, index 0 = 27 Nov 05:00 PKT. Null means missing. No verification that a monitor uses a named feeder. GFS is modelled. IQAir readings as displayed."
+  },
+  {
+   "id": "restored",
+   "status": "scenario",
+   "claim": "Fuel and direct generator exhaust avoided when 15, 30 or 60 minutes are restored daily over 90 days",
+   "value": [
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 15,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 22.5,
+     "diesel_litres": 45000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 14355000.0,
+     "PM10_kg": 228.84975,
+     "NOx_kg": 3255.57225
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 30,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 45.0,
+     "diesel_litres": 90000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 28710000.0,
+     "PM10_kg": 457.6995,
+     "NOx_kg": 6511.1445
+    },
+    {
+     "sets": 50,
+     "starts_per_set_per_day": 1,
+     "minutes_per_start": 60,
+     "active_days": 90,
+     "litres_per_hour_per_set": 40,
+     "hours_per_set": 90.0,
+     "diesel_litres": 180000.0,
+     "pkr_per_litre": 319,
+     "diesel_cost_pkr": 57420000.0,
+     "PM10_kg": 915.399,
+     "NOx_kg": 13022.289
+    }
+   ],
+   "source": [
+    "starts",
+    "fuel",
+    "generator_rating",
+    "factors",
+    "diesel_price"
+   ],
+   "method": "L = engines × L/h × starts per day × minutes per run × active days / 60. Multiply by PKR/L for diesel spend and by kg/L for each pollutant. Constant fuel rate. No additional startup effect or atmospheric model.",
+   "place": "Illustrative Gulberg II group, Lahore",
+   "measured": false
+  },
+  {
+   "id": "drums",
+   "status": "scenario",
+   "claim": "200-litre drums of diesel used at one hour per day",
+   "value": {
+    "1": 10.0,
+    "7": 70.0,
+    "30": 300.0,
+    "60": 600.0,
+    "90": 900.0,
+    "365": 3650.0
+   },
+   "source": "accumulation",
+   "method": "Divide fuel litres by an assumed 200 litres per drum. Illustration only."
+  },
+  {
+   "id": "feeder_hours",
+   "status": "schedule",
+   "claim": "Total scheduled hours per named line",
+   "value": {
+    "17513": 12,
+    "17522": 10
+   },
+   "source": "lesco_named_feeders",
+   "method": "All five windows start and end on the hour. Not measured downtime."
+  },
+  {
+   "id": "shimla",
+   "status": "reporting",
+   "claim": "Restriction on commercial generator use around Shimla Hill",
+   "value": {
+    "year": 2024
+   },
+   "source": "https://www.dawn.com/news/1868819",
+   "method": "Historical news context only."
+  },
+  {
+   "id": "complaints",
+   "status": "reporting",
+   "claim": "Consumer complaints about supply in January 2026 despite LESCO statements on load-shedding",
+   "value": {
+    "date": "2026-01-16"
+   },
+   "source": "https://www.dawn.com/news/1967161",
+   "method": "Dawn reporting, independent of this schedule sample."
+  },
+  {
+   "id": "gulberg_iii",
+   "status": "observation",
+   "claim": "One PM2.5 sensor display at 20:43 PKT, 16 December 2026",
+   "value": {
+    "station": "Gulberg III",
+    "operator": "The Urban Unit",
+    "network": "AirGradient",
+    "sensor_type": "Small Sensor",
+    "source": "https://www.airgradient.com/map/pakistan/lahore/locations/gulberg-iii-9079949",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "timestamp_utc": "2026-12-16T15:43:40.000Z",
+    "timestamp_pkt": "2026-12-16T20:43:40+05:00",
+    "retrieved_pkt": "2026-12-16T20:44+05:00",
+    "pm25_ug_m3": 148.9,
+    "page_sha256": "61336dd58486bcf7d3725499ae68461b97cd480908d39c437c8831efda405865",
+    "excerpt": "<span class=\"v2-place-reading__measure\"><!--[-->PM<sub>2.5</sub>:<!--]--></span><span class=\"v2-place-reading__value\">148.9</span><span class=\"v2-place-reading__unit\">µg/m³</span></strong><!----><span class=\"ag-v2-world-timestamp\"><!--[--><span>Latest reading</span><span aria-hidden=\"true\">·</span><!--]--><button type=\"button\" aria-label=\"Latest reading: Just now\" aria-describedby=\"v-0-1-0\" aria-expanded=\"false\" aria-controls=\"v-0-1-0\"><time datetime=\"2026-12-16T15:43:40.000Z\">Just now</time>"
+   },
+   "source": "https://www.airgradient.com/map/pakistan/lahore/locations/gulberg-iii-9079949",
+   "method": "Small sensor operated by The Urban Unit via AirGradient. Display timestamp converted from UTC to PKT. Averaging interval unknown. Not a neighbourhood average or a clean-air baseline."
+  },
+  {
+   "id": "evening_weather",
+   "status": "forecast",
+   "claim": "NOAA GFS via Open-Meteo, hourly model values for Lahore",
+   "value": {
+    "time_pkt": "2026-12-16T20:00",
+    "wind_10m_m_s": 2.21,
+    "boundary_layer_height_m": 45.0,
+    "grid_point": [
+     31.571754,
+     74.296875
+    ],
+    "retrieved": "2026-12-16T20:44+05:00"
+   },
+   "source": "https://api.open-meteo.com/v1/forecast?latitude=31.524&longitude=74.35&hourly=boundary_layer_height,wind_speed_10m,wind_direction_10m&timezone=Asia%2FKarachi&wind_speed_unit=ms&models=gfs_global&forecast_days=1",
+   "method": "20:00 local model hour, held constant. Grid-cell values used as proxies, not street measurements."
+  },
+  {
+   "id": "circle",
+   "status": "scenario",
+   "claim": "End-of-run mean extra primary particles in a hypothetical ventilated square",
+   "value": {
+    "reference_ug_m3": 148.9,
+    "litres_per_hour_per_set": 40,
+    "pm25_assumed_fraction_of_pm10": 1,
+    "cases": [
+     {
+      "engines": 50,
+      "minutes": 60,
+      "side_m": 1500,
+      "height_m": 45.0,
+      "wind_m_s": 2.21,
+      "emissions_ug_s": 2825305.5555555555,
+      "added_ug_m3": 18.84537674542869,
+      "illustrative_total_ug_m3": 167.7453767454287,
+      "percent_increase": 12.65639808289368
+     },
+     {
+      "engines": 50,
+      "minutes": 12,
+      "side_m": 1500,
+      "height_m": 45.0,
+      "wind_m_s": 2.21,
+      "emissions_ug_s": 2825305.5555555555,
+      "added_ug_m3": 12.383072173954545,
+      "illustrative_total_ug_m3": 161.28307217395457,
+      "percent_increase": 8.316368149062823
+     },
+     {
+      "engines": 50,
+      "minutes": 30,
+      "side_m": 1500,
+      "height_m": 45.0,
+      "wind_m_s": 2.21,
+      "emissions_ug_s": 2825305.5555555555,
+      "added_ug_m3": 17.604110034269837,
+      "illustrative_total_ug_m3": 166.50411003426984,
+      "percent_increase": 11.822773696621784
+     },
+     {
+      "engines": 10,
+      "minutes": 60,
+      "side_m": 1500,
+      "height_m": 45.0,
+      "wind_m_s": 2.21,
+      "emissions_ug_s": 565061.1111111111,
+      "added_ug_m3": 3.769075349085739,
+      "illustrative_total_ug_m3": 152.66907534908574,
+      "percent_increase": 2.5312796165787366
+     },
+     {
+      "engines": 100,
+      "minutes": 60,
+      "side_m": 1500,
+      "height_m": 45.0,
+      "wind_m_s": 2.21,
+      "emissions_ug_s": 5650611.111111111,
+      "added_ug_m3": 37.69075349085738,
+      "illustrative_total_ug_m3": 186.5907534908574,
+      "percent_increase": 25.31279616578736
+     },
+     {
+      "engines": 50,
+      "minutes": 60,
+      "side_m": 1500,
+      "height_m": 100,
+      "wind_m_s": 2.21,
+      "emissions_ug_s": 2825305.5555555555,
+      "added_ug_m3": 8.480419535442913,
+      "illustrative_total_ug_m3": 157.3804195354429,
+      "percent_increase": 5.695379137302157
+     },
+     {
+      "engines": 50,
+      "minutes": 60,
+      "side_m": 1500,
+      "height_m": 200,
+      "wind_m_s": 2.21,
+      "emissions_ug_s": 2825305.5555555555,
+      "added_ug_m3": 4.240209767721456,
+      "illustrative_total_ug_m3": 153.14020976772147,
+      "percent_increase": 2.8476895686510786
+     },
+     {
+      "engines": 50,
+      "minutes": 60,
+      "side_m": 3000,
+      "height_m": 45.0,
+      "wind_m_s": 2.21,
+      "emissions_ug_s": 2825305.5555555555,
+      "added_ug_m3": 8.802055017134919,
+      "illustrative_total_ug_m3": 157.7020550171349,
+      "percent_increase": 5.911386848310892
+     },
+     {
+      "engines": 50,
+      "minutes": 60,
+      "side_m": 1500,
+      "height_m": 45.0,
+      "wind_m_s": 1,
+      "emissions_ug_s": 2825305.5555555555,
+      "added_ug_m3": 38.059253602049615,
+      "illustrative_total_ug_m3": 186.9592536020496,
+      "percent_increase": 25.560277771692153
+     }
+    ]
+   },
+   "source": [
+    "gulberg_iii",
+    "evening_weather",
+    "factors",
+    "one_hour"
+   ],
+   "method": "Uniform mixing. Extra concentration starts at zero. dC/dt=Q/(L²H)−uC/L. Therefore ΔC=Q(1−exp(−ut/L))/(uLH). Q in µg/s, L and H in m, t in seconds. EPA footnote b size assumption. Fixed reference plus an additional source, not source attribution or a prediction. No deposition, secondary chemistry, vertical loss or plume detail. Circle areas proportional to concentration.",
+   "measured": false
+  },
+  {
+   "id": "gulberg_iii_2047",
+   "status": "observation",
+   "claim": "Gulberg III small sensor display at 20:47 PKT",
+   "value": {
+    "station": "Gulberg III",
+    "operator": "The Urban Unit",
+    "network": "AirGradient",
+    "sensor_type": "Small Sensor",
+    "source": "https://www.airgradient.com/map/pakistan/lahore/locations/gulberg-iii-9079949",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "timestamp_utc": "2026-12-16T15:47:40.000Z",
+    "timestamp_pkt": "2026-12-16T20:47:40+05:00",
+    "retrieved_pkt": "2026-12-16T20:48+05:00",
+    "pm25_ug_m3": 150.5,
+    "page_sha256": "22ac8e2e2da66376de0e1bbd429ce35f9eba4f5926274e535ba7ab8d0e86aed3",
+    "excerpt": "<span class=\"v2-place-reading__measure\"><!--[-->PM<sub>2.5</sub>:<!--]--></span><span class=\"v2-place-reading__value\">150.5</span><span class=\"v2-place-reading__unit\">µg/m³</span></strong><!----><span class=\"ag-v2-world-timestamp\"><!--[--><span>Latest reading</span><span aria-hidden=\"true\">·</span><!--]--><button type=\"button\" aria-label=\"Latest reading: 1 minute ago\" aria-describedby=\"v-0-1-0\" aria-expanded=\"false\" aria-controls=\"v-0-1-0\"><time datetime=\"2026-12-16T15:47:40.000Z\">1 minute ago</time>"
+   },
+   "source": "https://www.airgradient.com/map/pakistan/lahore/locations/gulberg-iii-9079949",
+   "method": "Separate AirGradient snapshot. Its averaging period is unknown. We did not observe generator activity or a corresponding IQAir AQI."
+  },
+  {
+   "id": "aqi_model",
+   "status": "scenario",
+   "claim": "Calculated US PM2.5 index equivalents. Neither observed AQI changes nor IQAir station or city readings.",
+   "value": {
+    "breakpoints_pm_low_high_index_low_high": [
+     [
+      0,
+      9,
+      0,
+      50
+     ],
+     [
+      9.1,
+      35.4,
+      51,
+      100
+     ],
+     [
+      35.5,
+      55.4,
+      101,
+      150
+     ],
+     [
+      55.5,
+      125.4,
+      151,
+      200
+     ],
+     [
+      125.5,
+      225.4,
+      201,
+      300
+     ],
+     [
+      225.5,
+      325.4,
+      301,
+      500
+     ]
+    ],
+    "first_hour_extra_ug_m3": 15.386487914130205,
+    "end_extra_ug_m3": 18.84537674542869,
+    "rows": [
+     {
+      "reference": "gulberg_iii",
+      "assumed_constant_ug_m3": 148.9,
+      "start_index": 224,
+      "first_hour_mean_ug_m3": 164.28648791413022,
+      "first_hour_index": 239,
+      "end_ug_m3": 167.7453767454287,
+      "end_index": 243
+     },
+     {
+      "reference": "gulberg_iii_2047",
+      "assumed_constant_ug_m3": 150.5,
+      "start_index": 226,
+      "first_hour_mean_ug_m3": 165.8864879141302,
+      "first_hour_index": 241,
+      "end_ug_m3": 169.3453767454287,
+      "end_index": 244
+     },
+     {
+      "reference": "hypothetical",
+      "assumed_constant_ug_m3": 225.4,
+      "start_index": 300,
+      "first_hour_mean_ug_m3": 240.78648791413022,
+      "first_hour_index": 331,
+      "end_ug_m3": 244.2453767454287,
+      "end_index": 338
+     }
+    ],
+    "hours": 1,
+    "additional_engines": 50,
+    "measured_engine_count": null,
+    "verified_outage": null
+   },
+   "source": [
+    "circle",
+    "gulberg_iii",
+    "gulberg_iii_2047",
+    "https://aqs.epa.gov/aqsweb/documents/codetables/aqi_breakpoints.html",
+    "https://www.iqair.com/support/knowledge-base/iqair-implements-2024-update-to-u-s-epa-air-quality-index-aqi"
+   ],
+   "method": "Hold each reference fixed for one hour. One continuous run from minute zero. Integrate the modelled increment, including ventilation after stopping. With k=u/L and Ceq=Q/(uLH), hour mean increment = (Ceq × runtime_seconds − increment_at_3600s/k)/3600. Add to PM2.5 before converting. Truncate concentration to tenths, interpolate EPA breakpoints, round to nearest index. Assumes PM2.5 drives the index. 225.4 is the upper concentration breakpoint for AQI 300. End values are instantaneous scale comparisons only.",
+   "measured": false
+  }
+ ]
+}
