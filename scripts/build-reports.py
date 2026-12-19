@@ -107,6 +107,35 @@ def with_share(art, L, url, title):
     return art + "\n  " + row
 
 
+def with_film(art, lang, path, src, film, title):
+    minutes, seconds = divmod(film["seconds"], 60)
+    heading, audio, label = {
+        "en": (f"Watch the report in {minutes} minutes", "English audio", "Subtitles"),
+        "ur": (f"{minutes} منٹ میں رپورٹ دیکھیے", "آواز انگریزی میں", "سب ٹائٹلز"),
+        "hi": (f"{minutes} मिनट में रिपोर्ट देखें", "आवाज़ अंग्रेज़ी में", "सबटाइटल"),
+    }[lang]
+    anchor = "film" if lang == "en" else f"film-{lang}"
+    block = f"""<section class="report-film" id="{anchor}" aria-labelledby="{anchor}-heading">
+    <header><h2 id="{anchor}-heading">{heading}</h2><span>{audio}</span></header>
+    <div class="film-frame">
+      <a class="film-start" href="{src}" aria-label="{heading}" data-title="{html.escape(title)}">
+        <img src="{path}film.jpg" alt="" width="1120" height="630" loading="lazy">
+        <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M6 3 21 12 6 21Z" fill="currentColor"/></svg></span>
+        <span class="film-time" dir="ltr">{minutes}:{seconds:02}</span>
+      </a>
+    </div>
+    <div class="film-subs" role="group" aria-label="{label}" hidden>
+      <span>{label}</span>
+      <button type="button" data-cc="en" lang="en">English</button>
+      <button type="button" data-cc="ur" lang="ur">اردو</button>
+      <button type="button" data-cc="hi" lang="hi">हिन्दी</button>
+    </div>
+  </section>"""
+    result, n = re.subn(r'(<p class="lede">.*?</p>)', lambda m: m[1] + "\n  " + block, art, count=1, flags=re.S)
+    assert n == 1, "film needs an introductory paragraph"
+    return result
+
+
 def build(slug):
     folder = os.path.join(SRC, slug)
     meta = json.load(open(os.path.join(folder, "meta.json"), encoding="utf-8"))
@@ -121,9 +150,20 @@ def build(slug):
               "isBasedOn": {"@type": "Dataset", "name": f"Evidence for \"{meta['title']}\"", "url": f"{url}data.json",
                             "license": "https://creativecommons.org/licenses/by/4.0/"}}
     styles = "".join(f'<link rel="stylesheet" href="{path}{html.escape(f)}">\n' for f in meta.get("styles", []))
+    film_script = ""
+    if film := bp.FILMS.get(slug):
+        src = f"/films/{slug}.{film['version']}.mp4"
+        for name in ["film.jpg", *(f"film.{lang}.vtt" for lang in bp.LANGS)]:
+            assert os.path.isfile(os.path.join(bp.PUB, "report", slug, name)), name
+        arts = {L: with_film(arts[L], L, path, src, film, titles[L]) for L in arts}
+        jsonld["video"] = {"@type": "VideoObject", "name": meta["title"], "description": meta["description"],
+                           "thumbnailUrl": url + "film.jpg", "contentUrl": bp.SITE + src, "inLanguage": "en",
+                           "uploadDate": film["published"], "duration": f"PT{film['seconds']}S"}
+        styles += '<link rel="stylesheet" href="/report-film.css">\n'
+        film_script = '<script src="/report-film.js" defer></script>\n'
     out = bp.page(path, meta["title"], meta["description"], arts, jsonld, extra_head=CSS + styles, wide=True,
                   og_alt=meta["description"],
-                  scripts="".join(f'<script src="{path}{html.escape(f)}" defer></script>\n' for f in meta.get("scripts", [])),
+                  scripts=film_script + "".join(f'<script src="{path}{html.escape(f)}" defer></script>\n' for f in meta.get("scripts", [])),
                   **({"og_image": meta["og_image"]} if meta.get("og_image") else {}))
     os.makedirs(os.path.join(bp.PUB, "report", slug), exist_ok=True)
     open(os.path.join(bp.PUB, "report", slug, "index.html"), "w", encoding="utf-8").write(out)

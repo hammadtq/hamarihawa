@@ -18,6 +18,9 @@ PUB = os.path.join(ROOT, "site", "public")
 SITE = "https://hamarihawa.org"
 CSS_V = re.search(r"app\.css\?v=(\d+)", open(os.path.join(PUB, "index.html")).read()).group(1)
 LANGS = ("en", "ur", "hi")
+with open(os.path.join(ROOT, "site/src/films.json"), encoding="utf-8") as films_file:
+    FILMS = json.load(films_file)
+
 MONTHS = {
     "en": "January February March April May June July August September October November December".split(),
     "ur": "جنوری فروری مارچ اپریل مئی جون جولائی اگست ستمبر اکتوبر نومبر دسمبر".split(),
@@ -360,18 +363,37 @@ REPORTS = [  # newest first: (path, date, title, summary per language)
 ]
 
 
+def film_link(path, lang):
+    film = FILMS.get(path.rstrip("/").split("/")[-1])
+    if not film:
+        return ""
+    minutes = film["seconds"] // 60
+    text = {"en": f"{minutes} min", "ur": f"{minutes} منٹ", "hi": f"{minutes} मिनट"}[lang]
+    target = f"?lang={lang}#film" + ("" if lang == "en" else f"-{lang}")
+    watch = {"en": "Watch the report", "ur": "رپورٹ دیکھیے", "hi": "रिपोर्ट देखें"}[lang]
+    return (f' <a class="film-link" href="{path}{target}" aria-label="{watch} · {text}">'
+            f'<span aria-hidden="true">▶</span> {text}</a>')
+
+
 def reports_page():
     head = {"en": ("Reports", "Longer pieces built from HamariHawa's data, newest first."),
             "ur": ("رپورٹس", "ہماری ہوا کے ڈیٹا سے تیار کی گئی تفصیلی رپورٹس، تازہ ترین سب سے اوپر۔"),
             "hi": ("रिपोर्ट", "हमारी हवा के डेटा पर आधारित विस्तृत रिपोर्टें, सबसे नई सबसे ऊपर।")}
     arts = {l: f'  <h1>{head[l][0]}</h1>\n  <p class="lede">{head[l][1]}</p>\n' + "\n".join(
-        f'  <section class="entry"><time datetime="{d}">{fmt_date(d, l)}</time><h2><a href="{p}">{html.escape(t)}</a></h2><p>{s[l]}</p></section>'
+        f'  <section class="entry"><time datetime="{d}">{fmt_date(d, l)}</time>{film_link(p, l)}<h2><a href="{p}">{html.escape(t)}</a></h2><p>{s[l]}</p></section>'
         for p, d, t, s in REPORTS) for l in LANGS}
     jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": f"{SITE}/reports/#page", "name": "HamariHawa reports",
               "url": f"{SITE}/reports/", "inLanguage": ["en", "ur", "hi"], "publisher": ORG,
               "hasPart": [{"@type": "Report", "name": t, "url": f"{SITE}{p}", "datePublished": d} for p, d, t, _ in REPORTS]}
     out = page("/reports/", "Reports", "HamariHawa's reports on air pollution and crop fires in Pakistan and India: the season's biggest fire day so far and Diwali fireworks (Lahore and Delhi, 8-9 Nov 2026), Lahore's smog source by source (2026), Madhya Pradesh overtakes Indian Punjab (October fire spots 2019-2026), Two Punjabs (crop fires 2019-2025) and the Lahore & Islamabad Air Ledger.",
-               arts, jsonld)
+               arts, jsonld, extra_head="""<style>
+  .doc .film-link { display: inline-flex; align-items: center; gap: 6px; margin-inline-start: 10px;
+    padding: 2px 9px; background: #fff0e9; border-radius: 20px; color: #a33117;
+    text-decoration: none; font-size: 14px; font-weight: 600; }
+  .film-link span { font: 11px var(--sans); }
+  .film-link:hover, .film-link:focus-visible { text-decoration: underline; }
+</style>
+""")
     os.makedirs(os.path.join(PUB, "reports"), exist_ok=True)
     open(os.path.join(PUB, "reports", "index.html"), "w", encoding="utf-8").write(out)
     print("reports page written")

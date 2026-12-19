@@ -11,3 +11,8 @@ venv/
 .dev.vars
 .env
 .claude/
+
+# New report films live in Cloudflare KV. Keep local renders out of source control.
+*.mp4
+*.mov
+*.webm

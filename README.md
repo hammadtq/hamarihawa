@@ -95,3 +95,14 @@ Keep the site fast and dependency-free: no frameworks or build step. Write to he
 Code: MIT (`LICENSE`). Data files have their own licences, mostly CC BY 4.0, with OpenStreetMap layers under ODbL and the brick-kiln data non-commercial (CC BY-NC 4.0). See `DATA-LICENSES.md` for each file. Please credit "HamariHawa (hamarihawa.org)" along with the original sources.
 
 Fire data: NASA FIRMS. NO₂: Copernicus Sentinel-5P via NASA GIBS. Air quality and wind: Copernicus CAMS and Open-Meteo. Place names: GeoNames. Map data: © OpenStreetMap contributors. Base map: Esri.
+
+## Report films
+
+Keep master files and MP4 exports outside this repository. The site uses a small H.264/AAC web copy in the existing FEED namespace. Each version has its own KV key. Only films listed in `site/src/films.json` can be requested. No video or subtitle request is made until the poster is clicked.
+
+1. Save a 16:9 poster as `site/public/report/<slug>/film.jpg` and WebVTT captions as `film.en.vtt`, `film.ur.vtt` and `film.hi.vtt` alongside it.
+2. Add the report slug to `site/src/films.json`. Use the first 12 hex characters of the web file’s SHA-256 for `version`, the duration in `seconds`, and the ISO publication date in `published`. Keep the web copy small enough for one KV value.
+3. From `site/`, use `npx wrangler kv key put "film:$slug:$version" --binding FEED --path "$absolute_file" --local` for local testing. For release, put the same file with `--remote` before publishing the pages.
+4. From the repository root run `python3.12 -I scripts/build-reports.py`, `python3.12 -I scripts/build-pages.py` and `node --test scripts/test-report-film.mjs`. Review the desktop and mobile poster, the three caption tracks, seeking, and both calculators. Check that the existing Google tag receives one `video_start` per play and one `video_complete` at the end.
+
+The generator inserts the player immediately after the first introductory paragraph, sets the report’s video metadata and adds a duration link to each translated listing. Use `#film`, `?lang=ur#film-ur` or `?lang=hi#film-hi` for links to the video.

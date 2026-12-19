@@ -2,6 +2,8 @@ import { airKml, trafficKml, satelliteKml, kmlResponse } from "./kml.js";
 import { pages } from "./pages.js";
 import { airPages, cityApi } from "./air.js";
 import { ogUrl, ogSlot } from "./og.js";
+import { serveFilm } from "./film.js";
+import films from "./films.json";
 // Hamari Hawa: serves the static site and the fire feed.
 // The feed itself is built every 15 minutes by scripts/build-feed.py (GitHub Actions)
 // and stored in KV, because naming every fire after its village is too much work
@@ -53,6 +55,7 @@ export default {
 };
 
 async function handle(request, env, url, ctx) {
+  if (url.pathname.startsWith("/films/")) return serveFilm(request, env, url.pathname, films);
   {
     // Approximate visitor location from Cloudflare's IP lookup, so the page can show "your air".
     // Computed per request, never stored or logged by us.
