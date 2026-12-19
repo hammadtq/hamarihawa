@@ -24,7 +24,7 @@ epa = audit["generic_uncontrolled_diesel"]
 cat = audit["fuel_source"]
 inventory = "https://urbanunit.gov.pk/Download/publications/Files/8/2023/Emission%20Inventory%20of%20Lahore%202023.pdf"
 survey = "https://urbanunit.gov.pk/Download/publications/Files/8/2025/Environmental%20Industrial%20Mapping_21032025.pdf#page=39"
-add("starts", "firsthand", "Starts heard in all seasons near one office between Guru Mangat Road and M.M. Alam Road",
+add("starts", "firsthand", "Starts heard in all seasons near one office between Gurumangat Road and M.M. Alam Road",
     dict(starts_per_day=[4,6], average_duration_minutes=None, engines_running=None),
     "Author's account, 16 December 2026", "Recollection without a dated log. Starts need not be distinct grid failures.")
 add("fuel", "specification", "Standby diesel litres per hour, Cat DE250E0, 250 kVA, 50 Hz",
